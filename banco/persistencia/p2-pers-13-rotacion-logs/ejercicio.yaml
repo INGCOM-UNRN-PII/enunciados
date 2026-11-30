@@ -1,0 +1,12 @@
+id: p2-pers-13-rotacion-logs
+titulo: "Gestor de logs con rotación automática por tamaño"
+tema: persistencia
+bloom: 5
+minutos_estimados: 50
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - log
+  - rotacion
+publicar: true

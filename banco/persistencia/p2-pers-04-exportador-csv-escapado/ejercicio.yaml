@@ -1,0 +1,12 @@
+id: p2-pers-04-exportador-csv-escapado
+titulo: "Escritura y lectura CSV con campos con comas y comillas"
+tema: persistencia
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - csv
+  - parsing
+publicar: true

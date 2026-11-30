@@ -1,0 +1,12 @@
+id: p2-pers-11-repositorio-tareas-archivo
+titulo: "Repositorio CRUD de tareas persistente en archivo"
+tema: persistencia
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - crud
+  - repositorio
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-pers-08-repositorio-kv-indice
+titulo: "Almacén clave-valor en archivo con índice en memoria"
+tema: persistencia
+bloom: 5
+minutos_estimados: 60
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - indice
+  - random-access
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-pers-03-repositorio-csv-estudiantes
+titulo: "Repositorio CSV de estudiantes con validación de formato"
+tema: persistencia
+bloom: 3
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - csv
+  - path
+publicar: true

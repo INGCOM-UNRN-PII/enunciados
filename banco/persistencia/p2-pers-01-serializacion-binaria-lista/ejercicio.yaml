@@ -1,0 +1,12 @@
+id: p2-pers-01-serializacion-binaria-lista
+titulo: "Serialización binaria de catálogo de productos"
+tema: persistencia
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - serializacion
+  - io
+publicar: true

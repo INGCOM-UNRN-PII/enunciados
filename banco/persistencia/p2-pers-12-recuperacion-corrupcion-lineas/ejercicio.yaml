@@ -1,0 +1,12 @@
+id: p2-pers-12-recuperacion-corrupcion-lineas
+titulo: "Lector tolerante a fallos con reporte de líneas corruptas"
+tema: persistencia
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - parsing
+  - resiliencia
+publicar: true

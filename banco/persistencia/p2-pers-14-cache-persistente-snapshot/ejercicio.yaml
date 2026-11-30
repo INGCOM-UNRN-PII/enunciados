@@ -1,0 +1,12 @@
+id: p2-pers-14-cache-persistente-snapshot
+titulo: "Caché en memoria con snapshot periódico y recuperación"
+tema: persistencia
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - snapshot
+  - wal
+publicar: true

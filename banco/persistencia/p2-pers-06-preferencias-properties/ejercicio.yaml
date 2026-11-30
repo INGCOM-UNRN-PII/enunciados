@@ -1,0 +1,12 @@
+id: p2-pers-06-preferencias-properties
+titulo: "Gestor tipado de preferencias sobre archivo Properties"
+tema: persistencia
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - properties
+  - configuracion
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-pers-07-log-append-only
+titulo: "Registro de eventos append-only en archivo de texto"
+tema: persistencia
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - append-only
+  - log
+publicar: true

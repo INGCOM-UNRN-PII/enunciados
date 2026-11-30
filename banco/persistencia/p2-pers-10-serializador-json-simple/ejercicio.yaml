@@ -1,0 +1,12 @@
+id: p2-pers-10-serializador-json-simple
+titulo: "Serialización y deserialización de mapa plano en JSON"
+tema: persistencia
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - json
+  - parsing
+publicar: true

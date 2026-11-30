@@ -1,0 +1,12 @@
+id: p2-pers-02-estado-partida-binario
+titulo: "Guardado y recuperación de estado de partida con validación"
+tema: persistencia
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - serializacion
+  - optional
+publicar: true

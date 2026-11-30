@@ -1,0 +1,12 @@
+id: p2-pers-09-escritura-atomica-backup
+titulo: "Escritura segura atómica con respaldo (.bak)"
+tema: persistencia
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - atomic-write
+  - backup
+publicar: true

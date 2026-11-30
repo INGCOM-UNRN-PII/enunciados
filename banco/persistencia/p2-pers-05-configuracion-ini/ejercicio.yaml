@@ -1,0 +1,12 @@
+id: p2-pers-05-configuracion-ini
+titulo: "Lector y escritor de archivos de configuración INI"
+tema: persistencia
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - ini
+  - configuracion
+publicar: true
