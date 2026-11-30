@@ -1,0 +1,12 @@
+id: p2-pat-02-observer-subasta
+titulo: "Observer — Sala de subastas con notificación a ofertantes"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - observer
+publicar: true

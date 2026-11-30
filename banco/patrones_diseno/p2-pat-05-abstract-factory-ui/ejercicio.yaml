@@ -1,0 +1,12 @@
+id: p2-pat-05-abstract-factory-ui
+titulo: "Abstract Factory — Familias de componentes UI por tema"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - abstract-factory
+publicar: true

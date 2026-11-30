@@ -1,0 +1,12 @@
+id: p2-pat-10-command-editor-undo
+titulo: "Command — Editor de texto con historial de deshacer y rehacer"
+tema: patrones_diseno
+bloom: 5
+minutos_estimados: 60
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - command
+publicar: true

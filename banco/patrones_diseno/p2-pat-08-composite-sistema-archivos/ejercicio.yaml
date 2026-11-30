@@ -1,0 +1,12 @@
+id: p2-pat-08-composite-sistema-archivos
+titulo: "Composite — Árbol de archivos y carpetas con cálculo de tamaño"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - composite
+publicar: true

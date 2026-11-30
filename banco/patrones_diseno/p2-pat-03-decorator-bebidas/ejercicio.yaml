@@ -1,0 +1,12 @@
+id: p2-pat-03-decorator-bebidas
+titulo: "Decorator — Cafetería con agregados apilables"
+tema: patrones_diseno
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - decorator
+publicar: true

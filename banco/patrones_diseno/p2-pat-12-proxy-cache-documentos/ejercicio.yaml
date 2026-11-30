@@ -1,0 +1,12 @@
+id: p2-pat-12-proxy-cache-documentos
+titulo: "Proxy — Caché y control de acceso para documentos"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - proxy
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-pat-13-chain-aprobacion-gastos
+titulo: "Chain of Responsibility — Cadena de aprobación de gastos por monto"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - chain-of-responsibility
+publicar: true

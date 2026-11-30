@@ -1,0 +1,12 @@
+id: p2-pat-04-factory-method-notificaciones
+titulo: "Factory Method — Creador de canales de notificación"
+tema: patrones_diseno
+bloom: 3
+minutos_estimados: 40
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - factory-method
+publicar: true

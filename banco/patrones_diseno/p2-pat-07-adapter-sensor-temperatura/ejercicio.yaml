@@ -1,0 +1,12 @@
+id: p2-pat-07-adapter-sensor-temperatura
+titulo: "Adapter — Adaptación de sensor legado en Fahrenheit a Celsius"
+tema: patrones_diseno
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - adapter
+publicar: true

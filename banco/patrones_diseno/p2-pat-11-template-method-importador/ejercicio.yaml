@@ -1,0 +1,12 @@
+id: p2-pat-11-template-method-importador
+titulo: "Template Method — Esqueleto de importación y resumen de datos"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - template-method
+publicar: true

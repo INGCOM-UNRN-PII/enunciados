@@ -1,0 +1,12 @@
+id: p2-pat-06-builder-consulta-sql
+titulo: "Builder — Constructor fluido de consultas SQL"
+tema: patrones_diseno
+bloom: 3
+minutos_estimados: 40
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - builder
+publicar: true
