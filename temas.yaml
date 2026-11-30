@@ -2,6 +2,8 @@
 # `requiere` son los prerrequisitos de cada tema; `apunte` enlaza páginas activas en el TOC de
 # INGCOM-UNRN-PII/INGCOM-UNRN-PII.github.io.
 
+titulo: "Banco de ejercicios — Programación 2"
+
 sitios:
   apunte: https://ingcom-unrn-pii.github.io
   enunciados: https://ingcom-unrn-pii.github.io/enunciados
@@ -100,3 +102,31 @@ temas:
     titulo: "Proyectos Integradores (TPI)"
     requiere: [patrones_diseno, estructuras_lineales, persistencia]
     apunte: [proyectos/TPI-proyectos.md, proyectos/TPI-2025.md]
+
+unidades:
+  - id: unidad_1
+    titulo: "Unidad 1: Fundamentos de Java desde C"
+    temas: [entorno_y_gradle, fundamentos_java, arreglos_matrices, cadenas, excepciones, testing_junit, archivos]
+  - id: unidad_2
+    titulo: "Unidad 2: Programación Orientada a Objetos"
+    temas: [oop_fundamentos, oop_contratos, herencia_polimorfismo, genericos_colecciones]
+  - id: unidad_3
+    titulo: "Unidad 3: Diseño, SOLID y Patrones"
+    temas: [solid_arquitectura, patrones_diseno]
+  - id: unidad_4
+    titulo: "Unidad 4: TDA y Estructuras de Datos"
+    temas: [estructuras_lineales, estructuras_avanzadas, persistencia]
+  - id: unidad_5
+    titulo: "Unidad 5: Proyectos Integradores"
+    temas: [proyectos_integradores]
+
+rutas:
+  - titulo: "Transición de C a Java y testing"
+    descripcion: "Puesta en marcha con Gradle, sintaxis imperativa, arreglos, excepciones y JUnit."
+    camino: "entorno_y_gradle ➔ fundamentos_java ➔ arreglos_matrices ➔ excepciones ➔ testing_junit"
+  - titulo: "Modelado OOP, herencia y genéricos"
+    descripcion: "Encapsulamiento, Tell Don't Ask, contratos, polimorfismo y colecciones genéricas."
+    camino: "oop_fundamentos ➔ oop_contratos ➔ herencia_polimorfismo ➔ genericos_colecciones"
+  - titulo: "Arquitectura, patrones y estructuras de datos"
+    descripcion: "Principios SOLID, patrones GoF, estructuras lineales/avanzadas y proyecto integrador."
+    camino: "solid_arquitectura ➔ patrones_diseno ➔ estructuras_lineales ➔ estructuras_avanzadas ➔ proyectos_integradores"
