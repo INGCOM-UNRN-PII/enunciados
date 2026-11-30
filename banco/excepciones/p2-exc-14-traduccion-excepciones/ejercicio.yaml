@@ -1,0 +1,12 @@
+id: p2-exc-14-traduccion-excepciones
+titulo: "Traducción de excepciones entre capas"
+tema: excepciones
+bloom: 4
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - excepciones
+  - arquitectura
+publicar: true

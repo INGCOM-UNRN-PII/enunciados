@@ -1,0 +1,12 @@
+id: p2-exc-01-cuenta-bancaria
+titulo: "Cuenta bancaria con excepciones checked y unchecked"
+tema: excepciones
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - excepciones
+  - dominio
+publicar: true

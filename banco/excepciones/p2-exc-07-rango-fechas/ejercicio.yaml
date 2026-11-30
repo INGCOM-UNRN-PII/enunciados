@@ -1,0 +1,12 @@
+id: p2-exc-07-rango-fechas
+titulo: "Rango de fechas con invariante validado"
+tema: excepciones
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - invariantes
+  - fechas
+publicar: true

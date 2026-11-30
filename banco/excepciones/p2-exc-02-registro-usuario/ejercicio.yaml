@@ -1,0 +1,12 @@
+id: p2-exc-02-registro-usuario
+titulo: "Validación de registro de usuario con excepción detallada"
+tema: excepciones
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - excepciones
+  - validacion
+publicar: true

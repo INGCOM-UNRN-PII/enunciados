@@ -1,0 +1,12 @@
+id: p2-exc-10-inventario-stock
+titulo: "Control de inventario con excepciones de stock"
+tema: excepciones
+bloom: 3
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - excepciones
+  - dominio
+publicar: true

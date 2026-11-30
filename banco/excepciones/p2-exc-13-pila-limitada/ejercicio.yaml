@@ -1,0 +1,12 @@
+id: p2-exc-13-pila-limitada
+titulo: "Pila de capacidad fija con excepciones de desbordamiento"
+tema: excepciones
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - excepciones
+  - estructuras
+publicar: true

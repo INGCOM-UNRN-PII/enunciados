@@ -1,0 +1,12 @@
+id: p2-exc-05-recurso-autoclosable
+titulo: "Recurso AutoCloseable y try-with-resources"
+tema: excepciones
+bloom: 4
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - try-with-resources
+  - autoclosable
+publicar: true

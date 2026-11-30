@@ -1,0 +1,12 @@
+id: p2-exc-12-divisor-seguro
+titulo: "División segura con excepción checked"
+tema: excepciones
+bloom: 2
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - excepciones
+  - checked
+publicar: true

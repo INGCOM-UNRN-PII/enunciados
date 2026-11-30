@@ -1,0 +1,12 @@
+id: p2-exc-06-reserva-asientos
+titulo: "Reserva de asientos con excepciones de dominio"
+tema: excepciones
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - excepciones
+  - dominio
+publicar: true

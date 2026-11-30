@@ -1,0 +1,12 @@
+id: p2-exc-09-reintento-operacion
+titulo: "Ejecutor con reintentos y causa final"
+tema: excepciones
+bloom: 5
+minutos_estimados: 30
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - excepciones
+  - reintentos
+publicar: true
