@@ -43,7 +43,7 @@ jobs:
       - name: Sitio HTML, paquetes .ripkg y catálogo
         run: >-
           uvx --from "$DECKARD" deckard export html
-          --apunte .apunte --theme default --base-url "$BASE_URL" --salida _build/html
+          --apunte .apunte --theme default --agrupar-unidades --base-url "$BASE_URL" --salida _build/html
 
       - name: Preparar la verificación de enlaces
         run: |
