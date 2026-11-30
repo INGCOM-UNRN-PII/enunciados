@@ -66,5 +66,7 @@ Actualmente `cargar_ejercicio` busca un único `solucion.c` y `<id>.h`, y `Ejerc
   - `pagina_ejercicio` llama `resaltar(cabecera, "c")` y `resaltar(ej.solucion_c, "c")` de forma fija, y `json_ejercicio` expone `cabecera_h` y `solucion_c`.
   - Parametrizar el lexer de Pygments según `ej.lenguaje` (`"java"` cuando corresponda) y soportar múltiples archivos en las secciones de código/solución (mostrando ruta relativa de paquete por pestaña o bloque).
 - **Textos de plantillas y theme `unrn-p2`:**
-  - `themes/default/templates/index.html` y `ejercicio.html` (y `templates/ejercicio.md`) contienen textos fijos referidos a C (*"Ejercicios prácticos de C"*, *"Ver la solución en C"*). Deben parametrizarse por lenguaje/configuración del banco.
+  - `core/sitio_html.py` fija `TITULO_POR_OMISION = "Banco de ejercicios — Programación 1"` cuando `temas.yaml` no define `titulo:` en su raíz.
+  - `themes/default/templates/index.html` (línea 6) y `ejercicio.html` (y `templates/ejercicio.md`) contienen textos fijos referidos a C (*"Ejercicios prácticos de C..."*, *"Ver la solución en C"*). Deben parametrizarse por lenguaje/configuración del banco (por ejemplo mediante campos en `temas.yaml` como `descripcion:` / `lenguaje:`).
+  - `themes/default` solo permite categorizar el catálogo por `unidad` (desde `unidades:` en `temas.yaml`), `tema`, `bloom`, `dificultad` y `tag`. Conviene soportar filtros/facetas configurables (por ejemplo `cursada`/año o `subtema`/`familia` de patrones) sin sobrecargar `tags`.
   - Incorporar el theme `unrn-p2` en `deckard` (análogo a `unrn-p1`, con identidad visual de Programación 2 y enlace a `INGCOM-UNRN-PII`).
