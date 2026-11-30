@@ -1,0 +1,12 @@
+id: p2-fj-02-romanos
+titulo: "Conversión a números romanos"
+tema: fundamentos_java
+bloom: 3
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - conversion
+  - algoritmos
+publicar: true

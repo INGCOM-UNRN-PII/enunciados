@@ -1,0 +1,12 @@
+id: p2-fj-01-collatz
+titulo: "Secuencia de Collatz"
+tema: fundamentos_java
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - control-de-flujo
+  - ciclos
+publicar: true
