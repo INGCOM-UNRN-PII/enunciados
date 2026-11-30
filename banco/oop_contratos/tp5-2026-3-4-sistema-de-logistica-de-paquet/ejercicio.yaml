@@ -1,0 +1,12 @@
+id: tp5-2026-3-4-sistema-de-logistica-de-paquet
+titulo: Sistema de Logística de Paquetes
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 45
+dificultad: avanzada
+tags:
+- java
+- oop
+- tda-tell-dont-ask
+- tp5-2026
+publicar: true

@@ -1,0 +1,12 @@
+id: tp3-2026-2-12-invertir
+titulo: Invertir
+tema: arreglos_matrices
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+- arreglos
+- java
+- oop
+- tp3-2026
+publicar: true

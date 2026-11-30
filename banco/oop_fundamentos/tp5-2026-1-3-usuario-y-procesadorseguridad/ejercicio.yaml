@@ -1,0 +1,12 @@
+id: tp5-2026-1-3-usuario-y-procesadorseguridad
+titulo: Usuario y ProcesadorSeguridad
+tema: oop_fundamentos
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+- java
+- oop
+- tda-tell-dont-ask
+- tp5-2026
+publicar: true

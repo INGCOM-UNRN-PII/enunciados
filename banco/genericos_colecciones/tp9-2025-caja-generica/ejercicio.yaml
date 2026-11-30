@@ -1,0 +1,13 @@
+id: tp9-2025-caja-generica
+titulo: Contenedor Genérico Caja<T> (Alternativa a null)
+tema: genericos_colecciones
+bloom: 3
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+- '2025'
+- genericos
+- java
+- oop
+- optional
+publicar: true

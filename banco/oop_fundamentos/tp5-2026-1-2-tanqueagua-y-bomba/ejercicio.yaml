@@ -1,0 +1,12 @@
+id: tp5-2026-1-2-tanqueagua-y-bomba
+titulo: TanqueAgua y Bomba
+tema: oop_fundamentos
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+- java
+- oop
+- tda-tell-dont-ask
+- tp5-2026
+publicar: true

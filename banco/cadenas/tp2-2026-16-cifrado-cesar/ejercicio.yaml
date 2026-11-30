@@ -1,0 +1,12 @@
+id: tp2-2026-16-cifrado-cesar
+titulo: Cifrado César
+tema: cadenas
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+- dep:cadenas
+- java
+- oop
+- tp2-2026
+publicar: true

@@ -1,0 +1,14 @@
+id: tp10-2026-estructuras-lineales
+titulo: TP10 — Estructuras Lineales y Patrones
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 150
+dificultad: avanzada
+tags:
+- colas
+- java
+- listas
+- oop
+- pilas
+- tp10-2026
+publicar: true

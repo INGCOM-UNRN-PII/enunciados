@@ -1,0 +1,12 @@
+id: tp2-2026-15-contar-caracteres
+titulo: Contar caracteres
+tema: cadenas
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+- dep:cadenas
+- java
+- oop
+- tp2-2026
+publicar: true

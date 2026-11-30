@@ -1,0 +1,12 @@
+id: tpi-2026-con-agenda-tpi-logistica
+titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Logística'
+tema: proyectos_integradores
+bloom: 5
+minutos_estimados: 240
+dificultad: avanzada
+tags:
+- con_agenda
+- java
+- oop
+- tpi-2026
+publicar: true

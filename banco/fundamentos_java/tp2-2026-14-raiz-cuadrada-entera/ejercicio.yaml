@@ -1,0 +1,12 @@
+id: tp2-2026-14-raiz-cuadrada-entera
+titulo: Raíz cuadrada entera
+tema: fundamentos_java
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+- dep:entorno_y_gradle
+- java
+- oop
+- tp2-2026
+publicar: true

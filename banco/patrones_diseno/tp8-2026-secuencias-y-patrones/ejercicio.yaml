@@ -1,0 +1,13 @@
+id: tp8-2026-secuencias-y-patrones
+titulo: TP8 — Secuencias y Patrones de Diseño
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 150
+dificultad: avanzada
+tags:
+- interfaces
+- java
+- oop
+- patrones-gof
+- tp8-2026
+publicar: true

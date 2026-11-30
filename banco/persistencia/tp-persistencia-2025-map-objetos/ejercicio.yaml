@@ -1,0 +1,13 @@
+id: tp-persistencia-2025-map-objetos
+titulo: Persistencia y Serialización de Objetos (Almacenable / Materializable)
+tema: persistencia
+bloom: 4
+minutos_estimados: 90
+dificultad: intermedia
+tags:
+- '2025'
+- interfaces
+- java
+- oop
+- persistencia
+publicar: true

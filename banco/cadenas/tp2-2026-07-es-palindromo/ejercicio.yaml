@@ -1,0 +1,12 @@
+id: tp2-2026-07-es-palindromo
+titulo: ¿Es Palindromo?
+tema: cadenas
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+- dep:cadenas
+- java
+- oop
+- tp2-2026
+publicar: true

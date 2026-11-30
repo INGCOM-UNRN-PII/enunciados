@@ -1,0 +1,12 @@
+id: tp5-2026-3-5-editor-de-documentos-con-undo
+titulo: Editor de Documentos con Undo
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 45
+dificultad: avanzada
+tags:
+- java
+- oop
+- tda-tell-dont-ask
+- tp5-2026
+publicar: true

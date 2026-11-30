@@ -1,0 +1,14 @@
+id: tp7-2026-arreglos-genericos
+titulo: TP7 — Arreglos Genéricos, Dinámicos, Ordenables y Filtrator
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 120
+dificultad: intermedia
+tags:
+- comparable
+- genericos
+- iterator
+- java
+- oop
+- tp7-2026
+publicar: true

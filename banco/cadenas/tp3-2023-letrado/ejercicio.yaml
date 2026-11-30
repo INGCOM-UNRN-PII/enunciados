@@ -1,0 +1,11 @@
+id: tp3-2023-letrado
+titulo: TP3 (2023) — ¡Letrado! (Juego de palabras)
+tema: cadenas
+bloom: 3
+minutos_estimados: 90
+dificultad: intermedia
+tags:
+- '2023'
+- java
+- oop
+publicar: true

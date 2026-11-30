@@ -1,0 +1,14 @@
+id: tp11-2026-estructuras-avanzadas
+titulo: TP11 — Estructuras Avanzadas, Patrones y Bibliotecas Reutilizables
+tema: estructuras_avanzadas
+bloom: 5
+minutos_estimados: 180
+dificultad: avanzada
+tags:
+- arboles
+- grafos
+- hashing
+- java
+- oop
+- tp11-2026
+publicar: true

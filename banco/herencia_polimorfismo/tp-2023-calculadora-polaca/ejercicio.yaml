@@ -1,0 +1,11 @@
+id: tp-2023-calculadora-polaca
+titulo: Calculadora OO en Notación Prefija (Polaca)
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 90
+dificultad: intermedia
+tags:
+- '2023'
+- java
+- oop
+publicar: true

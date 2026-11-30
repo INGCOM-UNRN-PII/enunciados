@@ -1,0 +1,13 @@
+id: tp1-2026-primeros-pasos
+titulo: TP1 — Verificación de entorno y primeros programas en Java
+tema: entorno_y_gradle
+bloom: 2
+minutos_estimados: 45
+dificultad: inicial
+tags:
+- dep:entorno_y_gradle
+- gradle
+- java
+- oop
+- tp1-2026
+publicar: true
