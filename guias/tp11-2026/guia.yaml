@@ -1,0 +1,11 @@
+nombre: TP11 (2026) — Estructuras Avanzadas y Patrones
+minutos_totales: 180
+temas:
+- estructuras_avanzadas
+identificador: tp11-2026
+cursada: 2026
+ejercicios:
+- id: tp11-2026-estructuras-avanzadas
+  titulo: TP11 — Estructuras Avanzadas, Patrones y Bibliotecas Reutilizables
+  minutos: 180
+  bloom: 5

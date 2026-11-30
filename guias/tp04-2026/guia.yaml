@@ -1,0 +1,11 @@
+nombre: TP4 (2026) — Arreglos y Archivos
+minutos_totales: 90
+temas:
+- archivos
+identificador: tp04-2026
+cursada: 2026
+ejercicios:
+- id: tp4-2026-archivos-y-arreglos
+  titulo: TP4 — Manejo de Archivos y Arreglos en Java
+  minutos: 90
+  bloom: 3

@@ -1,0 +1,11 @@
+nombre: TP7 (2026) — Arreglos Mágicos (Genéricos)
+minutos_totales: 120
+temas:
+- genericos_colecciones
+identificador: tp07-2026
+cursada: 2026
+ejercicios:
+- id: tp7-2026-arreglos-genericos
+  titulo: TP7 — Arreglos Genéricos, Dinámicos, Ordenables y Filtrator
+  minutos: 120
+  bloom: 4

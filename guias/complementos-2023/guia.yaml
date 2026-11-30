@@ -1,0 +1,42 @@
+nombre: Prácticas Complementarias (2023)
+minutos_totales: 630
+temas:
+- cadenas
+- oop_fundamentos
+- herencia_polimorfismo
+- estructuras_avanzadas
+identificador: complementos-2023
+cursada: 2023
+ejercicios:
+- id: tp3-2023-letrado
+  titulo: TP3 (2023) — ¡Letrado! (Juego de palabras)
+  minutos: 90
+  bloom: 3
+- id: tp-objetos-1-2023-automoviles
+  titulo: TP Objetos 1 (2023) — Arreglos Dinámicos y Automóviles
+  minutos: 90
+  bloom: 3
+- id: tp-objetos-3-2023-geometria-alacena
+  titulo: TP Objetos 3 (2023) — Geometría, Tiempo, Organizador y Alacena
+  minutos: 90
+  bloom: 3
+- id: tp-2023-calculadora-polaca
+  titulo: Calculadora OO en Notación Prefija (Polaca)
+  minutos: 90
+  bloom: 4
+- id: tp-2023-arboles-binarios-bst
+  titulo: TP Árboles (2023) — Árboles Binarios y BST
+  minutos: 90
+  bloom: 4
+- id: tp4-2023-analisis-vehiculos
+  titulo: TP4 (2023) — Análisis Conceptual de Arreglos y Vehículos
+  minutos: 60
+  bloom: 2
+- id: tp5-2023-identificacion-objetos
+  titulo: TP5 (2023) — Identificación de Objetos Candidatos
+  minutos: 60
+  bloom: 2
+- id: tp13-2023-diccionarios-y-grafos
+  titulo: TP13 (2023) — Investigación sobre Diccionarios y Grafos
+  minutos: 60
+  bloom: 2

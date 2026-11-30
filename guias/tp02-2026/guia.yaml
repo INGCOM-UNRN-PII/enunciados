@@ -1,0 +1,72 @@
+nombre: TP2 (2026) — Java desde C
+minutos_totales: 320
+temas:
+- fundamentos_java
+- cadenas
+identificador: tp02-2026
+cursada: 2026
+ejercicios:
+- id: tp2-2026-01-suma-lenta
+  titulo: Suma lenta
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-02-suma-de-digitos
+  titulo: Suma de dígitos
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-03-division-lenta
+  titulo: División lenta
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-04-potencia-lenta
+  titulo: Potencia lenta
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-05-factorial
+  titulo: Factorial
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-06-primos
+  titulo: Primos
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-07-es-palindromo
+  titulo: ¿Es Palindromo?
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-08-fibonacci
+  titulo: Fibonacci
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-09-invertir-numero
+  titulo: Invertir número
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-10-maximo-comun-divisor
+  titulo: Máximo Común Divisor
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-11-minimo-comun-multiplo
+  titulo: Mínimo Común Múltiplo
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-12-numero-perfecto
+  titulo: Número Perfecto
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-13-decimal-a-binario
+  titulo: Decimal a Binario
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-14-raiz-cuadrada-entera
+  titulo: Raíz cuadrada entera
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-15-contar-caracteres
+  titulo: Contar caracteres
+  minutos: 20
+  bloom: 3
+- id: tp2-2026-16-cifrado-cesar
+  titulo: Cifrado César
+  minutos: 20
+  bloom: 3

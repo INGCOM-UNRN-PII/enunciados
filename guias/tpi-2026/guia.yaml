@@ -1,0 +1,115 @@
+nombre: TPI (2026) — Trabajo Práctico Integrador
+minutos_totales: 6540
+temas:
+- proyectos_integradores
+identificador: tpi-2026
+cursada: 2026
+ejercicios:
+- id: tpi-2026-consigna-unificada
+  titulo: TPI 2026 — Trabajo Práctico Integrador (Consigna Unificada)
+  minutos: 300
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-biblioteca
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Biblioteca Digital'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-clinica
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Clínica'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-ecommerce
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: E-commerce'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-energia
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Red de Energía'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-eventos
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Gestion de Eventos'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-hoteleria
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Hotelería'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-inmobiliaria
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Inmobiliaria'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-juego-cartas
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Juego de Cartas Competitivo'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-juego-mazmorras
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Juego de Mazmorras'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-logistica
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Logística'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-proyectos
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Proyectos'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-recursos-humanos
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Recursos Humanos'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-seguros
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Gestion de Seguros'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-con-agenda-tpi-vuelos
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Vuelos (MultiFly)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-practicas-tp8-2026-patrones
+  titulo: TPI 2026 — TP8 - Secuencias y Comportamientos
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-practicas-tp9-2026-agenda
+  titulo: TPI 2026 — TP9 - Agenda con Patrones
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-cadena-frio
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Cadena de Frio (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-ciberseguridad-soc
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: SOC de Ciberseguridad (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-distribucion-agua
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Distribución de Agua (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-educacion-virtual
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Educación Virtual (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-manufactura
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Manufactura (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-mercado-financiero
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Mercado Financiero (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-monitoreo-ambiental
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Monitoreo Ambiental (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-riesgo-crediticio
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Riesgo Crediticio (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-telecom-red
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Operación de Red Telecom (sin agenda)'
+  minutos: 240
+  bloom: 5
+- id: tpi-2026-sin-agenda-tpi-transito-inteligente
+  titulo: 'TPI 2026 — TPI 2026 - Anexo de Dominio: Transito Inteligente (sin agenda)'
+  minutos: 240
+  bloom: 5

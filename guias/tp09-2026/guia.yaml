@@ -1,0 +1,11 @@
+nombre: TP9 (2026) — Agenda con Patrones
+minutos_totales: 150
+temas:
+- patrones_diseno
+identificador: tp09-2026
+cursada: 2026
+ejercicios:
+- id: tp9-2026-agenda-con-patrones
+  titulo: TP9 — Agenda de Contactos con Patrones de Diseño
+  minutos: 150
+  bloom: 4

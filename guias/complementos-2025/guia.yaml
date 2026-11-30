@@ -1,0 +1,26 @@
+nombre: Prácticas y Evaluaciones Complementarias (2025)
+minutos_totales: 525
+temas:
+- cadenas
+- genericos_colecciones
+- persistencia
+- proyectos_integradores
+identificador: complementos-2025
+cursada: 2025
+ejercicios:
+- id: parcial1-2025-cadenas-char-array
+  titulo: Parcial 1 (2025) — Manejo de Cadenas con char[]
+  minutos: 90
+  bloom: 3
+- id: tp9-2025-caja-generica
+  titulo: Contenedor Genérico Caja<T> (Alternativa a null)
+  minutos: 45
+  bloom: 3
+- id: tp-persistencia-2025-map-objetos
+  titulo: Persistencia y Serialización de Objetos (Almacenable / Materializable)
+  minutos: 90
+  bloom: 4
+- id: tpi-2025-dominios-integradores
+  titulo: TPI (2025) — Consignas Integradoras por Dominio
+  minutos: 300
+  bloom: 5

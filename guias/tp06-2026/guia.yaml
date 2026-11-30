@@ -1,0 +1,11 @@
+nombre: TP6 (2026) — Orientación a Objetos II
+minutos_totales: 120
+temas:
+- herencia_polimorfismo
+identificador: tp06-2026
+cursada: 2026
+ejercicios:
+- id: tp6-2026-calculadora-oo
+  titulo: TP6 — Calculadora Orientada a Objetos, Hora y Rango
+  minutos: 120
+  bloom: 4

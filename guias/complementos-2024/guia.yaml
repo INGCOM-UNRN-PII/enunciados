@@ -1,0 +1,21 @@
+nombre: Prácticas Complementarias (2024)
+minutos_totales: 180
+temas:
+- oop_fundamentos
+- herencia_polimorfismo
+- estructuras_lineales
+identificador: complementos-2024
+cursada: 2024
+ejercicios:
+- id: tp5-2024-pensamiento-clases-objetos
+  titulo: TP5 (2024) — Pensamiento en Clases y Objetos I
+  minutos: 60
+  bloom: 2
+- id: tp7-2024-pensamiento-clases-objetos-ii
+  titulo: TP7 (2024) — Pensamiento en Clases y Objetos II (Herencia y Composición)
+  minutos: 60
+  bloom: 2
+- id: tp11-2024-estructuras-lineales
+  titulo: TP11 (2024) — Estructuras Lineales (Listas y Pila Dinámica)
+  minutos: 60
+  bloom: 4

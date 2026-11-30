@@ -1,0 +1,11 @@
+nombre: TP10 (2026) — Estructuras Lineales y Patrones
+minutos_totales: 150
+temas:
+- estructuras_lineales
+identificador: tp10-2026
+cursada: 2026
+ejercicios:
+- id: tp10-2026-estructuras-lineales
+  titulo: TP10 — Estructuras Lineales y Patrones
+  minutos: 150
+  bloom: 4

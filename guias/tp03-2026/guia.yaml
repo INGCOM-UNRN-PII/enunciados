@@ -1,0 +1,116 @@
+nombre: TP3 (2026) — Arreglos y Excepciones
+minutos_totales: 675
+temas:
+- excepciones
+- arreglos_matrices
+identificador: tp03-2026
+cursada: 2026
+ejercicios:
+- id: tp3-2026-1-ingreso-mejorado-ingresoapp
+  titulo: Ingreso mejorado (`IngresoApp`)
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-1-convertir-a-cadena
+  titulo: Convertir a cadena
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-2-cargar
+  titulo: Cargar
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-3-carga-aleatoria
+  titulo: Carga aleatoria
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-4-ordenar
+  titulo: Ordenar
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-5-sumar
+  titulo: Sumar
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-6-promediar
+  titulo: Promediar
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-7-maximo-minimo
+  titulo: Máximo / mínimo
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-8-valor-medio
+  titulo: Valor medio
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-9-redimension
+  titulo: Redimensión
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-10-remover
+  titulo: Remover
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-11-encontrar
+  titulo: Encontrar
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-12-invertir
+  titulo: Invertir
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-13-rotar
+  titulo: Rotar
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-14-filtrar-pares
+  titulo: Filtrar Pares
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-15-sin-duplicados
+  titulo: Sin Duplicados
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-2-16-interseccion
+  titulo: Intersección
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-3-1-crear-matriz
+  titulo: Crear Matriz
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-3-2-sumar-matrices
+  titulo: Sumar Matrices
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-3-3-diagonal-principal
+  titulo: Diagonal Principal
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-3-4-transpuesta
+  titulo: Transpuesta
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-3-5-buscar-valor
+  titulo: Buscar Valor
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-4-mas-ejercicios-masapp
+  titulo: Más ejercicios (`MasApp`)
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-4-1-suma-recursiva
+  titulo: Suma Recursiva
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-4-2-fibonacci-en-arreglo
+  titulo: Fibonacci en Arreglo
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-4-3-maximo-comun-divisor-mcd
+  titulo: Máximo Común Divisor (MCD)
+  minutos: 25
+  bloom: 3
+- id: tp3-2026-4-4-verificacion-de-orden
+  titulo: Verificación de Orden
+  minutos: 25
+  bloom: 3

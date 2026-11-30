@@ -1,0 +1,11 @@
+nombre: TP1 (2026) — Verificación y Primeros Pasos
+minutos_totales: 45
+temas:
+- entorno_y_gradle
+identificador: tp01-2026
+cursada: 2026
+ejercicios:
+- id: tp1-2026-primeros-pasos
+  titulo: TP1 — Verificación de entorno y primeros programas en Java
+  minutos: 45
+  bloom: 2
