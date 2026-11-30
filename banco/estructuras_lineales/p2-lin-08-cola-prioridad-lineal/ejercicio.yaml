@@ -1,0 +1,11 @@
+id: p2-lin-08-cola-prioridad-lineal
+titulo: "Cola con prioridad ordenada para turnos"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cola-prioridad
+publicar: true

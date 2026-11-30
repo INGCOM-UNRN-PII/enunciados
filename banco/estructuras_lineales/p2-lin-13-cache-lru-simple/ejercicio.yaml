@@ -1,0 +1,12 @@
+id: p2-lin-13-cache-lru-simple
+titulo: "Caché LRU de capacidad fija con lista doble y mapa"
+tema: estructuras_lineales
+bloom: 5
+minutos_estimados: 60
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - cache-lru
+  - lista-doble
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-lin-10-evaluador-postfijo
+titulo: "Evaluador de expresiones en notación postfija (RPN)"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - pila
+  - rpn
+publicar: true

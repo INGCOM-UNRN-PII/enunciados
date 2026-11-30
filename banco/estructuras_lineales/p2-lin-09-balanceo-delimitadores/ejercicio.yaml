@@ -1,0 +1,12 @@
+id: p2-lin-09-balanceo-delimitadores
+titulo: "Validador de delimitadores balanceados"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - pila
+  - parsing
+publicar: true

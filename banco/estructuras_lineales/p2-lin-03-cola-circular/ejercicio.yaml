@@ -1,0 +1,12 @@
+id: p2-lin-03-cola-circular
+titulo: "Cola acotada con buffer circular"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cola
+  - buffer-circular
+publicar: true

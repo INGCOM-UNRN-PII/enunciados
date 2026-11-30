@@ -1,0 +1,12 @@
+id: p2-lin-01-pila-arreglo
+titulo: "Pila genérica sobre arreglo redimensionable"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - pila
+  - arreglos
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-lin-02-pila-enlazada
+titulo: "Pila genérica con nodos enlazados"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - pila
+  - nodos-enlazados
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-lin-07-deque-circular
+titulo: "Doble cola (Deque) sobre arreglo circular"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - deque
+  - buffer-circular
+publicar: true

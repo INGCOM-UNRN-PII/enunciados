@@ -1,0 +1,11 @@
+id: p2-lin-06-lista-doble
+titulo: "Lista doblemente enlazada con iteración inversa"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - lista-doble
+publicar: true

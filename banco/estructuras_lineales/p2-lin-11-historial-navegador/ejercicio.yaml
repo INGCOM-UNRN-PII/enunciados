@@ -1,0 +1,12 @@
+id: p2-lin-11-historial-navegador
+titulo: "Historial de navegación con atrás y adelante"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - pila
+  - historial
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-lin-04-cola-enlazada
+titulo: "Cola genérica con nodos enlazados"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - cola
+  - nodos-enlazados
+publicar: true

@@ -1,0 +1,11 @@
+id: p2-lin-05-lista-simple
+titulo: "Lista simplemente enlazada genérica"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - lista-enlazada
+publicar: true

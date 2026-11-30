@@ -1,0 +1,12 @@
+id: p2-lin-12-buffer-circular-metricas
+titulo: "Buffer circular de métricas con ventana móvil"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - buffer-circular
+  - metricas
+publicar: true
