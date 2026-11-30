@@ -1,0 +1,13 @@
+id: p2-junit-07-parser-csv-notas
+titulo: "Parser de Actas de Notas CSV con assertIterableEquals"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - cadenas
+  - assertIterableEquals
+publicar: true

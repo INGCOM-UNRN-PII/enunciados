@@ -1,0 +1,13 @@
+id: p2-junit-15-maquina-expendedora
+titulo: "Máquina Expendedora con Pruebas de Borde"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - estados
+  - borde
+publicar: true

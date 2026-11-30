@@ -1,0 +1,13 @@
+id: p2-junit-09-control-stock
+titulo: "Control de Stock con Pruebas de Transición de Estado"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - fixtures
+  - invariantes
+publicar: true

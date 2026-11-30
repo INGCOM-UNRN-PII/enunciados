@@ -1,0 +1,13 @@
+id: p2-junit-14-importador-archivo
+titulo: "Importador de Productos desde Archivo con @TempDir"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - archivos
+  - tempdir
+publicar: true

@@ -1,0 +1,14 @@
+id: p2-junit-05-servicio-autenticacion
+titulo: "Servicio de Autenticación con Stubs de Repositorio y Reloj"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - dobles-de-prueba
+  - repositorio
+  - reloj
+publicar: true

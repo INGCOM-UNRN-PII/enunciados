@@ -1,0 +1,13 @@
+id: p2-junit-08-conversor-romanos
+titulo: "Conversor de Números Romanos con Regresión y @CsvSource"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - parametricos
+  - algoritmos
+publicar: true

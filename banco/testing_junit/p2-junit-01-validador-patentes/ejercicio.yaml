@@ -1,0 +1,13 @@
+id: p2-junit-01-validador-patentes
+titulo: "Validador de Patentes con Tests Parametrizados"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - parametricos
+  - cadenas
+publicar: true

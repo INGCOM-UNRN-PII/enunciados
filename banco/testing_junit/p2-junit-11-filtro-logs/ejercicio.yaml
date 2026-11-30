@@ -1,0 +1,13 @@
+id: p2-junit-11-filtro-logs
+titulo: "Filtro de Logs por Nivel y Rango Temporal"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - fixtures
+  - colecciones
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-junit-10-generador-cuotas
+titulo: "Generador de Plan de Cuotas sin Pérdida de Centavos"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - assertIterableEquals
+  - regresion
+publicar: true

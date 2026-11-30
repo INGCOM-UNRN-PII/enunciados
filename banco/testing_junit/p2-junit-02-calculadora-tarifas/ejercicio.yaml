@@ -1,0 +1,13 @@
+id: p2-junit-02-calculadora-tarifas
+titulo: "Calculadora de Tarifas de Envío con assertAll y CsvSource"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - assertAll
+  - parametricos
+publicar: true

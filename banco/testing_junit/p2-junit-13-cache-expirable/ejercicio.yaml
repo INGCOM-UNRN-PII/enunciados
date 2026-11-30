@@ -1,0 +1,14 @@
+id: p2-junit-13-cache-expirable
+titulo: "Caché con Expiración Determinística mediante Reloj"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 40
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - junit5
+  - dobles-de-prueba
+  - reloj
+  - genericos
+publicar: true

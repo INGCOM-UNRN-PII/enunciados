@@ -1,0 +1,13 @@
+id: p2-junit-03-descuento-carrito
+titulo: "Motor de Descuentos con Fixtures @BeforeEach"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - fixtures
+  - regresion
+publicar: true
