@@ -1,0 +1,13 @@
+id: p2-her-02-liquidacion-sueldos
+titulo: "Liquidación de Sueldos con Jerarquía Empleado"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - clase-abstracta
+  - super
+publicar: true

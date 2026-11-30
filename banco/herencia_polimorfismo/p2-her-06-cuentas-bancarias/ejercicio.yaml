@@ -1,0 +1,13 @@
+id: p2-her-06-cuentas-bancarias
+titulo: "Cuentas Bancarias Polimórficas: Caja de Ahorro y Cuenta Corriente"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - clase-abstracta
+  - override
+publicar: true

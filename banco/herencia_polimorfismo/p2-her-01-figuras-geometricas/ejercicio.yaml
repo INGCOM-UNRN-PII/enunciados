@@ -1,0 +1,13 @@
+id: p2-her-01-figuras-geometricas
+titulo: "Jerarquía de Figuras Geométricas y Área Total"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - clase-abstracta
+  - herencia
+publicar: true

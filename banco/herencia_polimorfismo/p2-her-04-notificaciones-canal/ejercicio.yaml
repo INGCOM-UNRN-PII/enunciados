@@ -1,0 +1,13 @@
+id: p2-her-04-notificaciones-canal
+titulo: "Notificaciones por Canal con Método Plantilla"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - template-method
+  - clase-abstracta
+publicar: true

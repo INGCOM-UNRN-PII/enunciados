@@ -1,0 +1,13 @@
+id: p2-her-03-medios-pago
+titulo: "Medios de Pago Polimórficos con Interfaz"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+  - polimorfismo
+publicar: true

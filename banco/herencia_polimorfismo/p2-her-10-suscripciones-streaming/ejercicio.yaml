@@ -1,0 +1,13 @@
+id: p2-her-10-suscripciones-streaming
+titulo: "Planes de Suscripción Streaming Polimórficos"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - clase-abstracta
+  - override
+publicar: true

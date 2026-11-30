@@ -1,0 +1,13 @@
+id: p2-her-05-tarifas-estacionamiento
+titulo: "Tarifas de Estacionamiento por Tipo de Vehículo"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - herencia
+  - super
+publicar: true

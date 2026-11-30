@@ -1,0 +1,13 @@
+id: p2-her-11-sensores-alarma
+titulo: "Central de Alarma con Sensores Polimórficos"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+  - polimorfismo
+publicar: true

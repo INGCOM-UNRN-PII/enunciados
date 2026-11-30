@@ -1,0 +1,13 @@
+id: p2-her-12-descuentos-compuestos
+titulo: "Reglas de Descuento Polimórficas y Compuestas"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 40
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+  - composicion
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-her-07-expresiones-aritmeticas
+titulo: "Árbol Polimórfico de Expresiones Aritméticas"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+  - arbol-sintactico
+publicar: true
