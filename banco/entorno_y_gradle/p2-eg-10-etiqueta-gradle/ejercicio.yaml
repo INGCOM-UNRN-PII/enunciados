@@ -1,0 +1,12 @@
+id: p2-eg-10-etiqueta-gradle
+titulo: "Coordenada de artefacto Gradle"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - gradle
+  - inmutabilidad
+publicar: true

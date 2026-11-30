@@ -1,0 +1,12 @@
+id: p2-eg-06-propiedades-entorno
+titulo: "Resolución de propiedades de entorno"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - configuracion
+  - entorno
+publicar: true

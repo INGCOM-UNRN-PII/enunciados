@@ -1,0 +1,12 @@
+id: p2-eg-03-calculadora-args
+titulo: "Calculadora por argumentos de consola"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - cli
+  - main-args
+publicar: true

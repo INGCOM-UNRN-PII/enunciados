@@ -1,0 +1,12 @@
+id: p2-eg-12-validador-clase-app
+titulo: "Convenciones de nombres de clases Java y App"
+tema: entorno_y_gradle
+bloom: 2
+minutos_estimados: 15
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - convenciones
+  - estilo
+publicar: true

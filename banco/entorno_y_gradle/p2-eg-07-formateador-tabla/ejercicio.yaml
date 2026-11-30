@@ -1,0 +1,12 @@
+id: p2-eg-07-formateador-tabla
+titulo: "Formateador de tabla por consola"
+tema: entorno_y_gradle
+bloom: 2
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - formato
+  - consola
+publicar: true

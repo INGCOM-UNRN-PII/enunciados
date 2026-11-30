@@ -1,0 +1,12 @@
+id: p2-eg-08-analizador-jvm
+titulo: "Diagnóstico de sistema operativo y memoria JVM"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - jvm
+  - entorno
+publicar: true

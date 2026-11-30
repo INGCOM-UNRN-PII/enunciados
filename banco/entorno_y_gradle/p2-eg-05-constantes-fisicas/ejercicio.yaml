@@ -1,0 +1,12 @@
+id: p2-eg-05-constantes-fisicas
+titulo: "Constantes físicas y conversiones básicas"
+tema: entorno_y_gradle
+bloom: 2
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - constantes
+  - tipos-basicos
+publicar: true

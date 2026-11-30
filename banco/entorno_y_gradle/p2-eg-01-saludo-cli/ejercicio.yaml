@@ -1,0 +1,12 @@
+id: p2-eg-01-saludo-cli
+titulo: "Saludo desde argumentos de línea de comandos"
+tema: entorno_y_gradle
+bloom: 2
+minutos_estimados: 15
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - cli
+  - main-args
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-eg-11-conversion-tipos
+titulo: "Conversión segura de tipos y porcentajes"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - tipos-basicos
+  - overflow
+publicar: true

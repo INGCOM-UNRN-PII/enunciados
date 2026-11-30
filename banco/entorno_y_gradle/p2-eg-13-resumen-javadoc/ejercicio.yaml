@@ -1,0 +1,12 @@
+id: p2-eg-13-resumen-javadoc
+titulo: "Extractor de texto limpio de bloques Javadoc"
+tema: entorno_y_gradle
+bloom: 4
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - javadoc
+  - documentacion
+publicar: true

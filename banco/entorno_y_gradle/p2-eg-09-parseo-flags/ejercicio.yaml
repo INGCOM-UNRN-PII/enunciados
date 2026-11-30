@@ -1,0 +1,12 @@
+id: p2-eg-09-parseo-flags
+titulo: "Lector de flags de línea de comandos"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cli
+  - main-args
+publicar: true

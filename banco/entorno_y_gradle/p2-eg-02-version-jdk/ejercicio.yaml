@@ -1,0 +1,12 @@
+id: p2-eg-02-version-jdk
+titulo: "Verificador de versión del JDK"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - jdk
+  - entorno
+publicar: true

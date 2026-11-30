@@ -1,0 +1,12 @@
+id: p2-eg-04-nombre-paquete
+titulo: "Validador de paquetes Java y ruta de directorios"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - paquetes
+  - estructura
+publicar: true

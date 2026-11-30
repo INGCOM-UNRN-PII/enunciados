@@ -1,0 +1,12 @@
+id: p2-eg-14-tiempo-ejecucion
+titulo: "Formateador de duración de ejecución"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - formato
+  - tiempo
+publicar: true
