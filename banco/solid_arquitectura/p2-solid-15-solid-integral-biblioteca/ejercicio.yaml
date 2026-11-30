@@ -1,0 +1,12 @@
+id: p2-solid-15-solid-integral-biblioteca
+titulo: "SOLID Integral — Refactorización completa de préstamos de biblioteca"
+tema: solid_arquitectura
+bloom: 5
+minutos_estimados: 75
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - solid
+  - arquitectura
+publicar: true

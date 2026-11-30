@@ -1,0 +1,12 @@
+id: p2-solid-09-isp-impresora-multifuncion
+titulo: "ISP — Segregación de capacidades en dispositivos de oficina"
+tema: solid_arquitectura
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - solid
+  - isp
+publicar: true

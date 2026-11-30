@@ -1,0 +1,12 @@
+id: p2-solid-05-ocp-validacion-pedidos
+titulo: "OCP — Pipeline de reglas de validación de pedidos"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - ocp
+publicar: true

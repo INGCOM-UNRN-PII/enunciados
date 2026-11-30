@@ -1,0 +1,12 @@
+id: p2-solid-10-isp-repositorio-lectura-escritura
+titulo: "ISP — Segregación de repositorios en lectura y escritura"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - isp
+publicar: true

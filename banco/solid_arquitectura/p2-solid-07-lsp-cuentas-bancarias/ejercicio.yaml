@@ -1,0 +1,12 @@
+id: p2-solid-07-lsp-cuentas-bancarias
+titulo: "LSP — Cuentas bancarias con contratos consistentes de extracción"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - lsp
+publicar: true

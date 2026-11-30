@@ -1,0 +1,12 @@
+id: p2-solid-08-lsp-vehiculos-flota
+titulo: "LSP — Vehículos de flota y capacidades sin sorpresas"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - lsp
+publicar: true

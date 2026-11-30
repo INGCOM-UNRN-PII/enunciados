@@ -1,0 +1,12 @@
+id: p2-solid-04-ocp-exportador-reportes
+titulo: "OCP — Exportador de reportes en múltiples formatos"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - ocp
+publicar: true

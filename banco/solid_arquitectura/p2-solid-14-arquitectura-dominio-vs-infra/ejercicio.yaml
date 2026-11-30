@@ -1,0 +1,12 @@
+id: p2-solid-14-arquitectura-dominio-vs-infra
+titulo: "Arquitectura — Separación Dominio vs Infraestructura en reservas de turnos"
+tema: solid_arquitectura
+bloom: 5
+minutos_estimados: 60
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - arquitectura
+  - dip
+publicar: true

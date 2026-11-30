@@ -1,0 +1,12 @@
+id: p2-solid-06-lsp-figuras-inmutables
+titulo: "LSP — Jerarquía de figuras sin violar contratos de área y perímetro"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - solid
+  - lsp
+publicar: true
