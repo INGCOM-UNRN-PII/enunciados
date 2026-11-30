@@ -1,0 +1,12 @@
+id: p2-arch-02-filtro-logs
+titulo: "Filtro de archivos de log por nivel"
+tema: archivos
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - logs
+publicar: true

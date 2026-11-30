@@ -1,0 +1,12 @@
+id: p2-arch-13-validador-estructura-csv
+titulo: "Validador de cantidad de columnas en CSV"
+tema: archivos
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - csv
+publicar: true

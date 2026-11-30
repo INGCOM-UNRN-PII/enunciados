@@ -1,0 +1,12 @@
+id: p2-arch-11-reemplazo-en-archivo
+titulo: "Reemplazo de texto en archivo"
+tema: archivos
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - strings
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-arch-07-unificador-archivos
+titulo: "Unificador de múltiples archivos de texto"
+tema: archivos
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - nio
+publicar: true

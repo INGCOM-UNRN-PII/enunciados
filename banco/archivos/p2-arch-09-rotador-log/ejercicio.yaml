@@ -1,0 +1,12 @@
+id: p2-arch-09-rotador-log
+titulo: "Registro incremental (append) y lectura de últimas líneas"
+tema: archivos
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - append
+publicar: true

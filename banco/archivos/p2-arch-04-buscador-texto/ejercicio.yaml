@@ -1,0 +1,12 @@
+id: p2-arch-04-buscador-texto
+titulo: "Buscador de subcadenas en archivo con número de línea"
+tema: archivos
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - busqueda
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-arch-06-lector-properties
+titulo: "Lector de archivo de propiedades clave=valor"
+tema: archivos
+bloom: 3
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - parsing
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-arch-01-contador-lineas
+titulo: "Contador de líneas no vacías y palabras en UTF-8"
+tema: archivos
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - nio
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-arch-05-copia-segura
+titulo: "Copia segura sin sobrescribir"
+tema: archivos
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - nio
+publicar: true

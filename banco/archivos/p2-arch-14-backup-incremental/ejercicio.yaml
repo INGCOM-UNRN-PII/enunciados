@@ -1,0 +1,12 @@
+id: p2-arch-14-backup-incremental
+titulo: "Sincronización incremental de archivos nuevos"
+tema: archivos
+bloom: 4
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - directorios
+publicar: true

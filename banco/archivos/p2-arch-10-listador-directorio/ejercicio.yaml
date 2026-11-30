@@ -1,0 +1,12 @@
+id: p2-arch-10-listador-directorio
+titulo: "Explorador de archivos por extensión en un directorio"
+tema: archivos
+bloom: 3
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - directorios
+publicar: true

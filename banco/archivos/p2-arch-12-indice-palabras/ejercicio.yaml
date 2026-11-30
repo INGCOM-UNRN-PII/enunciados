@@ -1,0 +1,12 @@
+id: p2-arch-12-indice-palabras
+titulo: "Generador de índice de frecuencia de palabras en archivo"
+tema: archivos
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - frecuencia
+publicar: true

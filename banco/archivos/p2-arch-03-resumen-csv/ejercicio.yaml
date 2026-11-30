@@ -1,0 +1,12 @@
+id: p2-arch-03-resumen-csv
+titulo: "Procesador de ventas CSV"
+tema: archivos
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - csv
+publicar: true
