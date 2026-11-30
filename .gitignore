@@ -1,0 +1,13 @@
+# Salida del sitio HTML generado por `deckard export html`
+_build
+sitio/
+export/*
+
+# Python
+__pycache__/
+*.pyc
+
+# Gradle / Java
+.gradle/
+build/
+*.class

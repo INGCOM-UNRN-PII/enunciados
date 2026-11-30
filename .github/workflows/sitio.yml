@@ -1,0 +1,72 @@
+# Sitio del banco: `deckard export html` genera desde banco/, guias/ y temas.yaml el sitio HTML
+# completo (páginas, .md/.json/.ripkg por ejercicio y paquetes/catalogo.json), sin MyST ni Node.
+name: Sitio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@befb967a4015fcf11be7721d504b850944add862
+  BASE_URL: /${{ github.event.repository.name }}
+
+jobs:
+  construir:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/checkout@v7
+        with:
+          repository: INGCOM-UNRN-PII/INGCOM-UNRN-PII.github.io
+          path: .apunte
+
+      - name: Instalar uv
+        uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.12"
+
+      - name: Lint del banco
+        run: uvx --from "$DECKARD" deckard bank lint --apunte .apunte --max 100
+
+      - name: Sitio HTML, paquetes .ripkg y catálogo
+        run: >-
+          uvx --from "$DECKARD" deckard export html
+          --apunte .apunte --theme default --base-url "$BASE_URL" --salida _build/html
+
+      - name: Preparar la verificación de enlaces
+        run: |
+          mkdir -p _verificar
+          ln -s "$PWD/_build/html" "_verificar$BASE_URL"
+
+      - name: Enlaces internos
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --no-progress --root-dir ${{ github.workspace }}/_verificar '_build/html/**/*.html'
+          fail: false
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _build/html
+
+  desplegar:
+    if: github.event_name != 'pull_request'
+    needs: construir
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v5
