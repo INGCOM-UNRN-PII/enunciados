@@ -1,0 +1,13 @@
+id: p2-cont-10-billetera-limites
+titulo: "Billetera Virtual con Límite Diario por Reloj"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 45
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - contratos
+  - tell-dont-ask
+  - reloj
+publicar: true

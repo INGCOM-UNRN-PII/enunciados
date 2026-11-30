@@ -1,0 +1,13 @@
+id: p2-cont-01-dinero-inmutable
+titulo: "Objeto Valor Inmutable Dinero"
+tema: oop_contratos
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - value-object
+publicar: true

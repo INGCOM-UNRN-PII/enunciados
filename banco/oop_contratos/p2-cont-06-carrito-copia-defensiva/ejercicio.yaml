@@ -1,0 +1,13 @@
+id: p2-cont-06-carrito-copia-defensiva
+titulo: "Orden de Compra con Copias Defensivas"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - copia-defensiva
+  - encapsulamiento
+publicar: true

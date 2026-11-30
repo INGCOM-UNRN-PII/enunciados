@@ -1,0 +1,13 @@
+id: p2-cont-04-temperatura-inmutable
+titulo: "Objeto Valor Temperatura con Invariante Física"
+tema: oop_contratos
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - value-object
+publicar: true

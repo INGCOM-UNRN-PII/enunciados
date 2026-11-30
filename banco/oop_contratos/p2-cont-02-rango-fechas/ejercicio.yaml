@@ -1,0 +1,13 @@
+id: p2-cont-02-rango-fechas
+titulo: "Objeto Valor Inmutable RangoFechas"
+tema: oop_contratos
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - invariantes
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-cont-03-cuenta-bancaria-contrato
+titulo: "Cuenta Bancaria con Tell Don't Ask y Contratos"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - tell-dont-ask
+  - invariantes
+publicar: true

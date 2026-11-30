@@ -1,0 +1,13 @@
+id: p2-cont-08-fraccion-irreducible
+titulo: "Objeto Valor Inmutable Fracción Irreducible"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - invariantes
+publicar: true

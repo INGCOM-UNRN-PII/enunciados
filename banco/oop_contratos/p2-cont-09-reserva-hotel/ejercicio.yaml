@@ -1,0 +1,13 @@
+id: p2-cont-09-reserva-hotel
+titulo: "Reserva de Hotel con Contratos de Capacidad y Estado"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - tell-dont-ask
+  - invariantes
+publicar: true

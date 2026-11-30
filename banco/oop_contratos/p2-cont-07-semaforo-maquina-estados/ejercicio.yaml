@@ -1,0 +1,13 @@
+id: p2-cont-07-semaforo-maquina-estados
+titulo: "Semáforo con Encapsulamiento de Transiciones"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - contratos
+  - tell-dont-ask
+  - estados
+publicar: true

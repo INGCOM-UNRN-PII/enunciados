@@ -1,0 +1,13 @@
+id: p2-cont-05-coordenada-gps
+titulo: "Objeto Valor Coordenada GPS y Distancia Haversine"
+tema: oop_contratos
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - value-object
+  - invariantes
+publicar: true
