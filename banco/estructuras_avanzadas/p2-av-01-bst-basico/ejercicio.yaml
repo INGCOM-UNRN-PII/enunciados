@@ -1,0 +1,12 @@
+id: p2-av-01-bst-basico
+titulo: "Árbol Binario de Búsqueda: inserción, búsqueda y recorridos"
+tema: estructuras_avanzadas
+bloom: 3
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - bst
+  - arboles
+publicar: true

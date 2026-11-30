@@ -1,0 +1,12 @@
+id: p2-av-05-tabla-hash-encadenamiento
+titulo: "Tabla Hash con encadenamiento separado y rehashing"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 55
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - hash-table
+  - diccionario
+publicar: true

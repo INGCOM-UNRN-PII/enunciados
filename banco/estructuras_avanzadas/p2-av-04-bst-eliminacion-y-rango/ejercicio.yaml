@@ -1,0 +1,12 @@
+id: p2-av-04-bst-eliminacion-y-rango
+titulo: "Eliminación de nodos y búsqueda por rango en BST"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - bst
+  - eliminacion
+publicar: true

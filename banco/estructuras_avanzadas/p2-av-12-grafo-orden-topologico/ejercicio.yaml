@@ -1,0 +1,12 @@
+id: p2-av-12-grafo-orden-topologico
+titulo: "Ordenamiento topológico de dependencias (Kahn)"
+tema: estructuras_avanzadas
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - grafo-dirigido
+  - orden-topologico
+publicar: true

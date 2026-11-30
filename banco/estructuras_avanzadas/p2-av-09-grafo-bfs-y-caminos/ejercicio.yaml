@@ -1,0 +1,12 @@
+id: p2-av-09-grafo-bfs-y-caminos
+titulo: "Recorrido BFS y camino más corto sin peso"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - grafo
+  - bfs
+publicar: true

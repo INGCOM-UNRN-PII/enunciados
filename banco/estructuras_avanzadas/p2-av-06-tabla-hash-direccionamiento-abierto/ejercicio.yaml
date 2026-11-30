@@ -1,0 +1,12 @@
+id: p2-av-06-tabla-hash-direccionamiento-abierto
+titulo: "Tabla Hash con direccionamiento abierto (linear probing)"
+tema: estructuras_avanzadas
+bloom: 5
+minutos_estimados: 60
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - hash-table
+  - linear-probing
+publicar: true

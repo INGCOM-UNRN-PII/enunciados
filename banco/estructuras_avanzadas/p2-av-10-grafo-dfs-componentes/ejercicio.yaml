@@ -1,0 +1,12 @@
+id: p2-av-10-grafo-dfs-componentes
+titulo: "Recorrido DFS y componentes conexas"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - grafo
+  - dfs
+publicar: true

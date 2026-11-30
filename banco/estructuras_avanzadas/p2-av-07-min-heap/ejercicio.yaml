@@ -1,0 +1,12 @@
+id: p2-av-07-min-heap
+titulo: "Montículo binario mínimo (Min-Heap)"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - heap
+  - cola-prioridad
+publicar: true

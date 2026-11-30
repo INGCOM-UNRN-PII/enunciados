@@ -1,0 +1,12 @@
+id: p2-av-02-bst-altura-y-hojas
+titulo: "Métricas estructurales de un BST: altura, hojas y nivel"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - bst
+  - bfs
+publicar: true

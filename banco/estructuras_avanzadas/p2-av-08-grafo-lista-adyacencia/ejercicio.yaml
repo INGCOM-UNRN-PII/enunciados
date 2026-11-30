@@ -1,0 +1,12 @@
+id: p2-av-08-grafo-lista-adyacencia
+titulo: "Grafo no dirigido con lista de adyacencia"
+tema: estructuras_avanzadas
+bloom: 3
+minutos_estimados: 40
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - grafo
+  - lista-adyacencia
+publicar: true

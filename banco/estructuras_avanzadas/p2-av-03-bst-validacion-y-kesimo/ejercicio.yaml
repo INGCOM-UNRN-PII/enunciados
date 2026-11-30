@@ -1,0 +1,12 @@
+id: p2-av-03-bst-validacion-y-kesimo
+titulo: "Validación de propiedad BST y k-ésimo elemento menor"
+tema: estructuras_avanzadas
+bloom: 5
+minutos_estimados: 50
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - bst
+  - validacion
+publicar: true
