@@ -1,0 +1,102 @@
+# Temario del banco de Programación 2 (Java / OOP): lo lee `deckard export html` para el sitio.
+# `requiere` son los prerrequisitos de cada tema; `apunte` enlaza páginas activas en el TOC de
+# INGCOM-UNRN-PII/INGCOM-UNRN-PII.github.io.
+
+sitios:
+  apunte: https://ingcom-unrn-pii.github.io
+  enunciados: https://ingcom-unrn-pii.github.io/enunciados
+
+temas:
+  entorno_y_gradle:
+    titulo: "Entorno JDK, Gradle y Primeros Pasos"
+    requiere: []
+    apunte: [guias/instalacion_jdk.md, guias/instalacion_intellij.md, parte_1/07_gradle.md]
+
+  fundamentos_java:
+    titulo: "Java desde C: Sintaxis, Métodos y Control"
+    requiere: [entorno_y_gradle]
+    apunte:
+      - parte_1/02_lenguaje.md
+      - parte_1/03_tipos_de_datos.md
+      - parte_1/04_metodos.md
+      - parte_1/05_sintaxis_control.md
+      - referencia/01_java_como_c.md
+
+  arreglos_matrices:
+    titulo: "Arreglos y Matrices"
+    requiere: [fundamentos_java]
+    apunte: [parte_1/09_arreglos.md]
+
+  cadenas:
+    titulo: "Cadenas de Caracteres y String"
+    requiere: [arreglos_matrices]
+    apunte: [parte_1/03_tipos_de_datos.md, parte_1/09_arreglos.md]
+
+  excepciones:
+    titulo: "Manejo de Excepciones"
+    requiere: [fundamentos_java]
+    apunte: [parte_1/10_excepciones.md, parte_2/06_excepciones.md]
+
+  testing_junit:
+    titulo: "Testing Unitario con JUnit"
+    requiere: [entorno_y_gradle, excepciones]
+    apunte: [parte_1/08_junit.md, parte_1/11_testing.md, parte_3/11_oop_testing.md]
+
+  archivos:
+    titulo: "Archivos y Flujos de Entrada/Salida"
+    requiere: [arreglos_matrices, excepciones]
+    apunte: [parte_1/12_archivos.md]
+
+  oop_fundamentos:
+    titulo: "Objetos, Clases y Encapsulamiento"
+    requiere: [arreglos_matrices, excepciones, testing_junit]
+    apunte: [parte_2/01_oop_fundamentos.md, parte_2/02_oop_relaciones.md, parte_2/03_sintaxis_clases.md]
+
+  oop_contratos:
+    titulo: "Contratos, Inmutabilidad y Diseño OOP"
+    requiere: [oop_fundamentos]
+    apunte: [parte_3/08_oop_refactoring.md, parte_3/13_oop_contratos.md]
+
+  herencia_polimorfismo:
+    titulo: "Herencia, Clases Abstractas y Polimorfismo"
+    requiere: [oop_fundamentos]
+    apunte: [parte_2/04_oop_herencia_polimorfismo.md, parte_2/05_herencia_polimorfismo.md]
+
+  genericos_colecciones:
+    titulo: "Genéricos, Iteradores y Colecciones"
+    requiere: [herencia_polimorfismo]
+    apunte: [parte_2/07_colecciones_genericos.md, parte_2/08_genericos.md]
+
+  solid_arquitectura:
+    titulo: "Principios SOLID y Arquitectura"
+    requiere: [herencia_polimorfismo, oop_contratos]
+    apunte: [parte_3/09_oop_solid.md, parte_3/12_oop_antipatrones.md]
+
+  patrones_diseno:
+    titulo: "Patrones de Diseño (GoF)"
+    requiere: [genericos_colecciones, solid_arquitectura]
+    apunte:
+      - parte_4/indice.md
+      - parte_4/creacionales/indice.md
+      - parte_4/estructurales/indice.md
+      - parte_4/comportamiento/indice.md
+
+  estructuras_lineales:
+    titulo: "TDA y Estructuras Lineales"
+    requiere: [genericos_colecciones, patrones_diseno]
+    apunte: [parte_5/1_intro_tda.md, parte_5/2_tipos_abstractos.md, parte_5/4_estructuras.md]
+
+  estructuras_avanzadas:
+    titulo: "Árboles, Diccionarios y Grafos"
+    requiere: [estructuras_lineales]
+    apunte: [parte_5/3_algoritmos.md, parte_5/5_avanzadas.md]
+
+  persistencia:
+    titulo: "Persistencia y Serialización de Objetos"
+    requiere: [archivos, genericos_colecciones]
+    apunte: [parte_1/12_archivos.md, parte_2/07_colecciones_genericos.md]
+
+  proyectos_integradores:
+    titulo: "Proyectos Integradores (TPI)"
+    requiere: [patrones_diseno, estructuras_lineales, persistencia]
+    apunte: [proyectos/TPI-proyectos.md, proyectos/TPI-2025.md]
