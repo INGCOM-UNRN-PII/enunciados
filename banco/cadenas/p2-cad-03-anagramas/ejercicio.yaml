@@ -1,0 +1,12 @@
+id: p2-cad-03-anagramas
+titulo: "Detector de anagramas"
+tema: cadenas
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - strings
+  - frecuencia
+publicar: true

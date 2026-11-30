@@ -1,0 +1,14 @@
+# Parser de línea CSV con comillas
+
+Implementá en el paquete `ar.unrn` la clase `ParserLineaCsv` con:
+
+- `public static List<String> dividirCampos(String linea)`
+
+## Reglas
+- Si `linea` es `null`, lanzá `IllegalArgumentException`.
+- Si `linea` es `""`, retorná una lista vacía (`List.of()`).
+- Separá por comas `','`.
+- Si un campo comienza con `'"'`, se considera entrecomillado hasta su comilla de cierre:
+  - Las comas dentro de comillas forman parte del campo.
+  - Dos comillas seguidas `""` dentro de un campo entrecomillado representan una comilla literal `'"'`.
+  - Si una comilla de apertura no tiene cierre, lanzá `IllegalArgumentException`.

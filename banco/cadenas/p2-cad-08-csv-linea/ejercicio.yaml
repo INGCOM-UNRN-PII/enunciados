@@ -1,0 +1,12 @@
+id: p2-cad-08-csv-linea
+titulo: "Parser de línea CSV con comillas"
+tema: cadenas
+bloom: 5
+minutos_estimados: 35
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - parsing
+  - csv
+publicar: true

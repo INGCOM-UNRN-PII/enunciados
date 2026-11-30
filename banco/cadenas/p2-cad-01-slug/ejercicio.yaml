@@ -1,0 +1,12 @@
+id: p2-cad-01-slug
+titulo: "Generador de slugs URL"
+tema: cadenas
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - strings
+  - normalizacion
+publicar: true

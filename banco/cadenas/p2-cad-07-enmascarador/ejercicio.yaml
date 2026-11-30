@@ -1,0 +1,12 @@
+id: p2-cad-07-enmascarador
+titulo: "Enmascarador de datos sensibles"
+tema: cadenas
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - strings
+  - formato
+publicar: true

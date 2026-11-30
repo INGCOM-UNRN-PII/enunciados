@@ -1,0 +1,12 @@
+id: p2-cad-02-rle
+titulo: "Compresión y descompresión RLE"
+tema: cadenas
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - stringbuilder
+  - compresion
+publicar: true

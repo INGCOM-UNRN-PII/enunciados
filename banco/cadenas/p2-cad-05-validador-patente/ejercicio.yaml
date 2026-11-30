@@ -1,0 +1,12 @@
+id: p2-cad-05-validador-patente
+titulo: "Validador y normalizador de patentes argentinas"
+tema: cadenas
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - validacion
+  - strings
+publicar: true
