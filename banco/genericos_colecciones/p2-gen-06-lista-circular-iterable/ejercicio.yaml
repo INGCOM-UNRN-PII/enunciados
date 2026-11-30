@@ -1,0 +1,13 @@
+id: p2-gen-06-lista-circular-iterable
+titulo: "Contenedor de Capacidad Fija con Iterable e Iterator Propio"
+tema: genericos_colecciones
+bloom: 5
+minutos_estimados: 45
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - genericos
+  - iterable
+  - iterator
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-gen-03-utilidades-listas
+titulo: "Utilidades Genéricas para Listas (Filtrar, Mapear, Sin Duplicados)"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - genericos
+  - metodos-genericos
+  - colecciones
+publicar: true

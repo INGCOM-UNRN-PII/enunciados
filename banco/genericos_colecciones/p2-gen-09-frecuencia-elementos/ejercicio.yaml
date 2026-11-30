@@ -1,0 +1,13 @@
+id: p2-gen-09-frecuencia-elementos
+titulo: "Contador de Frecuencias Genérico con Map"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - genericos
+  - map
+  - wildcards
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-gen-04-wildcards-numeros
+titulo: "Wildcards Acotados (? extends y ? super) con Números"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - genericos
+  - wildcards
+  - pecs
+publicar: true

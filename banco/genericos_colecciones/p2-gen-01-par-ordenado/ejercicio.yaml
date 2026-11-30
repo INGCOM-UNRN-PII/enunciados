@@ -1,0 +1,13 @@
+id: p2-gen-01-par-ordenado
+titulo: "Clase Genérica Inmutable Par<K, V>"
+tema: genericos_colecciones
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - genericos
+  - inmutabilidad
+  - value-object
+publicar: true

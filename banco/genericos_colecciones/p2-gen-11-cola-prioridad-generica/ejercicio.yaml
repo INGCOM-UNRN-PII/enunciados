@@ -1,0 +1,13 @@
+id: p2-gen-11-cola-prioridad-generica
+titulo: "Cola de Prioridad Genérica con Comparator"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - genericos
+  - comparator
+  - colecciones
+publicar: true

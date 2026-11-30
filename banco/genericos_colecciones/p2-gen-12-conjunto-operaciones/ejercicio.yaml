@@ -1,0 +1,13 @@
+id: p2-gen-12-conjunto-operaciones
+titulo: "Operaciones Genéricas sobre Conjuntos (Set)"
+tema: genericos_colecciones
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - genericos
+  - set
+  - wildcards
+publicar: true

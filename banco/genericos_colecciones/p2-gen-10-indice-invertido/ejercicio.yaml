@@ -1,0 +1,13 @@
+id: p2-gen-10-indice-invertido
+titulo: "Índice Invertido Genérico con Intersección de Sets"
+tema: genericos_colecciones
+bloom: 5
+minutos_estimados: 45
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - genericos
+  - map
+  - set
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-gen-05-catalogo-comparable
+titulo: "Catálogo Ordenable con Comparable y Comparator"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - genericos
+  - comparable
+  - comparator
+publicar: true

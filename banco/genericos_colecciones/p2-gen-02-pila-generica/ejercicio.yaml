@@ -1,0 +1,13 @@
+id: p2-gen-02-pila-generica
+titulo: "Pila Genérica Pila<T> con Excepción Propia"
+tema: genericos_colecciones
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - genericos
+  - estructuras
+  - excepciones
+publicar: true

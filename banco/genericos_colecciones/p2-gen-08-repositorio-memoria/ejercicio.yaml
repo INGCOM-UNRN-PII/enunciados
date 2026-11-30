@@ -1,0 +1,14 @@
+id: p2-gen-08-repositorio-memoria
+titulo: "Repositorio Genérico Acotado en Memoria"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - genericos
+  - bounded-type
+  - optional
+  - map
+publicar: true
