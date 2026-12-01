@@ -1,0 +1,12 @@
+id: p2-cont-19-cupon-descuento
+titulo: "Cupón de Descuento con Vigencia y Usos"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - reglas-negocio
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-cont-11-porcentaje
+titulo: "Objeto Valor Inmutable Porcentaje"
+tema: oop_contratos
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - value-object
+publicar: true

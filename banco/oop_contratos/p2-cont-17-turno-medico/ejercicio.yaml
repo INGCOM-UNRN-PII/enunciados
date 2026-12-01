@@ -1,0 +1,13 @@
+id: p2-cont-17-turno-medico
+titulo: "Turno Médico con Reglas de Estado"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - tell-dont-ask
+  - maquina-estados
+publicar: true

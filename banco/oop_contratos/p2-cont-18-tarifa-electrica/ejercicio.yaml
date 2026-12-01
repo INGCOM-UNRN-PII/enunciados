@@ -1,0 +1,13 @@
+id: p2-cont-18-tarifa-electrica
+titulo: "Tarifa Eléctrica Escalonada Inmutable"
+tema: oop_contratos
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - value-object
+publicar: true

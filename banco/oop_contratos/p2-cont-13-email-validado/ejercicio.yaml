@@ -1,0 +1,13 @@
+id: p2-cont-13-email-validado
+titulo: "Objeto Valor Inmutable Email"
+tema: oop_contratos
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - value-object
+publicar: true

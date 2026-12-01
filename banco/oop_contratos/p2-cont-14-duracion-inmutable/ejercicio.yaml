@@ -1,0 +1,13 @@
+id: p2-cont-14-duracion-inmutable
+titulo: "Objeto Valor Inmutable Duracion"
+tema: oop_contratos
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - value-object
+publicar: true

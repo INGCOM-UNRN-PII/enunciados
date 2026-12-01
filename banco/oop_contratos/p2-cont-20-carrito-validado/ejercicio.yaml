@@ -1,0 +1,13 @@
+id: p2-cont-20-carrito-validado
+titulo: "Carrito Validado con Tope y Cantidades"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 50
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - contratos
+  - copia-defensiva
+  - invariantes
+publicar: true

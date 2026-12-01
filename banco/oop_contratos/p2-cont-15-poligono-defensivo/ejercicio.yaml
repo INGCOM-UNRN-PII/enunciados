@@ -1,0 +1,13 @@
+id: p2-cont-15-poligono-defensivo
+titulo: "Polígono Inmutable con Copia Defensiva"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - copia-defensiva
+  - inmutabilidad
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-cont-16-pedido-inmutable
+titulo: "Pedido Inmutable con Transiciones de Estado"
+tema: oop_contratos
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - contratos
+  - inmutabilidad
+  - tell-dont-ask
+publicar: true
