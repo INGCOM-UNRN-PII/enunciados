@@ -2,6 +2,26 @@
 
 Implementá en `ar.unrn` un repositorio de líneas en archivo que permita agregar eventos y consultarlos de forma paginada sin cargar todas las líneas en memoria mediante `BufferedReader` / `Files.lines`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class Pagina<T> <<record>>
+  class RepositorioEventosPaginado {
+    + <<create>> RepositorioEventosPaginado(Path)
+    + agregar(String) : void
+    + leerPagina(int, int) : Pagina<String>
+  }
+}
+RepositorioEventosPaginado ..> Pagina
+```
+
 ## Especificación
 
 1. `Pagina<T>` (record): `(int numeroPagina, int tamanioPagina, List<T> elementos, boolean tieneSiguiente)`.

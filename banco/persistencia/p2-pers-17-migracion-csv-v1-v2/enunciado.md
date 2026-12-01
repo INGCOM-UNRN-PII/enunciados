@@ -2,6 +2,24 @@
 
 Implementá en `ar.unrn` un migrador de archivos CSV desde el formato v1 (`id,nombre,precio`) al formato v2 (`id,nombre,precio,moneda,activo`).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class MigradorCsvProductos {
+    + migrar(Path, Path, String) : ResultadoMigracion
+  }
+  class ResultadoMigracion <<record>>
+}
+MigradorCsvProductos ..> ResultadoMigracion
+```
+
 ## Especificación
 
 1. `ResultadoMigracion` (record): `(int filasMigradas, int filasOmitidas)`.

@@ -2,6 +2,23 @@
 
 Implementá en el paquete `ar.unrn` la clase `LogRotativo` que escriba líneas en un archivo base (ej. `app.log`) y rote los archivos cuando el tamaño del archivo base alcance o supere `maxBytes`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class LogRotativo {
+    + <<create>> LogRotativo(Path, long, int)
+    + escribir(String) : void
+  }
+}
+```
+
 ## Requisitos
 
 - `public LogRotativo(Path archivoBase, long maxBytes, int maxBackups)`:

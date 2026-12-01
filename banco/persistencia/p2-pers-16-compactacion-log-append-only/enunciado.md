@@ -2,6 +2,26 @@
 
 Implementá en `ar.unrn` un almacén clave-valor basado en un log append-only (`SET|clave|valor` y `DEL|clave`) con operación de compactación que reescriba el archivo conservando únicamente el estado vigente.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class AlmacenLogCompactable {
+    + <<create>> AlmacenLogCompactable(Path)
+    + put(String, String) : void
+    + delete(String) : void
+    + get(String) : Optional<String>
+    + compactar() : int
+  }
+}
+```
+
 ## Especificación
 
 1. `AlmacenLogCompactable`:

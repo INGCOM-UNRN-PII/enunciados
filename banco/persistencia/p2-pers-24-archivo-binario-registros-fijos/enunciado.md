@@ -2,6 +2,27 @@
 
 Implementá en `ar.unrn` un almacén binario usando `RandomAccessFile` donde cada registro ocupa un tamaño fijo en bytes: `int id` (4 bytes) + `double saldo` (8 bytes) + `boolean activo` (1 byte) = **13 bytes por registro**.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class AlmacenCuentasBinario {
+    + <<create>> AlmacenCuentasBinario(Path)
+    + escribirEnPosicion(int, CuentaBinaria) : void
+    + leerEnPosicion(int) : Optional<CuentaBinaria>
+    + cantidadRegistros() : long
+  }
+  class CuentaBinaria <<record>>
+}
+AlmacenCuentasBinario ..> CuentaBinaria
+```
+
 ## Especificación
 
 1. `CuentaBinaria` (record): `(int id, double saldo, boolean activo)`.

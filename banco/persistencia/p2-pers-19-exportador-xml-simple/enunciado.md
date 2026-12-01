@@ -2,6 +2,25 @@
 
 Implementá en `ar.unrn` un serializador y deserializador XML simple para un catálogo de libros, escapando y desescapando correctamente `&`, `<`, `>`, `"` y `'`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class CatalogoXml {
+    + exportar(Path, List<Libro>) : void
+    + importar(Path) : List<Libro>
+  }
+  class Libro <<record>>
+}
+CatalogoXml ..> Libro
+```
+
 ## Especificación
 
 1. `Libro` (record): `(String isbn, String titulo, int anio)`.

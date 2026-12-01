@@ -2,6 +2,30 @@
 
 Implementá en `ar.unrn` un repositorio de documentos persistido en archivo que utilice versionado optimista para detectar actualizaciones concurrentes obsoletas.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class DocumentoVersionado <<record>>
+  class RepositorioVersionadoArchivo {
+    + <<create>> RepositorioVersionadoArchivo(Path)
+    + crear(String, String) : DocumentoVersionado
+    + leer(String) : Optional<DocumentoVersionado>
+    + actualizar(String, String, int) : DocumentoVersionado
+  }
+  class ConflictoVersionException <<exception>>
+}
+class RuntimeException #f4f4f4
+RuntimeException <|-- ConflictoVersionException
+RepositorioVersionadoArchivo ..> DocumentoVersionado
+```
+
 ## Especificación
 
 1. `ConflictoVersionException` (checked o runtime exception — usá `RuntimeException`).

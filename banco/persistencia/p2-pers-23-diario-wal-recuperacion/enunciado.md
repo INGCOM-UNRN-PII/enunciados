@@ -2,6 +2,26 @@
 
 Implementá en `ar.unrn` un registro de saldos con Write-Ahead Log (WAL) que soporte transacciones `BEGIN` / `DEPOSIT` / `COMMIT` y recupere solo las transacciones confirmadas (`COMMIT`) al reiniciar.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class BancoWal {
+    + <<create>> BancoWal(Path)
+    + iniciarTransaccion() : long
+    + acreditar(long, String, double) : void
+    + confirmar(long) : void
+    + saldo(String) : double
+  }
+}
+```
+
 ## Especificación
 
 1. `BancoWal`:

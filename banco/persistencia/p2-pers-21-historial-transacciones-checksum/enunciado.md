@@ -2,6 +2,29 @@
 
 Implementá en `ar.unrn` un historial de transacciones persistido en archivo donde cada línea incluye un checksum `CRC32` para detectar corrupción o manipulación externa.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class HistorialTransaccionesChecksum {
+    + <<create>> HistorialTransaccionesChecksum(Path)
+    + registrar(TransaccionRegistrada) : void
+    + leerTodas() : List<TransaccionRegistrada>
+  }
+  class TransaccionRegistrada <<record>>
+  class CorrupcionDatosException <<exception>>
+}
+class RuntimeException #f4f4f4
+RuntimeException <|-- CorrupcionDatosException
+HistorialTransaccionesChecksum ..> TransaccionRegistrada
+```
+
 ## Especificación
 
 1. `TransaccionRegistrada` (record): `(String id, String cuenta, double monto)`.

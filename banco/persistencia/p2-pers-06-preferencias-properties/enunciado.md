@@ -2,6 +2,28 @@
 
 Implementá en el paquete `ar.unrn` la clase `GestorPreferencias` respaldada por un archivo `.properties` (`java.util.Properties`).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class GestorPreferencias {
+    + <<create>> GestorPreferencias(Path)
+    + establecer(String, String) : void
+    + obtenerTexto(String, String) : String
+    + obtenerEntero(String, int) : int
+    + obtenerBooleano(String, boolean) : boolean
+    + guardar() : void
+    + recargar() : void
+  }
+}
+```
+
 ## Requisitos
 
 - `public GestorPreferencias(Path archivo)`: si el archivo existe, lo carga automáticamente en UTF-8; si no existe, inicia vacío.
