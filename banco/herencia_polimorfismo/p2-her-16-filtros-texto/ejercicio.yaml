@@ -1,0 +1,13 @@
+id: p2-her-16-filtros-texto
+titulo: "Pipeline de Filtros de Texto"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+  - cadenas
+publicar: true

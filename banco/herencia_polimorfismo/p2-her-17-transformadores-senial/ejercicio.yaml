@@ -1,0 +1,13 @@
+id: p2-her-17-transformadores-senial
+titulo: "Transformadores de Señal (Template Method)"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - herencia
+  - template-method
+  - polimorfismo
+publicar: true

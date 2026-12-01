@@ -1,0 +1,12 @@
+id: p2-her-21-penalidades-transito
+titulo: "Penalidades de Tránsito e Historial de Conductor"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - herencia
+  - polimorfismo
+publicar: true

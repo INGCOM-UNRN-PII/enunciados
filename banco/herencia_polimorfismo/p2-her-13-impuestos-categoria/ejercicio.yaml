@@ -1,0 +1,12 @@
+id: p2-her-13-impuestos-categoria
+titulo: "Impuestos Polimórficos por Categoría Fiscal"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+publicar: true

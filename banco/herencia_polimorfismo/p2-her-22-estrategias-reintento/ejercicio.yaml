@@ -1,0 +1,13 @@
+id: p2-her-22-estrategias-reintento
+titulo: "Estrategias Polimórficas de Reintento"
+tema: herencia_polimorfismo
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+  - strategy
+publicar: true

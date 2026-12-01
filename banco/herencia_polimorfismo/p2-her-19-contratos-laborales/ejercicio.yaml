@@ -1,0 +1,12 @@
+id: p2-her-19-contratos-laborales
+titulo: "Contratos Laborales y Liquidación Mensual"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - herencia
+  - polimorfismo
+publicar: true

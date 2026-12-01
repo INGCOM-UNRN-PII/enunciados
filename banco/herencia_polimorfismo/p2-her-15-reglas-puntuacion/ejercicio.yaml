@@ -1,0 +1,12 @@
+id: p2-her-15-reglas-puntuacion
+titulo: "Motor de Reglas de Puntuación"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+publicar: true

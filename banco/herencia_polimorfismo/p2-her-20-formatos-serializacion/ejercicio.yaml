@@ -1,0 +1,12 @@
+id: p2-her-20-formatos-serializacion
+titulo: "Serializadores Polimórficos de Registros"
+tema: herencia_polimorfismo
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - polimorfismo
+  - interfaces
+publicar: true

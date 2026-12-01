@@ -1,0 +1,12 @@
+id: p2-her-18-habitaciones-hotel
+titulo: "Tipos de Habitación Hotelera"
+tema: herencia_polimorfismo
+bloom: 3
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - herencia
+  - polimorfismo
+publicar: true
