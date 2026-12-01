@@ -1,0 +1,12 @@
+id: p2-junit-22-token-expirable
+titulo: "Servicio de tokens expirables con Reloj y GeneradorCodigo"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - inyeccion-dependencias
+publicar: true

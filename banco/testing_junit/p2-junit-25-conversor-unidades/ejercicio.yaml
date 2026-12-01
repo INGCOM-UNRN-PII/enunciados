@@ -1,0 +1,12 @@
+id: p2-junit-25-conversor-unidades
+titulo: "Conversor de unidades físicas con verificación parametrizada"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - parameterized-test
+publicar: true

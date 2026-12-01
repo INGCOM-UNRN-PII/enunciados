@@ -1,0 +1,12 @@
+id: p2-junit-19-repositorio-socios
+titulo: "Gestor de socios con repositorio en memoria y tests @Nested"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - repositorio
+publicar: true

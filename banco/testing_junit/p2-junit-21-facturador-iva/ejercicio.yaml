@@ -1,0 +1,12 @@
+id: p2-junit-21-facturador-iva
+titulo: "Calculador de factura con IVA por categoría y medio de pago"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - parameterized-test
+publicar: true

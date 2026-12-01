@@ -1,0 +1,12 @@
+id: p2-junit-20-validador-password
+titulo: "Validador de contraseñas con tests parametrizados"
+tema: testing_junit
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - parameterized-test
+publicar: true

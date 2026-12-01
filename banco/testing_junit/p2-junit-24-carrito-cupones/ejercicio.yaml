@@ -1,0 +1,12 @@
+id: p2-junit-24-carrito-cupones
+titulo: "Carrito de compras con cupones y suite @Nested"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - junit5
+  - nested-tests
+publicar: true

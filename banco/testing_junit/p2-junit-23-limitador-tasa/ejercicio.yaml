@@ -1,0 +1,12 @@
+id: p2-junit-23-limitador-tasa
+titulo: "Rate Limiter de ventana deslizante con RelojMillis"
+tema: testing_junit
+bloom: 5
+minutos_estimados: 35
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - junit5
+  - rate-limiter
+publicar: true

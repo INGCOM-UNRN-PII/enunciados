@@ -1,0 +1,12 @@
+id: p2-junit-16-descuento-por-hora
+titulo: "Calculadora de precio horario con Reloj inyectado y tests parametrizados"
+tema: testing_junit
+bloom: 4
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - junit5
+  - inyeccion-dependencias
+publicar: true
