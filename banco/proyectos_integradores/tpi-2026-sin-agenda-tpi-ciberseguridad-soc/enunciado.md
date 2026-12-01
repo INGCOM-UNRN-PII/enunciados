@@ -10,6 +10,26 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`, en **Línea B - Sin Agenda**.
 - `ActivoDigital`: actor técnico monitoreado (ID único).
 - `EventoSeguridad`: historial inmutable de investigación y respuesta.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorSOC <<gestor>>
+class CentroSOC <<unidad>>
+class AlertaSeguridad <<ítem>>
+class ActivoDigital <<actor>>
+class EventoSeguridad <<evento>>
+MultiGestorSOC "1" o-- "*" CentroSOC : administra
+CentroSOC "1" *-- "*" AlertaSeguridad
+AlertaSeguridad "*" --> "1" ActivoDigital
+AlertaSeguridad "1" *-- "*" EventoSeguridad : historial
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar centro SOC.

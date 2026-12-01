@@ -13,6 +13,24 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 Cada `CentroDistribución` debe incorporar una agenda reutilizada de TP9 para actores logísticos 
     (destinatarios/remitentes/operadores, según diseño).
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorLogistico <<gestor>>
+class "CentroDistribución" as CentroDistribucion <<unidad>>
+class Destinatario <<actor>>
+class EventoSeguimiento <<evento>>
+MultiGestorLogistico "1" o-- "*" CentroDistribucion : administra
+class "Agenda (TP9)" as Agenda #f4f4f4
+CentroDistribucion *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar centro de distribución.

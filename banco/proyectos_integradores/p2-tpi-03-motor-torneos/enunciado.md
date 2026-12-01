@@ -13,3 +13,25 @@ Implementá en el paquete `ar.unrn` un motor de torneos de fútbol:
     2. Mayor `diferenciaGol()`
     3. Mayor `golesFavor`
     4. Orden alfabético ascendente por `nombre`
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class PosicionEquipo <<record>> {
+    + diferenciaGol() : int
+  }
+  class Torneo {
+    + inscribirEquipo(String) : void
+    + registrarPartido(String, String, int, int) : void
+    + tablaPosiciones() : List<PosicionEquipo>
+  }
+}
+Torneo ..> PosicionEquipo
+```

@@ -10,6 +10,26 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`, en **Línea B - Sin Agenda**.
 - `Maquina`: actor técnico con capacidad y disponibilidad.
 - `EventoProducción`: historial inmutable de ejecución y fallas.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorPlantas <<gestor>>
+class Planta <<unidad>>
+class "OrdenProducción" as OrdenProduccion <<ítem>>
+class Maquina <<actor>>
+class "EventoProducción" as EventoProduccion <<evento>>
+MultiGestorPlantas "1" o-- "*" Planta : administra
+Planta "1" *-- "*" OrdenProduccion
+OrdenProduccion "*" --> "1" Maquina
+OrdenProduccion "1" *-- "*" EventoProduccion : historial
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar planta.

@@ -12,6 +12,28 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 
 Cada `ZonaEnergetica` debe incorporar una agenda reutilizada de TP9 para clientes y contactos técnicos.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorEnergetico <<gestor>>
+class ZonaEnergetica <<unidad>>
+class "Medición" as Medicion <<ítem>>
+class ClienteEnergetico <<actor>>
+class "EventoMedición" as EventoMedicion <<evento>>
+MultiGestorEnergetico "1" o-- "*" ZonaEnergetica : administra
+ZonaEnergetica "1" *-- "*" Medicion
+Medicion "*" --> "1" ClienteEnergetico
+Medicion "1" *-- "*" EventoMedicion : historial
+class "Agenda (TP9)" as Agenda #f4f4f4
+ZonaEnergetica *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar zona energética.

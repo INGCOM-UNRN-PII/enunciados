@@ -12,6 +12,20 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 
 Cada `compañía` debe incorporar una agenda reutilizada de TP9 para asegurados, productores y peritos.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorSeguros <<gestor>>
+class Asegurado <<actor>>
+class "Eventopóliza" as Eventopoliza <<evento>>
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar compañía.

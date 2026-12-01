@@ -12,6 +12,28 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 
 Cada `Tienda` debe incorporar una agenda reutilizada de TP9 para clientes y contactos operativos.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorTiendas <<gestor>>
+class Tienda <<unidad>>
+class Pedido <<ítem>>
+class Cliente <<actor>>
+class EventoPedido <<evento>>
+MultiGestorTiendas "1" o-- "*" Tienda : administra
+Tienda "1" *-- "*" Pedido
+Pedido "*" --> "1" Cliente
+Pedido "1" *-- "*" EventoPedido : historial
+class "Agenda (TP9)" as Agenda #f4f4f4
+Tienda *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar tienda.

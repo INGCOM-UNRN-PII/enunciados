@@ -12,6 +12,28 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 
 Cada `Sucursal` debe incorporar una agenda reutilizada de TP9 para clientes y propietarios.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorInmobiliario <<gestor>>
+class Sucursal <<unidad>>
+class "Operación" as Operacion <<ítem>>
+class ClienteInmobiliario <<actor>>
+class "EventoOperación" as EventoOperacion <<evento>>
+MultiGestorInmobiliario "1" o-- "*" Sucursal : administra
+Sucursal "1" *-- "*" Operacion
+Operacion "*" --> "1" ClienteInmobiliario
+Operacion "1" *-- "*" EventoOperacion : historial
+class "Agenda (TP9)" as Agenda #f4f4f4
+Sucursal *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar sucursal.

@@ -12,6 +12,28 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 
 Cada `Campania` debe incorporar una agenda reutilizada de TP9 para jugadores y contactos del clan/equipo.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorPartidas <<gestor>>
+class Campania <<unidad>>
+class Partida <<ítem>>
+class Jugador <<actor>>
+class EventoPartida <<evento>>
+MultiGestorPartidas "1" o-- "*" Campania : administra
+Campania "1" *-- "*" Partida
+Partida "*" --> "1" Jugador
+Partida "1" *-- "*" EventoPartida : historial
+class "Agenda (TP9)" as Agenda #f4f4f4
+Campania *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar campaña.

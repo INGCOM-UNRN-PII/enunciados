@@ -10,6 +10,26 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`, en **Línea B - Sin Agenda**.
 - `Semaforo`: actor técnico del sistema (ID único).
 - `EventoTransito`: historial inmutable de cambios y decisiónes.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorTransito <<gestor>>
+class Ciudad <<unidad>>
+class Incidente <<ítem>>
+class Semaforo <<actor>>
+class EventoTransito <<evento>>
+MultiGestorTransito "1" o-- "*" Ciudad : administra
+Ciudad "1" *-- "*" Incidente
+Incidente "*" --> "1" Semaforo
+Incidente "1" *-- "*" EventoTransito : historial
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar ciudad.

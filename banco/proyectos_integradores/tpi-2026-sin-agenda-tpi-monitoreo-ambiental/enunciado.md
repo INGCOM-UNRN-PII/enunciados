@@ -10,6 +10,26 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`, en **Línea B - Sin Agenda**.
 - `Estación`: actor técnico con identificador único.
 - `EventoAmbiental`: historial inmutable de medición y respuesta.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorAmbiental <<gestor>>
+class ZonaAmbiental <<unidad>>
+class AlertaAmbiental <<ítem>>
+class "Estación" as Estacion <<actor>>
+class EventoAmbiental <<evento>>
+MultiGestorAmbiental "1" o-- "*" ZonaAmbiental : administra
+ZonaAmbiental "1" *-- "*" AlertaAmbiental
+AlertaAmbiental "*" --> "1" Estacion
+AlertaAmbiental "1" *-- "*" EventoAmbiental : historial
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar zona.

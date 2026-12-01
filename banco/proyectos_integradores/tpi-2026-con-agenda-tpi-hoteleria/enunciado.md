@@ -12,6 +12,28 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 
 Cada `Hotel` debe incorporar una agenda reutilizada de TP9 para huéspedes y contactos operativos.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorHoteles <<gestor>>
+class Hotel <<unidad>>
+class Reserva <<ítem>>
+class Huesped <<actor>>
+class EventoReserva <<evento>>
+MultiGestorHoteles "1" o-- "*" Hotel : administra
+Hotel "1" *-- "*" Reserva
+Reserva "*" --> "1" Huesped
+Reserva "1" *-- "*" EventoReserva : historial
+class "Agenda (TP9)" as Agenda #f4f4f4
+Hotel *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar hotel.

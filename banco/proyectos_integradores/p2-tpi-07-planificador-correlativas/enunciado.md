@@ -2,6 +2,25 @@
 
 Implementá en el paquete `ar.unrn` la clase `PlanDeEstudios` para modelar materias y sus correlativas mediante un grafo dirigido acíclico (DAG):
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class PlanDeEstudios {
+    + agregarMateria(String) : void
+    + agregarCorrelativa(String, String) : void
+    + materiasHabilitadas(Set<String>) : List<String>
+    + ordenSugerido() : List<String>
+  }
+}
+```
+
 ## Requisitos
 
 - `public void agregarMateria(String codigo)`: registra una materia (si es nula/vacía lanza `IllegalArgumentException`).

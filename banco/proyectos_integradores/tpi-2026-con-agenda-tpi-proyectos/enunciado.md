@@ -12,6 +12,28 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 
 Cada `Proyecto` debe incorporar una agenda reutilizada de TP9 para gestionar colaboradores y contactos relevantes del proyecto.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorProyectos <<gestor>>
+class Proyecto <<unidad>>
+class Tarea <<ítem>>
+class Colaborador <<actor>>
+class EventoTarea <<evento>>
+MultiGestorProyectos "1" o-- "*" Proyecto : administra
+Proyecto "1" *-- "*" Tarea
+Tarea "*" --> "1" Colaborador
+Tarea "1" *-- "*" EventoTarea : historial
+class "Agenda (TP9)" as Agenda #f4f4f4
+Proyecto *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar proyecto.

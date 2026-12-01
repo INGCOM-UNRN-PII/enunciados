@@ -10,6 +10,26 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`, en **Línea B - Sin Agenda**.
 - `Contenedor`: actor técnico con ID único.
 - `EventoTermico`: historial inmutable de lecturas y desvío.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorFrio <<gestor>>
+class CentroFrio <<unidad>>
+class LoteTermico <<ítem>>
+class Contenedor <<actor>>
+class EventoTermico <<evento>>
+MultiGestorFrio "1" o-- "*" CentroFrio : administra
+CentroFrio "1" *-- "*" LoteTermico
+LoteTermico "*" --> "1" Contenedor
+LoteTermico "1" *-- "*" EventoTermico : historial
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar centro de frío.

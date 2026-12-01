@@ -10,6 +10,26 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`, en **Línea B - Sin Agenda**.
 - `Estudiante`: actor principal (legajo único).
 - `EventoAcademico`: historial inmutable de entregas y calificaciónes.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorCampus <<gestor>>
+class Campus <<unidad>>
+class "Evaluación" as Evaluacion <<ítem>>
+class Estudiante <<actor>>
+class EventoAcademico <<evento>>
+MultiGestorCampus "1" o-- "*" Campus : administra
+Campus "1" *-- "*" Evaluacion
+Evaluacion "*" --> "1" Estudiante
+Evaluacion "1" *-- "*" EventoAcademico : historial
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar campus.

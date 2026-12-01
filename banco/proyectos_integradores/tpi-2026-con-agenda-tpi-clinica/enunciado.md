@@ -14,6 +14,30 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 Cada `CentroMedico` debe incorporar una agenda reutilizada de TP9 para gestionar actores (pacientes/medicos o ambos,
 según diseño).
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorSalud <<gestor>>
+class CentroMedico <<unidad>>
+class Turno <<ítem>>
+class Paciente <<actor>>
+class Medico <<actor>>
+class EventoClinico <<evento>>
+MultiGestorSalud "1" o-- "*" CentroMedico : administra
+CentroMedico "1" *-- "*" Turno
+Turno "*" --> "1" Paciente
+Turno "*" --> "1" Medico
+Turno "1" *-- "*" EventoClinico : historial
+class "Agenda (TP9)" as Agenda #f4f4f4
+CentroMedico *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar centro médico.

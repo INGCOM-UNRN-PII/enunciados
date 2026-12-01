@@ -12,6 +12,28 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`. Todas las reglas de TP8 y TP9 so
 
 Cada `Area` debe incorporar una agenda reutilizada de TP9 para empleados y referentes.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorRRHH <<gestor>>
+class Area <<unidad>>
+class ProcesoRRHH <<ítem>>
+class Empleado <<actor>>
+class EventoProceso <<evento>>
+MultiGestorRRHH "1" o-- "*" Area : administra
+Area "1" *-- "*" ProcesoRRHH
+ProcesoRRHH "*" --> "1" Empleado
+ProcesoRRHH "1" *-- "*" EventoProceso : historial
+class "Agenda (TP9)" as Agenda #f4f4f4
+Area *-- Agenda
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar area.

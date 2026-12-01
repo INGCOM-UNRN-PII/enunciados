@@ -10,6 +10,26 @@ Este anexo se rige por `TPI-2026-UNIFICADO.md`, en **Línea B - Sin Agenda**.
 - `CuentaTrading`: actor principal (ID único).
 - `EventoTrading`: historial inmutable de ejecución y cancelación.
 
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Modelo del dominio del anexo, según los roles de la consigna unificada: el gestor administra las unidades, cada unidad tiene sus ítems operativos y cada ítem su historial de eventos.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class MultiGestorMercados <<gestor>>
+class Mercado <<unidad>>
+class Orden <<ítem>>
+class CuentaTrading <<actor>>
+class EventoTrading <<evento>>
+MultiGestorMercados "1" o-- "*" Mercado : administra
+Mercado "1" *-- "*" Orden
+Orden "*" --> "1" CuentaTrading
+Orden "1" *-- "*" EventoTrading : historial
+```
+
 ## Casos de uso mínimos
 
 1. Crear y eliminar mercado.

@@ -6,6 +6,25 @@ Este TPI toma como base los conceptos de gestión de colecciones y patrones de `
 El objetivo es cerrar la materia con un sistema más complejo, con historial de eventos,
 reglas cruzadas y persistencia intercambiable.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn.excepciones {
+  abstract class UNRNException
+  abstract class UNRNRuntimeException
+}
+class Exception #f4f4f4
+class RuntimeException #f4f4f4
+Exception <|-- UNRNException
+RuntimeException <|-- UNRNRuntimeException
+```
+
 ## Forma de entrega
 
 Para que el TPI sea considerado para evaluación, el proyecto debe cumplir con los estándares de calidad, estructura y entregables definidos en la [Rúbrica de Evaluación](./rubrica.md).
