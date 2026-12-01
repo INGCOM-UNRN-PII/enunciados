@@ -1,0 +1,13 @@
+id: p2-lin-19-planificador-round-robin
+titulo: "Planificador de procesos Round-Robin"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cola
+  - round-robin
+  - simulacion
+publicar: true

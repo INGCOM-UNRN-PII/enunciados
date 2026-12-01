@@ -1,0 +1,13 @@
+id: p2-lin-17-cola-mensajes-ttl
+titulo: "Cola de mensajes con capacidad máxima y TTL"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cola
+  - ttl
+  - reloj-inyectable
+publicar: true

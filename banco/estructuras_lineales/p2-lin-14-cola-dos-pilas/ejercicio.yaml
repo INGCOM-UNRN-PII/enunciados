@@ -1,0 +1,13 @@
+id: p2-lin-14-cola-dos-pilas
+titulo: "Cola FIFO implementada con dos pilas"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cola
+  - pila
+  - amortizado
+publicar: true

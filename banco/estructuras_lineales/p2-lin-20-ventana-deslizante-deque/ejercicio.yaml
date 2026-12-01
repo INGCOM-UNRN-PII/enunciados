@@ -1,0 +1,13 @@
+id: p2-lin-20-ventana-deslizante-deque
+titulo: "Máximo en ventana deslizante con Deque"
+tema: estructuras_lineales
+bloom: 5
+minutos_estimados: 45
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - deque
+  - ventana-deslizante
+  - monotona
+publicar: true

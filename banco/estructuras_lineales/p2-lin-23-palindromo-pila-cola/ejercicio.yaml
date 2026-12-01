@@ -1,0 +1,13 @@
+id: p2-lin-23-palindromo-pila-cola
+titulo: "Verificador de palíndromos con pila y cola"
+tema: estructuras_lineales
+bloom: 2
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - pila
+  - cola
+  - palindromo
+publicar: true

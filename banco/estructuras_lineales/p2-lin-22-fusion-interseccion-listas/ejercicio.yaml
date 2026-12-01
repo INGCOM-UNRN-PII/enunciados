@@ -1,0 +1,13 @@
+id: p2-lin-22-fusion-interseccion-listas
+titulo: "Fusión e intersección de listas ordenadas"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - listas
+  - dos-punteros
+  - ordenamiento
+publicar: true

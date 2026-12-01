@@ -1,0 +1,13 @@
+id: p2-lin-18-editor-texto-dos-pilas
+titulo: "Editor de texto con cursor mediante dos pilas"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - pila
+  - cursor
+  - editor
+publicar: true

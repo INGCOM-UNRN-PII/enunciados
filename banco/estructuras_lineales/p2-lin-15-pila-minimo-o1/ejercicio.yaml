@@ -1,0 +1,13 @@
+id: p2-lin-15-pila-minimo-o1
+titulo: "Pila con consulta de mínimo en O(1)"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - pila
+  - minimo
+  - complejidad
+publicar: true

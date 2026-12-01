@@ -1,0 +1,13 @@
+id: p2-lin-16-lista-ordenada-autoajustable
+titulo: "Lista autoajustable con heurística Move-to-Front"
+tema: estructuras_lineales
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - lista-enlazada
+  - move-to-front
+  - heuristica
+publicar: true

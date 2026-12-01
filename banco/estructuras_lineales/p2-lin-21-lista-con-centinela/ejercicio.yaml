@@ -1,0 +1,13 @@
+id: p2-lin-21-lista-con-centinela
+titulo: "Lista doblemente enlazada con nodo centinela"
+tema: estructuras_lineales
+bloom: 3
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - lista-doble
+  - centinela
+  - tda
+publicar: true
