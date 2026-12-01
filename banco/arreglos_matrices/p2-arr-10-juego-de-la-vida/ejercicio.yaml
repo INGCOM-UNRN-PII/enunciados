@@ -1,0 +1,13 @@
+id: p2-arr-10-juego-de-la-vida
+titulo: "Juego de la Vida de Conway"
+tema: arreglos_matrices
+bloom: 4
+minutos_estimados: 40
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - matrices
+  - simulacion
+  - conway
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-arr-07-merge-arreglos
+titulo: "Fusión de Arreglos Ordenados"
+tema: arreglos_matrices
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - arreglos
+  - merge
+  - ordenamiento
+publicar: true

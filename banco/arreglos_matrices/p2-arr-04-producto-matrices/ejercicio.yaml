@@ -1,0 +1,13 @@
+id: p2-arr-04-producto-matrices
+titulo: "Producto de Matrices"
+tema: arreglos_matrices
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - matrices
+  - multiplicacion
+  - 2d
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-arr-08-subarreglo-suma-maxima
+titulo: "Subarreglo de Suma Máxima (Kadane)"
+tema: arreglos_matrices
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - arreglos
+  - kadane
+  - algoritmos
+publicar: true

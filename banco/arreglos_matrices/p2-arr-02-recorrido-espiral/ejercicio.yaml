@@ -1,0 +1,13 @@
+id: p2-arr-02-recorrido-espiral
+titulo: "Recorrido y Generación en Espiral"
+tema: arreglos_matrices
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - matrices
+  - espiral
+  - 2d
+publicar: true

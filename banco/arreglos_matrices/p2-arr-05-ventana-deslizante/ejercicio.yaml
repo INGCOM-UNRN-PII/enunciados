@@ -1,0 +1,13 @@
+id: p2-arr-05-ventana-deslizante
+titulo: "Ventana Deslizante Máxima"
+tema: arreglos_matrices
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - arreglos
+  - ventana-deslizante
+  - algoritmos
+publicar: true

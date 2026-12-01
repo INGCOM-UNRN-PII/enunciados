@@ -1,0 +1,13 @@
+id: p2-arr-06-busqueda-binaria
+titulo: "Búsqueda Binaria y Primer Índice"
+tema: arreglos_matrices
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - arreglos
+  - busqueda-binaria
+  - ordenamiento
+publicar: true

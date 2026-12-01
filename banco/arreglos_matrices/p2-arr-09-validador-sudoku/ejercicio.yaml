@@ -1,0 +1,13 @@
+id: p2-arr-09-validador-sudoku
+titulo: "Validador de Tablero de Sudoku"
+tema: arreglos_matrices
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - matrices
+  - sudoku
+  - validacion
+publicar: true

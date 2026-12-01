@@ -1,0 +1,13 @@
+id: p2-arr-03-matriz-simetrica
+titulo: "Análisis de Matriz Cuadrada"
+tema: arreglos_matrices
+bloom: 2
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - matrices
+  - simetria
+  - identidad
+publicar: true
