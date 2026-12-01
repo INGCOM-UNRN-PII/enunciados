@@ -14,3 +14,22 @@ Implementá en el paquete `ar.unrn`:
        - No termina con `}` -> posición `texto.length() - 1`.
        - Algún par sin exactamente un `=` o con clave/valor vacío -> posición del inicio del par inválido.
        - Claves duplicadas -> posición del par duplicado.
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ParserDiccionario {
+    + parsear(String) : Map<String, String>
+  }
+  class SintaxisException <<exception>>
+}
+class Exception #f4f4f4
+Exception <|-- SintaxisException
+```

@@ -14,3 +14,28 @@ Implementá en el paquete `ar.unrn`:
    - `public boolean intentarPagoSeguro(double monto)`:
      - Llama a `pagar(monto)`: si tiene éxito devuelve `true`; si lanza `FondosInsuficientesException` devuelve `false`. NO debe capturar `IllegalArgumentException` ni `CuentaBloqueadaException`.
    - `public double saldo()`
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ProcesadorPagos {
+    + <<create>> ProcesadorPagos(double, boolean)
+    + pagar(double) : void
+    + intentarPagoSeguro(double) : boolean
+    + saldo() : double
+  }
+  class CuentaBloqueadaException <<exception>>
+  class FondosInsuficientesException <<exception>>
+}
+class Exception #f4f4f4
+class RuntimeException #f4f4f4
+Exception <|-- FondosInsuficientesException
+RuntimeException <|-- CuentaBloqueadaException
+```

@@ -15,3 +15,27 @@ Implementá `ProductoFacturable` en el paquete `ar.unrn` manteniendo sus invaria
 - Consultas:
   - `public double precioFinal()`: `precioBase * (1 - descuentoPorcentaje / 100.0)`.
   - Getters: `codigo()`, `precioBase()`, `descuentoPorcentaje()`, `stock()`.
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ProductoFacturable {
+    + <<create>> ProductoFacturable(String, double, int, int)
+    + cambiarPrecio(double) : void
+    + aplicarDescuento(int) : void
+    + descontarStock(int) : void
+    + precioFinal() : double
+    + codigo() : String
+    + precioBase() : double
+    + descuentoPorcentaje() : int
+    + stock() : int
+  }
+}
+```

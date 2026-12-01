@@ -31,3 +31,25 @@ public static int obtieneEntero(String mensaje, int intentos,
                                 int minimo, int maximo)
         throws NoMasIntentosException
 ```
+
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class IngresoApp {
+    + {static} obtieneEntero(String, int) : int
+    + {static} obtieneEntero(String, int, int, int) : int
+  }
+  class ArregloException <<exception>>
+  class NoMasIntentosException <<exception>>
+}
+class Exception #f4f4f4
+Exception <|-- ArregloException
+Exception <|-- NoMasIntentosException
+```

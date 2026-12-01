@@ -16,3 +16,33 @@ Implementá en el paquete `ar.unrn`:
    - Si ambos `leer()` y `close()` funcionan, devolvé `ResultadoLectura` con `contenidoA + "|" + contenidoB` y lista vacía de suprimidas.
    - Si ocurre una `IOException` dentro del `try`, Java adjuntará automáticamente las excepciones lanzadas por `close()` como suprimidas (`getSuppressed()`).
    - `public int contarSuprimidasAlFallar(Supplier<CanalDatos> proveedorA, Supplier<CanalDatos> proveedorB)`: ejecuta `leerCombinado` y, si lanza `IOException`, devuelve `ex.getSuppressed().length`. Si no falla, devuelve `0`.
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface CanalDatos {
+    + leer() : String
+    + close() : void
+  }
+  class LectorDual {
+    + leerCombinado(Supplier<CanalDatos>, Supplier<CanalDatos>) : ResultadoLectura
+    + contarSuprimidasAlFallar(Supplier<CanalDatos>, Supplier<CanalDatos>) : int
+  }
+  class ResultadoLectura {
+    + <<create>> ResultadoLectura(String, List<Throwable>)
+    + contenido() : String
+    + suprimidas() : List<Throwable>
+  }
+}
+interface AutoCloseable #f4f4f4
+AutoCloseable <|-- CanalDatos
+LectorDual ..> CanalDatos
+LectorDual ..> ResultadoLectura
+```

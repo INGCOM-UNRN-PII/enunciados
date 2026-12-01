@@ -13,3 +13,27 @@ Implementá en el paquete `ar.unrn`:
    - Si un paso `i` falla lanzando `TransaccionException` (`errorPrincipal`), ejecutá `deshacer()` únicamente sobre los pasos ya ejecutados (`i - 1` hacia `0`, en orden inverso).
    - Si algún `deshacer()` también lanza `TransaccionException`, NO interrumpas los rollbacks restantes: adjuntala con `errorPrincipal.addSuppressed(errRollback)` y continuá.
    - Finalmente, relanzá `errorPrincipal`.
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface PasoTransaccional {
+    + ejecutar() : void
+    + deshacer() : void
+  }
+  class CoordinadorTransaccion {
+    + ejecutarTodo(List<PasoTransaccional>) : void
+  }
+  class TransaccionException <<exception>>
+}
+class Exception #f4f4f4
+Exception <|-- TransaccionException
+CoordinadorTransaccion ..> PasoTransaccional
+```

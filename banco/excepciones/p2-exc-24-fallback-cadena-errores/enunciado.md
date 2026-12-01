@@ -10,3 +10,27 @@ Implementá en el paquete `ar.unrn`:
      - Si `solicitud == null`, lanza `IllegalArgumentException`.
      - Intenta ejecutar los proveedores en orden y devuelve el resultado del primero que no lance `EjecucionFallidaException`.
      - Si todos fallan, lanza la excepción del último proveedor habiendo adjuntado las excepciones anteriores mediante `addSuppressed` en orden de ocurrencia.
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface ProveedorServicio {
+    + ejecutar(String) : String
+  }
+  class EjecutorConFallback {
+    + <<create>> EjecutorConFallback(List<ProveedorServicio>)
+    + ejecutar(String) : String
+  }
+  class EjecucionFallidaException <<exception>>
+}
+class Exception #f4f4f4
+Exception <|-- EjecucionFallidaException
+EjecutorConFallback ..> ProveedorServicio
+```
