@@ -1,0 +1,12 @@
+id: p2-oop-03-termostato
+titulo: "Termostato de Climatización"
+tema: oop_fundamentos
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - estado
+  - encapsulamiento
+publicar: true

@@ -1,0 +1,11 @@
+id: p2-oop-08-contador-pasos
+titulo: "Podómetro y Racha Diaria"
+tema: oop_fundamentos
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - encapsulamiento
+publicar: true

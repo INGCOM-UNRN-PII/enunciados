@@ -1,0 +1,12 @@
+id: p2-oop-02-cuenta-corriente
+titulo: "Cuenta Corriente con Descubierto"
+tema: oop_fundamentos
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - encapsulamiento
+  - reglas-negocio
+publicar: true

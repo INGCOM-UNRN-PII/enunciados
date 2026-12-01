@@ -1,0 +1,12 @@
+id: p2-oop-01-reloj-digital
+titulo: "Reloj Digital con Desborde de Tiempo"
+tema: oop_fundamentos
+bloom: 2
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - encapsulamiento
+  - estado
+publicar: true

@@ -1,0 +1,11 @@
+id: p2-oop-09-tanque-combustible
+titulo: "Tanque de Combustible y Autonomía"
+tema: oop_fundamentos
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - encapsulamiento
+publicar: true

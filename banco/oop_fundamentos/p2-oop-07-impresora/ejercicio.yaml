@@ -1,0 +1,12 @@
+id: p2-oop-07-impresora
+titulo: "Impresora con Hojas, Tinta y Atascos"
+tema: oop_fundamentos
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - estado
+  - encapsulamiento
+publicar: true

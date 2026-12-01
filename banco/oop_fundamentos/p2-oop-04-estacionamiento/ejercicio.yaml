@@ -1,0 +1,12 @@
+id: p2-oop-04-estacionamiento
+titulo: "Control de Estacionamiento por Hora"
+tema: oop_fundamentos
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - encapsulamiento
+  - colecciones
+publicar: true
