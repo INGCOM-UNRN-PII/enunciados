@@ -2,6 +2,32 @@
 
 Implementá la clase `ControlRemoto` en `ar.unrn` que controle encendido, canal (`1..999`), volumen (`0..100`) y mute.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ControlRemoto {
+    + toggleEncendido() : void
+    + subirCanal() : void
+    + bajarCanal() : void
+    + irACanal(int) : void
+    + subirVolumen() : void
+    + bajarVolumen() : void
+    + toggleMute() : void
+    + volumenEfectivo() : int
+    + estaEncendido() : boolean
+    + estaMuteado() : boolean
+    .. y 2 métodos más ..
+  }
+}
+```
+
 ## Requisitos
 - Inicia apagado, canal `1`, volumen `20`, sin mute.
 - `void toggleEncendido()`.

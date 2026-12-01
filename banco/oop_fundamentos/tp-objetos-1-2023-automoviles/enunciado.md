@@ -2,6 +2,33 @@
 No olviden completar los comentarios de documentación faltantes.
 Y si ven alguna pre/poscondición que falte, agreguenla.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package programacion.practica.arreglo {
+  class ArregloDinamico {
+    + <<create>> ArregloDinamico(int)
+    + largo() : int
+    + insertar(int, int) : void
+    + insertarAlFinal(int) : void
+    + insertarAlComienzo(int) : void
+    + insertarEnOrdenAscendente(int) : void
+    + extraer(int) : int
+    + borrar(int) : void
+    + obtener(int) : int
+    + compactar() : void
+    + ampliar(int) : void
+    .. y 3 métodos más ..
+  }
+}
+```
+
 ## ¡Otra vez arreglos!
 A diferencia de los arreglos tradicionales, nuestro `ArregloDinamico`, puede
 cambiar de tamaño!
