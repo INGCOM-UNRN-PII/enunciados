@@ -1,0 +1,12 @@
+id: p2-pers-17-migracion-csv-v1-v2
+titulo: "Migración de esquema CSV v1 a v2 con validación"
+tema: persistencia
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - csv
+  - migracion
+publicar: true

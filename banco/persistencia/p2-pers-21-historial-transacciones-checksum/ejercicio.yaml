@@ -1,0 +1,12 @@
+id: p2-pers-21-historial-transacciones-checksum
+titulo: "Historial de transacciones con verificación CRC32 por línea"
+tema: persistencia
+bloom: 5
+minutos_estimados: 50
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - checksum
+  - archivos
+publicar: true

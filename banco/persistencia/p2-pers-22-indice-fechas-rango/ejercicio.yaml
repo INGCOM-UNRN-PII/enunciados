@@ -1,0 +1,12 @@
+id: p2-pers-22-indice-fechas-rango
+titulo: "Almacén de métricas en archivo con consultas por rango de fechas"
+tema: persistencia
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - consultas
+publicar: true

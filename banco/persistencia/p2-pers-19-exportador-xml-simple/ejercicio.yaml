@@ -1,0 +1,12 @@
+id: p2-pers-19-exportador-xml-simple
+titulo: "Exportación e importación XML simple con escape de entidades"
+tema: persistencia
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - xml
+  - archivos
+publicar: true

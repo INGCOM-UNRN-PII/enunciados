@@ -1,0 +1,12 @@
+id: p2-pers-18-versionado-optimista-archivo
+titulo: "Repositorio en archivo con control de concurrencia optimista"
+tema: persistencia
+bloom: 5
+minutos_estimados: 50
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - archivos
+  - concurrencia-optimista
+publicar: true

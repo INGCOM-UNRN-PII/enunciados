@@ -1,0 +1,12 @@
+id: p2-pers-24-archivo-binario-registros-fijos
+titulo: "Acceso aleatorio binario con registros de tamaño fijo"
+tema: persistencia
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - binario
+  - random-access
+publicar: true

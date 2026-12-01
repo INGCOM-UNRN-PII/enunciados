@@ -1,0 +1,12 @@
+# Acceso aleatorio binario con registros de tamaño fijo
+
+Implementá en `ar.unrn` un almacén binario usando `RandomAccessFile` donde cada registro ocupa un tamaño fijo en bytes: `int id` (4 bytes) + `double saldo` (8 bytes) + `boolean activo` (1 byte) = **13 bytes por registro**.
+
+## Especificación
+
+1. `CuentaBinaria` (record): `(int id, double saldo, boolean activo)`.
+2. `AlmacenCuentasBinario`:
+   - Constructor `AlmacenCuentasBinario(Path archivo)`.
+   - `void escribirEnPosicion(int indice, CuentaBinaria cuenta)`: posiciona en `indice * 13L` y escribe `id`, `saldo`, `activo`. (Valida `indice >= 0`).
+   - `Optional<CuentaBinaria> leerEnPosicion(int indice)`: si `indice < 0` lanza `IllegalArgumentException`; si el archivo no existe o `(indice + 1) * 13L > longitudArchivo` devuelve `Optional.empty()`.
+   - `long cantidadRegistros()`: devuelve `longitudArchivo / 13` (0 si no existe).

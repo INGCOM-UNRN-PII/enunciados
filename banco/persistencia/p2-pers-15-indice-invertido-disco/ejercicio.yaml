@@ -1,0 +1,12 @@
+id: p2-pers-15-indice-invertido-disco
+titulo: "Índice invertido de documentos persistido en disco"
+tema: persistencia
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - archivos
+  - indice-invertido
+publicar: true
