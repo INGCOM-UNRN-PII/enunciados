@@ -1,0 +1,13 @@
+id: p2-gen-19-grafo-simple
+titulo: "Grafo Simple Genérico No Dirigido"
+tema: genericos_colecciones
+bloom: 5
+minutos_estimados: 60
+dificultad: avanzada
+tags:
+  - java
+  - genericos
+  - grafos
+  - bfs
+  - set
+publicar: true

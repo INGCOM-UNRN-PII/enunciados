@@ -1,0 +1,12 @@
+id: p2-gen-20-arbol-nario
+titulo: "Árbol N-ario Genérico con Recorridos"
+tema: genericos_colecciones
+bloom: 5
+minutos_estimados: 60
+dificultad: avanzada
+tags:
+  - java
+  - genericos
+  - arbol
+  - recursividad
+publicar: true

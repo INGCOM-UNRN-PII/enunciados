@@ -1,0 +1,12 @@
+id: p2-gen-18-cola-limitada
+titulo: "Cola Genérica con Capacidad Limitada"
+tema: genericos_colecciones
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - genericos
+  - colecciones
+  - fifo
+publicar: true

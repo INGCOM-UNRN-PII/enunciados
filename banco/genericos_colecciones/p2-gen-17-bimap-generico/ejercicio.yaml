@@ -1,0 +1,12 @@
+id: p2-gen-17-bimap-generico
+titulo: "Mapa Bidireccional Genérico (BiMap)"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - genericos
+  - map
+  - estructura-datos
+publicar: true

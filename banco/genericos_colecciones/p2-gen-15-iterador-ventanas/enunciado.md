@@ -1,0 +1,13 @@
+# Secuencia de Ventanas Deslizantes (`Iterable`)
+
+Implementá `SecuenciaVentana<T>` en `ar.unrn` que implemente `Iterable<List<T>>` para recorrer una lista en ventanas deslizantes de tamaño `k` y paso `1`.
+
+## Requisitos
+- Constructor `SecuenciaVentana(List<T> elementos, int tamanioVentana)`:
+  - `elementos != null`, `tamanioVentana >= 1` (`IllegalArgumentException`).
+  - Guarda copia defensiva de `elementos`.
+- `Iterator<List<T>> iterator()`:
+  - Si `tamanioVentana > elementos.size()`, no produce ninguna ventana (`hasNext() == false`).
+  - Cada llamada a `next()` retorna una lista inmutable con los `tamanioVentana` elementos de la ventana actual.
+  - Si se llama a `next()` cuando `!hasNext()`, lanzá `NoSuchElementException`.
+- Ejemplo: `[1, 2, 3, 4]` con ventana `2` produce `[1, 2]`, `[2, 3]`, `[3, 4]`.

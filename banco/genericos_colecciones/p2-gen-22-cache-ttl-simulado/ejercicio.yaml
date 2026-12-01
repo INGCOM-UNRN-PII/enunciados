@@ -1,0 +1,13 @@
+id: p2-gen-22-cache-ttl-simulado
+titulo: "Caché Genérica con Expiración TTL Determinística"
+tema: genericos_colecciones
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - genericos
+  - map
+  - optional
+  - reloj-inyectable
+publicar: true

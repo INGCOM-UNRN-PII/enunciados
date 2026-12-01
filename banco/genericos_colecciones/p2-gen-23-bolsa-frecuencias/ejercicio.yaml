@@ -1,0 +1,13 @@
+id: p2-gen-23-bolsa-frecuencias
+titulo: "Multiconjunto Genérico (Bag) con Frecuencias"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - genericos
+  - map
+  - iterable
+  - optional
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-gen-21-paginador-generico
+titulo: "Paginador Genérico de Listas"
+tema: genericos_colecciones
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - genericos
+  - colecciones
+  - paginacion
+publicar: true

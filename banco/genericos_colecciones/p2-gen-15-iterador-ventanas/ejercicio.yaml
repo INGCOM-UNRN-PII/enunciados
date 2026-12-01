@@ -1,0 +1,12 @@
+id: p2-gen-15-iterador-ventanas
+titulo: "Secuencia de Ventanas Deslizantes Iterable"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - genericos
+  - iterator
+  - iterable
+publicar: true

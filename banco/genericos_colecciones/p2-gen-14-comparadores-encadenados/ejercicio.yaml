@@ -1,0 +1,12 @@
+id: p2-gen-14-comparadores-encadenados
+titulo: "Ordenador Genérico con Comparadores Encadenados"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - genericos
+  - comparator
+  - colecciones
+publicar: true

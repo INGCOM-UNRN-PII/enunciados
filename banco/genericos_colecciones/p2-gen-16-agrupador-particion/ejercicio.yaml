@@ -1,0 +1,12 @@
+id: p2-gen-16-agrupador-particion
+titulo: "Agrupación y Partición Genérica de Colecciones"
+tema: genericos_colecciones
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - genericos
+  - map
+  - colecciones
+publicar: true
