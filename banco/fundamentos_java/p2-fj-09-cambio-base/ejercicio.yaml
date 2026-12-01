@@ -1,0 +1,13 @@
+id: p2-fj-09-cambio-base
+titulo: "Conversor de Base Numérica"
+tema: fundamentos_java
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - bases
+  - hexadecimal
+  - binario
+publicar: true

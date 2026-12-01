@@ -1,0 +1,13 @@
+id: p2-fj-10-series-numericas
+titulo: "Series Armónica y de Leibniz"
+tema: fundamentos_java
+bloom: 2
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - series
+  - punto-flotante
+  - ciclos
+publicar: true

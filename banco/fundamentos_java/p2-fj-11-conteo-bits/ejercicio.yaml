@@ -1,0 +1,13 @@
+id: p2-fj-11-conteo-bits
+titulo: "Operaciones con Bits"
+tema: fundamentos_java
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - bits
+  - bitwise
+  - hamming
+publicar: true

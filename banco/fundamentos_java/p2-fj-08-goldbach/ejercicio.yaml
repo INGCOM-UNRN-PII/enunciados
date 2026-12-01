@@ -1,0 +1,13 @@
+id: p2-fj-08-goldbach
+titulo: "Conjetura de Goldbach"
+tema: fundamentos_java
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - primos
+  - goldbach
+  - algoritmos
+publicar: true

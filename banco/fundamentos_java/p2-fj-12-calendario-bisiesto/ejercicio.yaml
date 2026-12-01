@@ -1,0 +1,13 @@
+id: p2-fj-12-calendario-bisiesto
+titulo: "Calendario Gregoriano y Bisiestos"
+tema: fundamentos_java
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - fechas
+  - bisiesto
+  - condicionales
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-fj-03-numeros-felices
+titulo: "Números Felices"
+tema: fundamentos_java
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - algoritmos
+  - ciclos
+  - numeros
+publicar: true

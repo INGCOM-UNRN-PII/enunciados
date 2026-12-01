@@ -1,0 +1,13 @@
+id: p2-fj-04-kaprekar
+titulo: "Constante y Números de Kaprekar"
+tema: fundamentos_java
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - algoritmos
+  - kaprekar
+  - digitos
+publicar: true
