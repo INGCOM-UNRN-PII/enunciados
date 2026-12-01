@@ -2,6 +2,48 @@
 
 Implementá la interfaz `CategoriaFiscal`, sus implementaciones y `CalculadoraFiscal` en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface CategoriaFiscal {
+    + calcularImpuestoCentavos(long) : long
+  }
+  class CalculadoraFiscal {
+    + {static} totalImpuestos(List<ProductoFiscal>) : long
+  }
+  class CategoriaCanastaBasica {
+    + calcularImpuestoCentavos(long) : long
+  }
+  class CategoriaExenta {
+    + calcularImpuestoCentavos(long) : long
+  }
+  class CategoriaGeneral {
+    + calcularImpuestoCentavos(long) : long
+  }
+  class CategoriaLujo {
+    + calcularImpuestoCentavos(long) : long
+  }
+  class ProductoFiscal {
+    + <<create>> ProductoFiscal(String, long, CategoriaFiscal)
+    + impuestoCentavos() : long
+    + precioFinalCentavos() : long
+  }
+}
+CategoriaFiscal <|.. CategoriaCanastaBasica
+CategoriaFiscal <|.. CategoriaExenta
+CategoriaFiscal <|.. CategoriaGeneral
+CategoriaFiscal <|.. CategoriaLujo
+CalculadoraFiscal ..> ProductoFiscal
+ProductoFiscal ..> CategoriaFiscal
+```
+
 ## Requisitos
 - Interfaz `CategoriaFiscal`:
   - `long calcularImpuestoCentavos(long precioBaseCentavos);`

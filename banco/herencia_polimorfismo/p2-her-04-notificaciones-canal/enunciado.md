@@ -8,3 +8,23 @@ Implementá `Notificacion` (abstracta) en `ar.unrn` con el método plantilla `fi
 Subclases:
 - `NotificacionEmail`: formatea `"EMAIL a <dest>: <msg>"` y transmite `"[SMTP] " + payload`.
 - `NotificacionSms`: si `mensaje.length() > 160` lanzá `IllegalArgumentException` en `formatear`; formatea `"SMS a <dest>: <msg>"` y transmite `"[GSM] " + payload`.
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  abstract class Notificacion {
+    + enviar(String, String) : String
+  }
+  class NotificacionEmail
+  class NotificacionSms
+}
+Notificacion <|-- NotificacionEmail
+Notificacion <|-- NotificacionSms
+```

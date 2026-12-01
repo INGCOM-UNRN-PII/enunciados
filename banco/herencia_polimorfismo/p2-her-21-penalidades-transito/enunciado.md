@@ -2,6 +2,52 @@
 
 Implementá `Infraccion` (abstracta), sus subclases y `HistorialConductor` en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class EstacionamientoProhibido {
+    + <<create>> EstacionamientoProhibido(String, LocalDate)
+    + calcularMultaCentavos() : long
+    + puntosDescontados() : int
+  }
+  class ExcesoVelocidad {
+    + <<create>> ExcesoVelocidad(String, LocalDate, int)
+    + calcularMultaCentavos() : long
+    + puntosDescontados() : int
+  }
+  class HistorialConductor {
+    + <<create>> HistorialConductor(String)
+    + registrarInfraccion(Infraccion) : void
+    + totalMultasCentavos() : long
+    + totalPuntosDescontados() : int
+    + licenciaSuspendida() : boolean
+  }
+  abstract class Infraccion {
+    + <<create>> Infraccion(String, LocalDate)
+    + {abstract} calcularMultaCentavos() : long
+    + {abstract} puntosDescontados() : int
+    + patente() : String
+    + fecha() : LocalDate
+  }
+  class SemaforoRojo {
+    + <<create>> SemaforoRojo(String, LocalDate)
+    + calcularMultaCentavos() : long
+    + puntosDescontados() : int
+  }
+}
+Infraccion <|-- EstacionamientoProhibido
+Infraccion <|-- ExcesoVelocidad
+Infraccion <|-- SemaforoRojo
+HistorialConductor ..> Infraccion
+```
+
 ## Requisitos
 - Clase abstracta `Infraccion(String patente, LocalDate fecha)`:
   - `patente` no nula ni en blanco, `fecha != null` (`IllegalArgumentException`).

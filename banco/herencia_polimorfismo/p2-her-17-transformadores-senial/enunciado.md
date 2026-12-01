@@ -2,6 +2,32 @@
 
 Implementá la clase abstracta `TransformadorSenial` y sus subclases en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class Amplificador {
+    + <<create>> Amplificador(double)
+  }
+  class NormalizadorMax
+  class RecortadorPicos {
+    + <<create>> RecortadorPicos(double)
+  }
+  abstract class TransformadorSenial {
+    + transformar(double[]) : double[]
+  }
+}
+TransformadorSenial <|-- Amplificador
+TransformadorSenial <|-- NormalizadorMax
+TransformadorSenial <|-- RecortadorPicos
+```
+
 ## Requisitos
 - Clase abstracta `TransformadorSenial`:
   - Método plantilla `public final double[] transformar(double[] muestras)`:

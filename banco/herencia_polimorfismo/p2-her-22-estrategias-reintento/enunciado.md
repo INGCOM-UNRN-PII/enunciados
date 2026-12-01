@@ -2,6 +2,48 @@
 
 Implementá `EstrategiaReintento`, tres estrategias de backoff y `EjecutorConReintentos` en `ar.unrn` (sin usar `Thread.sleep`, registrando las esperas simuladas para tests determinísticos).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface EstrategiaReintento {
+    + debeReintentar(int) : boolean
+    + esperaMilisegundos(int) : long
+  }
+  class EjecutorConReintentos {
+    + <<create>> EjecutorConReintentos(EstrategiaReintento)
+    + <T> ejecutar(Supplier<T>) : T
+    + intentosRealizados() : int
+    + esperaTotalSimuladaMs() : long
+  }
+  class ReintentoExponencial {
+    + <<create>> ReintentoExponencial(int, long, long)
+    + debeReintentar(int) : boolean
+    + esperaMilisegundos(int) : long
+  }
+  class ReintentoFijo {
+    + <<create>> ReintentoFijo(int, long)
+    + debeReintentar(int) : boolean
+    + esperaMilisegundos(int) : long
+  }
+  class ReintentoLineal {
+    + <<create>> ReintentoLineal(int, long)
+    + debeReintentar(int) : boolean
+    + esperaMilisegundos(int) : long
+  }
+}
+EstrategiaReintento <|.. ReintentoExponencial
+EstrategiaReintento <|.. ReintentoFijo
+EstrategiaReintento <|.. ReintentoLineal
+EjecutorConReintentos ..> EstrategiaReintento
+```
+
 ## Requisitos
 - Interfaz `EstrategiaReintento`:
   - `boolean debeReintentar(int intentoFallido);` (`intentoFallido >= 1`).

@@ -4,6 +4,26 @@ En esta práctica profundizaremos en el paradigma de Orientación a Objetos, tra
 herencia, clases abstractas y encapsulamiento avanzado. El objetivo es aprender a diseñar sistemas complejos aplicando
 principios de diseño orientado a objetos.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ErrorAritmeticoException <<exception>>
+}
+package ar.unrn.calculadora {
+  class CalculadoraException <<exception>>
+}
+class RuntimeException #f4f4f4
+CalculadoraException <|-- ErrorAritmeticoException
+RuntimeException <|-- CalculadoraException
+```
+
 ## Entrega
 
 Para que el trabajo práctico sea considerado completo, deben implementarse:
