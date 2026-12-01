@@ -2,6 +2,56 @@
 
 Implementá un sistema de exportación de reportes en `ar.unrn` abierto a nuevos formatos sin modificar `ServicioReportes`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface ExportadorReporte {
+    + formato() : String
+    + exportar(ReporteVentas) : String
+  }
+  class ExportadorCsv {
+    + formato() : String
+    + exportar(ReporteVentas) : String
+  }
+  class ExportadorJson {
+    + formato() : String
+    + exportar(ReporteVentas) : String
+  }
+  class ExportadorTexto {
+    + formato() : String
+    + exportar(ReporteVentas) : String
+  }
+  class FilaReporte <<record>>
+  class ReporteVentas {
+    + <<create>> ReporteVentas(String, List<FilaReporte>)
+    + titulo() : String
+    + filas() : List<FilaReporte>
+    + total() : double
+  }
+  class ServicioReportes {
+    + <<create>> ServicioReportes(List<ExportadorReporte>)
+    + exportar(ReporteVentas, String) : String
+  }
+}
+ExportadorReporte <|.. ExportadorCsv
+ExportadorReporte <|.. ExportadorJson
+ExportadorReporte <|.. ExportadorTexto
+ExportadorCsv ..> ReporteVentas
+ExportadorJson ..> ReporteVentas
+ExportadorReporte ..> ReporteVentas
+ExportadorTexto ..> ReporteVentas
+ReporteVentas ..> FilaReporte
+ServicioReportes ..> ExportadorReporte
+ServicioReportes ..> ReporteVentas
+```
+
 ## Especificación
 
 1. `FilaReporte` (record o clase): `(String concepto, double monto)`.

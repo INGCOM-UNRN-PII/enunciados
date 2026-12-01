@@ -2,6 +2,52 @@
 
 Separar las operaciones de lectura de las de escritura evita que un servicio de consulta dependa de métodos de modificación. Implementá esta segregación en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface EscritorProductos {
+    + guardar(Producto) : void
+    + eliminar(String) : boolean
+  }
+  interface LectorProductos {
+    + buscarPorCodigo(String) : Optional<Producto>
+    + listarTodos() : List<Producto>
+  }
+  class Producto <<record>>
+  class RepositorioProductosMemoria {
+    + buscarPorCodigo(String) : Optional<Producto>
+    + listarTodos() : List<Producto>
+    + guardar(Producto) : void
+    + eliminar(String) : boolean
+  }
+  class ServicioCatalogo {
+    + <<create>> ServicioCatalogo(LectorProductos)
+    + disponiblesConStock() : List<Producto>
+    + valorTotalInventario() : double
+  }
+  class ServicioInventario {
+    + <<create>> ServicioInventario(LectorProductos, EscritorProductos)
+    + reponerStock(String, int) : void
+  }
+}
+EscritorProductos <|.. RepositorioProductosMemoria
+LectorProductos <|.. RepositorioProductosMemoria
+EscritorProductos ..> Producto
+LectorProductos ..> Producto
+RepositorioProductosMemoria ..> Producto
+ServicioCatalogo ..> LectorProductos
+ServicioCatalogo ..> Producto
+ServicioInventario ..> EscritorProductos
+ServicioInventario ..> LectorProductos
+```
+
 ## Especificación
 
 1. `Producto` (record): `(String codigo, String nombre, double precio, int stock)`.

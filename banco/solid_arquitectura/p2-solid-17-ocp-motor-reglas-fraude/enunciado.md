@@ -2,6 +2,54 @@
 
 Implementá en `ar.unrn` un motor de evaluación de fraude abierto a nuevas reglas sin modificar el evaluador principal.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface ReglaFraude {
+    + puntajeRiesgo(Transaccion) : int
+    + nombre() : String
+  }
+  class EvaluadorFraude {
+    + <<create>> EvaluadorFraude(List<ReglaFraude>, int)
+    + evaluar(Transaccion) : ResultadoFraude
+  }
+  class ReglaHorarioNocturno {
+    + <<create>> ReglaHorarioNocturno(int, int, int)
+    + puntajeRiesgo(Transaccion) : int
+    + nombre() : String
+  }
+  class ReglaMontoAlto {
+    + <<create>> ReglaMontoAlto(double, int)
+    + puntajeRiesgo(Transaccion) : int
+    + nombre() : String
+  }
+  class ReglaPaisRestringido {
+    + <<create>> ReglaPaisRestringido(Set<String>, int)
+    + puntajeRiesgo(Transaccion) : int
+    + nombre() : String
+  }
+  class ResultadoFraude <<record>>
+  class Transaccion <<record>>
+}
+ReglaFraude <|.. ReglaHorarioNocturno
+ReglaFraude <|.. ReglaMontoAlto
+ReglaFraude <|.. ReglaPaisRestringido
+EvaluadorFraude ..> ReglaFraude
+EvaluadorFraude ..> ResultadoFraude
+EvaluadorFraude ..> Transaccion
+ReglaFraude ..> Transaccion
+ReglaHorarioNocturno ..> Transaccion
+ReglaMontoAlto ..> Transaccion
+ReglaPaisRestringido ..> Transaccion
+```
+
 ## Especificación
 
 1. `Transaccion` (record): `(String id, double monto, int horaDelDia, String paisOrigen)`.

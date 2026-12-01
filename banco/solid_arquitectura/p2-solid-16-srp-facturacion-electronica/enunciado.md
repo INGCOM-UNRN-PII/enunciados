@@ -2,6 +2,48 @@
 
 Implementá en el paquete `ar.unrn` un módulo de facturación electrónica que separe el cálculo impositivo, la autorización fiscal (CAE) y el formateo del comprobante.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface AutorizadorFiscal {
+    + solicitarCae(String, double) : String
+  }
+  class AutorizadorFiscalSimulado {
+    + <<create>> AutorizadorFiscalSimulado(String)
+    + solicitarCae(String, double) : String
+  }
+  class CalculadoraFactura {
+    + calcular(List<ItemFactura>) : TotalesFactura
+  }
+  class FacturaEmitida <<record>>
+  class FormateadorFactura {
+    + formatear(String, TotalesFactura, String) : String
+  }
+  class ItemFactura <<record>>
+  class ServicioFacturacion {
+    + <<create>> ServicioFacturacion(CalculadoraFactura, AutorizadorFiscal, FormateadorFactura)
+    + emitir(String, List<ItemFactura>) : FacturaEmitida
+  }
+  class TotalesFactura <<record>>
+}
+AutorizadorFiscal <|.. AutorizadorFiscalSimulado
+CalculadoraFactura ..> ItemFactura
+CalculadoraFactura ..> TotalesFactura
+FormateadorFactura ..> TotalesFactura
+ServicioFacturacion ..> AutorizadorFiscal
+ServicioFacturacion ..> CalculadoraFactura
+ServicioFacturacion ..> FacturaEmitida
+ServicioFacturacion ..> FormateadorFactura
+ServicioFacturacion ..> ItemFactura
+```
+
 ## Especificación
 
 1. `ItemFactura` (record): `(String descripcion, int cantidad, double precioUnitario, double alicuotaIva)`.

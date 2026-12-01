@@ -2,6 +2,29 @@
 
 Implementá en `ar.unrn` un servicio de envío de campañas de mensajería desacoplado de la infraestructura de transporte, con soporte para reintentos ante fallos transitorios.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface CanalMensajeria {
+    + enviar(String, String) : boolean
+  }
+  class ResumenCampana <<record>>
+  class ServicioMensajeria {
+    + <<create>> ServicioMensajeria(CanalMensajeria, int)
+    + enviarCampana(List<String>, String) : ResumenCampana
+  }
+}
+ServicioMensajeria ..> CanalMensajeria
+ServicioMensajeria ..> ResumenCampana
+```
+
 ## Especificación
 
 1. `CanalMensajeria` (interfaz): `boolean enviar(String destinatario, String mensaje)`.

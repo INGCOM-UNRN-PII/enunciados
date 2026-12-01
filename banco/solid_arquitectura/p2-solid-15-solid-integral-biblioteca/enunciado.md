@@ -2,6 +2,65 @@
 
 Integrá los 5 principios SOLID en un sistema de préstamos de biblioteca en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface EscritorCatalogo {
+    + guardar(Libro) : void
+  }
+  interface LectorCatalogo {
+    + buscarPorIsbn(String) : Optional<Libro>
+  }
+  interface PoliticaPrestamo {
+    + diasPermitidos(String) : int
+  }
+  interface RelojBiblioteca {
+    + hoy() : LocalDate
+  }
+  interface RepositorioPrestamos {
+    + guardar(Prestamo) : void
+    + listarPorSocio(String) : List<Prestamo>
+  }
+  class Libro <<record>>
+  class PoliticaEstandar {
+    + diasPermitidos(String) : int
+  }
+  class Prestamo <<record>>
+  class RepositorioBibliotecaMemoria {
+    + buscarPorIsbn(String) : Optional<Libro>
+    + guardar(Libro) : void
+    + guardar(Prestamo) : void
+    + listarPorSocio(String) : List<Prestamo>
+  }
+  class ServicioPrestamos {
+    + <<create>> ServicioPrestamos(LectorCatalogo, EscritorCatalogo, RepositorioPrestamos, PoliticaPrestamo, RelojBiblioteca)
+    + prestar(String, String, String) : Prestamo
+  }
+}
+EscritorCatalogo <|.. RepositorioBibliotecaMemoria
+LectorCatalogo <|.. RepositorioBibliotecaMemoria
+PoliticaPrestamo <|.. PoliticaEstandar
+RepositorioPrestamos <|.. RepositorioBibliotecaMemoria
+EscritorCatalogo ..> Libro
+LectorCatalogo ..> Libro
+RepositorioBibliotecaMemoria ..> Libro
+RepositorioBibliotecaMemoria ..> Prestamo
+RepositorioPrestamos ..> Prestamo
+ServicioPrestamos ..> EscritorCatalogo
+ServicioPrestamos ..> LectorCatalogo
+ServicioPrestamos ..> PoliticaPrestamo
+ServicioPrestamos ..> Prestamo
+ServicioPrestamos ..> RelojBiblioteca
+ServicioPrestamos ..> RepositorioPrestamos
+```
+
 ## Especificación
 
 1. `Libro` (record): `(String isbn, String titulo, boolean disponible)`.

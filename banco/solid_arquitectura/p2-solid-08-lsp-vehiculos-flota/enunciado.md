@@ -2,6 +2,44 @@
 
 En una flota logística conviven vehículos a combustión y eléctricos. Si todos heredaran `cargarNafta()`, los eléctricos romperían LSP. Diseñá la jerarquía correcta en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface Transporte {
+    + patente() : String
+    + autonomiaKm() : double
+    + costoViaje(double) : double
+  }
+  class PlanificadorFlota {
+    + elegirMasEconomico(List<Transporte>, double) : Optional<Transporte>
+  }
+  class VehiculoCombustion {
+    + <<create>> VehiculoCombustion(String, double, double, double)
+    + patente() : String
+    + autonomiaKm() : double
+    + costoViaje(double) : double
+    + cargarCombustible(double) : void
+  }
+  class VehiculoElectrico {
+    + <<create>> VehiculoElectrico(String, double, double, double)
+    + patente() : String
+    + autonomiaKm() : double
+    + costoViaje(double) : double
+    + recargarBateria(double) : void
+  }
+}
+Transporte <|.. VehiculoCombustion
+Transporte <|.. VehiculoElectrico
+PlanificadorFlota ..> Transporte
+```
+
 ## Especificación
 
 1. `Transporte` (interfaz):

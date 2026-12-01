@@ -2,6 +2,55 @@
 
 Integrá SRP, OCP y DIP en `ar.unrn` para modelar un servicio de reservas hoteleras con tarifas intercambiables, persistencia desacoplada y notificación al huésped.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface CalculadorTarifa {
+    + calcularTotal(int, double) : double
+  }
+  interface NotificadorReserva {
+    + notificar(Reserva) : void
+  }
+  interface RepositorioReservas {
+    + guardar(Reserva) : void
+    + listar() : List<Reserva>
+  }
+  class RepositorioReservasMemoria {
+    + guardar(Reserva) : void
+    + listar() : List<Reserva>
+  }
+  class Reserva <<record>>
+  class ServicioReservas {
+    + <<create>> ServicioReservas(double, CalculadorTarifa, RepositorioReservas, NotificadorReserva)
+    + crearReserva(String, int) : Reserva
+  }
+  class TarifaEstadiaLarga {
+    + <<create>> TarifaEstadiaLarga(int, double)
+    + calcularTotal(int, double) : double
+  }
+  class TarifaEstandar {
+    + calcularTotal(int, double) : double
+  }
+}
+CalculadorTarifa <|.. TarifaEstadiaLarga
+CalculadorTarifa <|.. TarifaEstandar
+RepositorioReservas <|.. RepositorioReservasMemoria
+NotificadorReserva ..> Reserva
+RepositorioReservas ..> Reserva
+RepositorioReservasMemoria ..> Reserva
+ServicioReservas ..> CalculadorTarifa
+ServicioReservas ..> NotificadorReserva
+ServicioReservas ..> RepositorioReservas
+ServicioReservas ..> Reserva
+```
+
 ## Especificación
 
 1. `Reserva` (record): `(String id, String huesped, int noches, double total)`.

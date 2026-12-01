@@ -2,6 +2,50 @@
 
 El clásico problema de `Cuadrado extends Rectangulo` con setters mutables viola el **Principio de Sustitución de Liskov (LSP)** porque cambiar el ancho de un cuadrado altera su alto. Diseñá una jerarquía inmutable y polimórfica bajo `Figura` en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface Figura {
+    + area() : double
+    + perimetro() : double
+  }
+  class CalculadoraGeometrica {
+    + areaTotal(List<Figura>) : double
+    + perimetroTotal(List<Figura>) : double
+  }
+  class Circulo {
+    + <<create>> Circulo(double)
+    + radio() : double
+    + area() : double
+    + perimetro() : double
+  }
+  class Cuadrado {
+    + <<create>> Cuadrado(double)
+    + lado() : double
+    + area() : double
+    + perimetro() : double
+  }
+  class Rectangulo {
+    + <<create>> Rectangulo(double, double)
+    + ancho() : double
+    + alto() : double
+    + area() : double
+    + perimetro() : double
+  }
+}
+Figura <|.. Circulo
+Figura <|.. Cuadrado
+Figura <|.. Rectangulo
+CalculadoraGeometrica ..> Figura
+```
+
 ## Especificación
 
 1. `Figura` (interfaz):

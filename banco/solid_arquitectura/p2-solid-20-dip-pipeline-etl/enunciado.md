@@ -2,6 +2,37 @@
 
 Diseñá en `ar.unrn` un pipeline ETL (Extract, Transform, Load) que dependa exclusivamente de abstracciones para extraer, transformar y cargar registros.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface CargadorDatos<R> {
+    + cargar(List<R>) : void
+  }
+  interface ExtractorDatos<T> {
+    + extraer() : List<T>
+  }
+  interface TransformadorDatos<T,  R> {
+    + transformar(T) : R
+  }
+  class PipelineEtl<T,  R> {
+    + <<create>> PipelineEtl(ExtractorDatos<T>, TransformadorDatos<T, R>, CargadorDatos<R>)
+    + ejecutar() : ResultadoEtl
+  }
+  class ResultadoEtl <<record>>
+}
+PipelineEtl ..> CargadorDatos
+PipelineEtl ..> ExtractorDatos
+PipelineEtl ..> ResultadoEtl
+PipelineEtl ..> TransformadorDatos
+```
+
 ## Especificación
 
 1. `ExtractorDatos<T>` (interfaz): `List<T> extraer()`.

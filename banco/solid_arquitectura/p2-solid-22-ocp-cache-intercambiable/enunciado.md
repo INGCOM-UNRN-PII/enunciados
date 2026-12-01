@@ -2,6 +2,46 @@
 
 Diseñá en `ar.unrn` un servicio de consulta de productos que utilice una abstracción de caché intercambiable (en memoria o deshabilitada) sobre un origen de datos.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface OrigenProductos {
+    + buscarNombre(String) : Optional<String>
+  }
+  interface ProveedorCache<K,  V> {
+    + obtener(K) : Optional<V>
+    + guardar(K, V) : void
+    + invalidar(K) : void
+  }
+  class CacheDeshabilitada<K,  V> {
+    + obtener(K) : Optional<V>
+    + guardar(K, V) : void
+    + invalidar(K) : void
+  }
+  class CacheMemoria<K,  V> {
+    + obtener(K) : Optional<V>
+    + guardar(K, V) : void
+    + invalidar(K) : void
+  }
+  class CatalogoProductos {
+    + <<create>> CatalogoProductos(OrigenProductos, ProveedorCache<String, String>)
+    + obtenerNombre(String) : Optional<String>
+    + invalidarSku(String) : void
+  }
+}
+ProveedorCache <|.. CacheDeshabilitada
+ProveedorCache <|.. CacheMemoria
+CatalogoProductos ..> OrigenProductos
+CatalogoProductos ..> ProveedorCache
+```
+
 ## Especificación
 
 1. `ProveedorCache<K, V>` (interfaz):

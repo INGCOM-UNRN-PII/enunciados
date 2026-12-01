@@ -2,6 +2,58 @@
 
 Tenés que diseñar un módulo de facturación respetando el **Principio de Responsabilidad Única (SRP)**. En lugar de concentrar en la clase `Factura` el cálculo de impuestos, el formateo a texto y el almacenamiento, cada responsabilidad debe quedar en un componente separado en el paquete `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface RepositorioFacturas {
+    + guardar(Factura) : void
+    + buscarPorNumero(String) : Optional<Factura>
+    + listarTodas() : List<Factura>
+  }
+  class CalculadoraImpuestos {
+    + <<create>> CalculadoraImpuestos(double)
+    + calcularIva(Factura) : double
+    + calcularTotal(Factura) : double
+  }
+  class Factura {
+    + <<create>> Factura(String, String, List<ItemFactura>)
+    + numero() : String
+    + cliente() : String
+    + items() : List<ItemFactura>
+    + subtotalSinImpuestos() : double
+  }
+  class FormateadorFactura {
+    + formatearTexto(Factura, CalculadoraImpuestos) : String
+  }
+  class ItemFactura {
+    + <<create>> ItemFactura(String, int, double)
+    + descripcion() : String
+    + cantidad() : int
+    + precioUnitario() : double
+    + subtotal() : double
+  }
+  class RepositorioFacturasMemoria {
+    + guardar(Factura) : void
+    + buscarPorNumero(String) : Optional<Factura>
+    + listarTodas() : List<Factura>
+  }
+}
+RepositorioFacturas <|.. RepositorioFacturasMemoria
+CalculadoraImpuestos ..> Factura
+Factura ..> ItemFactura
+FormateadorFactura ..> CalculadoraImpuestos
+FormateadorFactura ..> Factura
+RepositorioFacturas ..> Factura
+RepositorioFacturasMemoria ..> Factura
+```
+
 ## Clases e interfaces requeridas
 
 1. `ItemFactura` (clase):

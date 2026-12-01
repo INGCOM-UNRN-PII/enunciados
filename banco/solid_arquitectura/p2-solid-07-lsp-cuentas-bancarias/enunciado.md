@@ -2,6 +2,55 @@
 
 Modelá cuentas bancarias en `ar.unrn` respetando **LSP** (ninguna subclase puede lanzar `UnsupportedOperationException` en un método heredado ni debilitar/romper el contrato de `extraer`).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface CuentaConsultable {
+    + titular() : String
+    + saldo() : double
+  }
+  interface CuentaOperable {
+    + depositar(double) : void
+    + extraer(double) : boolean
+  }
+  class CajaAhorro {
+    + <<create>> CajaAhorro(String, double)
+    + titular() : String
+    + saldo() : double
+    + depositar(double) : void
+    + extraer(double) : boolean
+  }
+  class CuentaCorriente {
+    + <<create>> CuentaCorriente(String, double, double)
+    + titular() : String
+    + saldo() : double
+    + depositar(double) : void
+    + extraer(double) : boolean
+  }
+  class CuentaPlazoFijo {
+    + <<create>> CuentaPlazoFijo(String, double, double)
+    + titular() : String
+    + saldo() : double
+    + calcularInteres(int) : double
+  }
+  class ProcesadorTransferencias {
+    + transferir(CuentaOperable, CuentaOperable, double) : boolean
+  }
+}
+CuentaConsultable <|-- CuentaOperable
+CuentaConsultable <|.. CuentaPlazoFijo
+CuentaOperable <|.. CajaAhorro
+CuentaOperable <|.. CuentaCorriente
+ProcesadorTransferencias ..> CuentaOperable
+```
+
 ## Especificación
 
 1. `CuentaConsultable` (interfaz):

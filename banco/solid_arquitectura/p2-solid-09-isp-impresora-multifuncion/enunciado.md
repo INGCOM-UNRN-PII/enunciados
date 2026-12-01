@@ -2,6 +2,51 @@
 
 Aplicá el **Principio de Segregación de Interfaces (ISP)** en `ar.unrn` para evitar que una impresora simple deba implementar `escanear()` o `enviarFax()`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface EnviableFax {
+    + enviarFax(String, String) : void
+  }
+  interface Escaneable {
+    + escanear(String) : String
+  }
+  interface Imprimible {
+    + imprimir(String) : String
+  }
+  class CentroCopiado {
+    + imprimirLote(Imprimible, List<String>) : List<String>
+    + fotocopiar(Escaneable, Imprimible, String) : String
+  }
+  class EscanerRed {
+    + escanear(String) : String
+  }
+  class ImpresoraBasica {
+    + imprimir(String) : String
+  }
+  class Multifuncion {
+    + imprimir(String) : String
+    + escanear(String) : String
+    + enviarFax(String, String) : void
+    + faxesEnviados() : List<String>
+  }
+}
+EnviableFax <|.. Multifuncion
+Escaneable <|.. EscanerRed
+Escaneable <|.. Multifuncion
+Imprimible <|.. ImpresoraBasica
+Imprimible <|.. Multifuncion
+CentroCopiado ..> Escaneable
+CentroCopiado ..> Imprimible
+```
+
 ## Especificación
 
 1. Interfaces pequeñas y cohesivas:
