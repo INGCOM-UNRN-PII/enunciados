@@ -2,6 +2,34 @@
 
 Implementá `ProductoCatalogo` (inmutable) y `CarritoValidado` en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class CarritoValidado {
+    + <<create>> CarritoValidado(long, int)
+    + agregar(ProductoCatalogo, int) : void
+    + quitar(String) : void
+    + cantidadDe(String) : int
+    + totalCentavos() : long
+    + cantidadesPorCodigo() : Map<String, Integer>
+  }
+  class ProductoCatalogo {
+    + <<create>> ProductoCatalogo(String, String, long)
+    + codigo() : String
+    + nombre() : String
+    + precioCentavos() : long
+  }
+}
+CarritoValidado ..> ProductoCatalogo
+```
+
 ## Contratos e invariantes
 - `ProductoCatalogo(String codigo, String nombre, long precioCentavos)`:
   - `codigo` y `nombre` no nulos ni en blanco, `precioCentavos > 0` (`IllegalArgumentException`).

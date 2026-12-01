@@ -2,6 +2,28 @@
 
 Implementá la clase `CuponDescuento` en `ar.unrn` que controle vencimiento, límite de usos y aplicación de descuento.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class CuponDescuento {
+    + <<create>> CuponDescuento(String, int, int, LocalDate)
+    + esValidoEn(LocalDate) : boolean
+    + aplicar(long, LocalDate) : long
+    + codigo() : String
+    + porcentajeDescuento() : int
+    + usosRestantes() : int
+    + fechaVencimiento() : LocalDate
+  }
+}
+```
+
 ## Contratos e invariantes
 - Constructor `CuponDescuento(String codigo, int porcentajeDescuento, int usosMaximos, LocalDate fechaVencimiento)`:
   - `codigo` no nulo ni en blanco (`IllegalArgumentException`).

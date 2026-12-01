@@ -2,6 +2,43 @@
 
 Implementá `EstadoPedido` (`PENDIENTE`, `CONFIRMADO`, `CANCELADO`), `ItemPedido` y `PedidoInmutable` en `ar.unrn`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  enum EstadoPedido {
+    PENDIENTE
+    CONFIRMADO
+    CANCELADO
+  }
+  class ItemPedido {
+    + <<create>> ItemPedido(String, int, long)
+    + sku() : String
+    + cantidad() : int
+    + precioUnitarioCentavos() : long
+    + subtotalCentavos() : long
+  }
+  class PedidoInmutable {
+    + <<create>> PedidoInmutable(String, List<ItemPedido>)
+    + agregarItem(ItemPedido) : PedidoInmutable
+    + confirmar() : PedidoInmutable
+    + cancelar() : PedidoInmutable
+    + totalCentavos() : long
+    + estado() : EstadoPedido
+    + items() : List<ItemPedido>
+    + id() : String
+  }
+}
+PedidoInmutable ..> EstadoPedido
+PedidoInmutable ..> ItemPedido
+```
+
 ## Contratos e invariantes
 - `ItemPedido(String sku, int cantidad, long precioUnitarioCentavos)`:
   - `sku` no nulo ni en blanco, `cantidad > 0`, `precioUnitarioCentavos >= 0` (`IllegalArgumentException`).
