@@ -4,6 +4,25 @@ Implementá en el paquete `ar.unrn` la clase `Kaprekar` con:
 - `public static int pasosKaprekar(int n)`
 - `public static boolean esNumeroKaprekar(int n)`
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class Kaprekar {
+    + <<create>> Kaprekar(int)
+    + <<create>> Kaprekar(int)
+    + {static} pasosKaprekar(int) : int
+    + {static} esNumeroKaprekar(int) : boolean
+  }
+}
+```
+
 ## Reglas
 - `pasosKaprekar(n)`:
   - `n` debe estar entre `1000` y `9999` (4 dígitos), o bien tener hasta 4 dígitos rellenando con ceros a la izquierda? Especificación estricta: `1 <= n <= 9998` con al menos dos dígitos distintos al representarlo en 4 dígitos (ej. `1111` o `0000` son inválidos). Si no cumple, lanza `IllegalArgumentException`.
