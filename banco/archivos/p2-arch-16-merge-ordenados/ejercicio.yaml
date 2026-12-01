@@ -1,0 +1,12 @@
+id: p2-arch-16-merge-ordenados
+titulo: "Merge externo de dos archivos ordenados"
+tema: archivos
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - nio2
+publicar: true

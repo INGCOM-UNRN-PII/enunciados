@@ -1,0 +1,12 @@
+id: p2-arch-15-diff-lineas
+titulo: "Comparador simple de archivos línea a línea (diff)"
+tema: archivos
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - nio2
+publicar: true

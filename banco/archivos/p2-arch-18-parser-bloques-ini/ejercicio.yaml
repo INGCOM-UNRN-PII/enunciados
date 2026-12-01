@@ -1,0 +1,12 @@
+id: p2-arch-18-parser-bloques-ini
+titulo: "Parser de archivos de configuración por bloques (estilo INI)"
+tema: archivos
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - parseo
+publicar: true

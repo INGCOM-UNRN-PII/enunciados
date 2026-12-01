@@ -1,0 +1,12 @@
+id: p2-arch-20-sanitizador-nombres
+titulo: "Sanitización de nombres de archivo y prevención de path traversal"
+tema: archivos
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - seguridad
+publicar: true

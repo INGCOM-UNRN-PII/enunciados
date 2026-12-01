@@ -1,0 +1,12 @@
+id: p2-arch-23-limpiador-temporales
+titulo: "Limpiador recursivo de archivos temporales y reporte de espacio"
+tema: archivos
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - files-walk
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-arch-21-buscador-archivos-grandes
+titulo: "Buscador de archivos por tamaño mínimo ordenados descendentemente"
+tema: archivos
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - files-walk
+publicar: true

@@ -1,0 +1,12 @@
+id: p2-arch-22-particionador-archivo
+titulo: "Particionador de archivo de texto por cantidad de líneas"
+tema: archivos
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - archivos
+  - nio2
+publicar: true

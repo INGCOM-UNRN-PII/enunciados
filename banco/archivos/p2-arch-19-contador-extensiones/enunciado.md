@@ -1,0 +1,10 @@
+# Conteo de archivos por extensión en árbol de directorios
+
+Implementá `AnalizadorExtensiones` en `ar.unrn`:
+
+- `public Map<String, Long> contarPorExtension(Path raiz) throws IOException`:
+  - Valida `raiz != null` (`IllegalArgumentException`) y que sea un directorio existente (`Files.isDirectory(raiz)`, sino `NoSuchFileException`).
+  - Recorre el árbol completo con `Files.walk(raiz)` (usando `try-with-resources` sobre el `Stream<Path>`).
+  - Considera únicamente archivos regulares (`Files.isRegularFile`).
+  - Extrae la extensión en minúsculas (lo que sigue al último `.` si existe y no es el primer ni último carácter del nombre); si no tiene extensión, usa `"sin_extension"`.
+  - Devuelve un `Map<String, Long>` con la cantidad de archivos por cada extensión encontrada.

@@ -1,0 +1,12 @@
+id: p2-arch-19-contador-extensiones
+titulo: "Conteo de archivos por extensión en árbol de directorios"
+tema: archivos
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - files-walk
+publicar: true

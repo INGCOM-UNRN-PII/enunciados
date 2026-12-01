@@ -1,0 +1,12 @@
+id: p2-arch-17-normalizador-saltos
+titulo: "Normalizador de saltos de línea y encoding"
+tema: archivos
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - charset
+publicar: true

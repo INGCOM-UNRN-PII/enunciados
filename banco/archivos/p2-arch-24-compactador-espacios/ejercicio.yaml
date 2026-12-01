@@ -1,0 +1,12 @@
+id: p2-arch-24-compactador-espacios
+titulo: "Compactador de espacios en blanco en archivos de texto"
+tema: archivos
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - archivos
+  - buffered-io
+publicar: true
