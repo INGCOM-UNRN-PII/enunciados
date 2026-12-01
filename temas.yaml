@@ -4,6 +4,9 @@
 
 titulo: "Banco de ejercicios — Programación 2"
 
+# Lenguaje de los ejercicios que no lo declaran ni traen fuentes .java (p. ej. los anexos de TPI).
+lenguaje: java
+
 sitios:
   apunte: https://ingcom-unrn-pii.github.io
   enunciados: https://ingcom-unrn-pii.github.io/enunciados
