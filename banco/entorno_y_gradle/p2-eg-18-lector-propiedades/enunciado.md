@@ -6,6 +6,25 @@ Implementá en el paquete `ar.unrn` la clase `LectorPropiedades` con:
 - `public int entero(String clave, int defecto)`
 - `public boolean booleano(String clave, boolean defecto)`
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class LectorPropiedades {
+    + <<create>> LectorPropiedades(Path)
+    + texto(String, String) : String
+    + entero(String, int) : int
+    + booleano(String, boolean) : boolean
+  }
+}
+```
+
 ## Reglas
 - Si `clave` es `null` o en blanco, los métodos de consulta lanzan `IllegalArgumentException`.
 - Si la clave no existe, devuelven `defecto`.
