@@ -2,6 +2,47 @@
 
 Implementá el patrón **Strategy** en `ar.unrn` para calcular el costo de envío de un paquete pudiendo cambiar la estrategia en tiempo de ejecución.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface EstrategiaEnvio {
+    + calcularCosto(Paquete) : double
+  }
+  class CalculadoraEnvio {
+    + <<create>> CalculadoraEnvio(EstrategiaEnvio)
+    + cambiarEstrategia(EstrategiaEnvio) : void
+    + calcular(Paquete) : double
+  }
+  class EnvioEstandar {
+    + calcularCosto(Paquete) : double
+  }
+  class EnvioExpres {
+    + calcularCosto(Paquete) : double
+  }
+  class EnvioGratisPorMonto {
+    + <<create>> EnvioGratisPorMonto(double, EstrategiaEnvio)
+    + calcularCosto(Paquete) : double
+  }
+  class Paquete <<record>>
+}
+EstrategiaEnvio <|.. EnvioEstandar
+EstrategiaEnvio <|.. EnvioExpres
+EstrategiaEnvio <|.. EnvioGratisPorMonto
+CalculadoraEnvio ..> EstrategiaEnvio
+CalculadoraEnvio ..> Paquete
+EnvioEstandar ..> Paquete
+EnvioExpres ..> Paquete
+EnvioGratisPorMonto ..> Paquete
+EstrategiaEnvio ..> Paquete
+```
+
 ## Especificación
 
 1. `Paquete` (record): `(double pesoKg, double distanciaKm, double valorDeclarado)`.

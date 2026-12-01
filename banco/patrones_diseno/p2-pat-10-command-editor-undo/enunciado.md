@@ -2,6 +2,48 @@
 
 Implementá el patrón **Command** en `ar.unrn` con soporte completo para `deshacer()` y `rehacer()` sobre un documento de texto.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface Comando {
+    + ejecutar() : void
+    + deshacer() : void
+  }
+  class ComandoBorrar {
+    + <<create>> ComandoBorrar(DocumentoTexto, int)
+    + ejecutar() : void
+    + deshacer() : void
+  }
+  class ComandoEscribir {
+    + <<create>> ComandoEscribir(DocumentoTexto, String)
+    + ejecutar() : void
+    + deshacer() : void
+  }
+  class DocumentoTexto {
+    + append(String) : void
+    + borrarUltimos(int) : String
+    + contenido() : String
+  }
+  class HistorialComandos {
+    + ejecutar(Comando) : void
+    + deshacer() : boolean
+    + rehacer() : boolean
+  }
+}
+Comando <|.. ComandoBorrar
+Comando <|.. ComandoEscribir
+ComandoBorrar ..> DocumentoTexto
+ComandoEscribir ..> DocumentoTexto
+HistorialComandos ..> Comando
+```
+
 ## Especificación
 
 1. `DocumentoTexto` (receptor):

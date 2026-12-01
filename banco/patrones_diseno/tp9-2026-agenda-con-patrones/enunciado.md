@@ -2,6 +2,25 @@
 
 En esta práctica la `Agenda` pasa a ser un sistema flexible y extensible.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn.excepciones {
+  abstract class UNRNException
+  abstract class UNRNRuntimeException
+}
+class Exception #f4f4f4
+class RuntimeException #f4f4f4
+Exception <|-- UNRNException
+RuntimeException <|-- UNRNRuntimeException
+```
+
 ## Forma de entrega
 
 - No olviden completar la plantilla con sus datos y agregar la descripción de cada función.

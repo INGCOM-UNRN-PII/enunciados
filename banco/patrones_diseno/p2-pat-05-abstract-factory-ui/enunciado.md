@@ -2,6 +2,66 @@
 
 Implementá el patrón **Abstract Factory** en `ar.unrn` para construir interfaces de usuario coherentes según un tema visual (Claro u Oscuro).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface Boton {
+    + renderizar(String) : String
+  }
+  interface CuadroTexto {
+    + renderizar(String) : String
+  }
+  interface FabricaComponentesUI {
+    + crearBoton() : Boton
+    + crearCuadroTexto() : CuadroTexto
+  }
+  class BotonClaro {
+    + renderizar(String) : String
+  }
+  class BotonOscuro {
+    + renderizar(String) : String
+  }
+  class CuadroTextoClaro {
+    + renderizar(String) : String
+  }
+  class CuadroTextoOscuro {
+    + renderizar(String) : String
+  }
+  class FabricaTemaClaro {
+    + crearBoton() : Boton
+    + crearCuadroTexto() : CuadroTexto
+  }
+  class FabricaTemaOscuro {
+    + crearBoton() : Boton
+    + crearCuadroTexto() : CuadroTexto
+  }
+  class FormularioLogin {
+    + <<create>> FormularioLogin(FabricaComponentesUI)
+    + renderizar() : String
+  }
+}
+Boton <|.. BotonClaro
+Boton <|.. BotonOscuro
+CuadroTexto <|.. CuadroTextoClaro
+CuadroTexto <|.. CuadroTextoOscuro
+FabricaComponentesUI <|.. FabricaTemaClaro
+FabricaComponentesUI <|.. FabricaTemaOscuro
+FabricaComponentesUI ..> Boton
+FabricaComponentesUI ..> CuadroTexto
+FabricaTemaClaro ..> Boton
+FabricaTemaClaro ..> CuadroTexto
+FabricaTemaOscuro ..> Boton
+FabricaTemaOscuro ..> CuadroTexto
+FormularioLogin ..> FabricaComponentesUI
+```
+
 ## Especificación
 
 1. Productos abstractos:

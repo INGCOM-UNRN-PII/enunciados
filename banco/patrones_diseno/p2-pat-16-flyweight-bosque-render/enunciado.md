@@ -2,6 +2,33 @@
 
 Implementá el patrón **Flyweight** en `ar.unrn` para representar miles de árboles en un bosque compartiendo los datos intrínsecos de cada especie.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ArbolPlantado <<record>>
+  class Bosque {
+    + <<create>> Bosque(FabricaEspecies)
+    + plantar(int, int, String, String, String) : void
+    + arboles() : List<ArbolPlantado>
+  }
+  class EspecieArbol <<record>>
+  class FabricaEspecies {
+    + obtener(String, String, String) : EspecieArbol
+    + cantidadEspeciesCacheadas() : int
+  }
+}
+Bosque ..> ArbolPlantado
+Bosque ..> FabricaEspecies
+FabricaEspecies ..> EspecieArbol
+```
+
 ## Especificación
 
 1. `EspecieArbol` (record inmutable, Flyweight): `(String nombre, String colorFollaje, String textura)`.

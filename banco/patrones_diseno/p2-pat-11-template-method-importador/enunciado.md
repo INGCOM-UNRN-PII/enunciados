@@ -2,6 +2,27 @@
 
 Implementá el patrón **Template Method** en `ar.unrn` para definir el algoritmo fijo de importación de líneas de texto, dejando a las subclases la validación y el parseo específico.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  abstract class ImportadorDatos<T> {
+    + importar(List<String>) : List<T>
+  }
+  class ImportadorEnterosPositivos
+  class ImportadorProductos
+  class ProductoImportado <<record>>
+}
+ImportadorDatos <|-- ImportadorEnterosPositivos
+ImportadorDatos <|-- ImportadorProductos
+```
+
 ## Especificación
 
 1. `ImportadorDatos<T>` (clase abstracta):

@@ -2,6 +2,41 @@
 
 Implementá el patrón **Observer** en `ar.unrn` para notificar automáticamente a los postores suscriptos cada vez que se registra una nueva oferta superadora en una subasta.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface ObservadorSubasta {
+    + actualizar(String, Oferta) : void
+  }
+  class Oferta <<record>>
+  class PostorRegistrado {
+    + <<create>> PostorRegistrado(String)
+    + nombre() : String
+    + actualizar(String, Oferta) : void
+    + notificaciones() : List<String>
+  }
+  class Subasta {
+    + <<create>> Subasta(String, double)
+    + suscribir(ObservadorSubasta) : void
+    + desuscribir(ObservadorSubasta) : void
+    + ofertar(String, double) : void
+    + mejorOferta() : Optional<Oferta>
+  }
+}
+ObservadorSubasta <|.. PostorRegistrado
+ObservadorSubasta ..> Oferta
+PostorRegistrado ..> Oferta
+Subasta ..> ObservadorSubasta
+Subasta ..> Oferta
+```
+
 ## Especificación
 
 1. `Oferta` (record): `(String postor, double monto)`.

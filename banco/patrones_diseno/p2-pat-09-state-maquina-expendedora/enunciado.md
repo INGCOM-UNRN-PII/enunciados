@@ -2,6 +2,61 @@
 
 Implementá el patrón **State** en `ar.unrn` para modelar una máquina expendedora con estados `SinMoneda`, `ConMoneda` y `SinStock`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface EstadoMaquina {
+    + insertarMoneda(MaquinaExpendedora) : String
+    + expulsarMoneda(MaquinaExpendedora) : String
+    + dispensar(MaquinaExpendedora) : String
+    + nombre() : String
+  }
+  class ConMoneda {
+    + insertarMoneda(MaquinaExpendedora) : String
+    + expulsarMoneda(MaquinaExpendedora) : String
+    + dispensar(MaquinaExpendedora) : String
+    + nombre() : String
+  }
+  class MaquinaExpendedora {
+    + <<create>> MaquinaExpendedora(int)
+    + insertarMoneda() : String
+    + expulsarMoneda() : String
+    + dispensar() : String
+    + stock() : int
+    + nombreEstado() : String
+    + cambiarEstado(EstadoMaquina) : void
+    + descontarStock() : void
+  }
+  class SinMoneda {
+    + insertarMoneda(MaquinaExpendedora) : String
+    + expulsarMoneda(MaquinaExpendedora) : String
+    + dispensar(MaquinaExpendedora) : String
+    + nombre() : String
+  }
+  class SinStock {
+    + insertarMoneda(MaquinaExpendedora) : String
+    + expulsarMoneda(MaquinaExpendedora) : String
+    + dispensar(MaquinaExpendedora) : String
+    + nombre() : String
+  }
+}
+EstadoMaquina <|.. ConMoneda
+EstadoMaquina <|.. SinMoneda
+EstadoMaquina <|.. SinStock
+ConMoneda ..> MaquinaExpendedora
+EstadoMaquina ..> MaquinaExpendedora
+MaquinaExpendedora ..> EstadoMaquina
+SinMoneda ..> MaquinaExpendedora
+SinStock ..> MaquinaExpendedora
+```
+
 ## Especificación
 
 1. `EstadoMaquina` (interfaz):

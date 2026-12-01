@@ -2,6 +2,58 @@
 
 Usá el patrón **Decorator** en `ar.unrn` para combinar bebidas base con múltiples agregados (incluso repetidos, como doble leche).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface Bebida {
+    + descripcion() : String
+    + costo() : double
+  }
+  class CafeSimple {
+    + descripcion() : String
+    + costo() : double
+  }
+  class ConChocolate {
+    + <<create>> ConChocolate(Bebida)
+    + descripcion() : String
+    + costo() : double
+  }
+  class ConCrema {
+    + <<create>> ConCrema(Bebida)
+    + descripcion() : String
+    + costo() : double
+  }
+  class ConLeche {
+    + <<create>> ConLeche(Bebida)
+    + descripcion() : String
+    + costo() : double
+  }
+  abstract class DecoradorBebida {
+    + <<create>> DecoradorBebida(Bebida)
+  }
+  class TeVerde {
+    + descripcion() : String
+    + costo() : double
+  }
+}
+Bebida <|.. CafeSimple
+Bebida <|.. DecoradorBebida
+Bebida <|.. TeVerde
+DecoradorBebida <|-- ConChocolate
+DecoradorBebida <|-- ConCrema
+DecoradorBebida <|-- ConLeche
+ConChocolate ..> Bebida
+ConCrema ..> Bebida
+ConLeche ..> Bebida
+```
+
 ## Especificación
 
 1. `Bebida` (interfaz):

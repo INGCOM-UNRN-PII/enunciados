@@ -4,6 +4,85 @@ En esta práctica evolucionaremos el concepto de "Arreglo Mágico" hacia una jer
 diversos comportamientos a través de interfaces especializadas. El objetivo es desacoplar la estructura de datos interna
 del comportamiento externo, aplicando patrones de diseño (Observer, Visitor) y un manejo riguroso de excepciones.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class EjemploUsoApp
+  class MockExpandable<T>
+}
+package ar.unrn.secuencias.excepciones {
+  class CapacidadExcedidaException <<exception>>
+  class ComparadorNuloException <<exception>>
+  class ConfiguracionInvalidaException <<exception>>
+  class ElementoInvalidoException <<exception>>
+  class ElementoNuloException <<exception>>
+  class EstructuraVaciaException <<exception>>
+  class IndiceFueraDeRangoException <<exception>>
+  class SecuenciaException <<exception>>
+  class SecuenciaNoModificableException <<exception>>
+}
+package ar.unrn.secuencias.interfaces {
+  interface Almacenamiento<T>
+  interface Buscable<T>
+  interface Comando
+  interface Dispensable<T>
+  interface EstadoSecuencia<T>
+  interface Expandable<T> {
+    + agregar(T) : void
+    + remover(int) : T
+  }
+  interface Indexable<T> {
+    + modificar(int, T) : void
+    + obtener(int) : T
+    + largo() : int
+  }
+  interface Invertible<T>
+  interface Memento
+  interface Observable<T>
+  interface Observador<T>
+  interface Ordenable<T extends Comparable<T>>
+  interface Ordenador<T extends Comparable<T>>
+  interface SecuenciaFactory<T>
+  interface Subdivisible<T>
+  interface Validador<T>
+  interface Visitable<T>
+  interface Visitor<T,  R> {
+    + visita(T) : void
+    + resultado() : R
+  }
+}
+class RuntimeException #f4f4f4
+ElementoInvalidoException <|-- ElementoNuloException
+Expandable <|.. MockExpandable
+Indexable <|-- Buscable
+Indexable <|-- Expandable
+Indexable <|-- Invertible
+Indexable <|-- Observable
+Indexable <|-- Ordenable
+Indexable <|-- Subdivisible
+RuntimeException <|-- EstructuraVaciaException
+RuntimeException <|-- SecuenciaException
+SecuenciaException <|-- CapacidadExcedidaException
+SecuenciaException <|-- ComparadorNuloException
+SecuenciaException <|-- ConfiguracionInvalidaException
+SecuenciaException <|-- ElementoInvalidoException
+SecuenciaException <|-- IndiceFueraDeRangoException
+SecuenciaException <|-- SecuenciaNoModificableException
+EstadoSecuencia ..> Indexable
+Observable ..> Observador
+Observador ..> Observable
+Ordenador ..> Indexable
+SecuenciaFactory ..> Indexable
+Visitable ..> Visitor
+```
+
 ## Entrega
 
 Para que el trabajo práctico sea considerado aprobado, deben implementarse obligatoriamente:

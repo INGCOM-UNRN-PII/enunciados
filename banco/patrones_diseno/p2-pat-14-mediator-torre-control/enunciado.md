@@ -2,6 +2,41 @@
 
 Implementá en `ar.unrn` el patrón **Mediator** para coordinar solicitudes de aterrizaje y despegue de aeronaves mediante una única torre de control, sin que las aeronaves se conozcan entre sí.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface TorreControl {
+    + registrar(Aeronave) : void
+    + solicitarAterrizaje(Aeronave) : boolean
+    + liberarPista(Aeronave) : void
+  }
+  class Aeronave {
+    + <<create>> Aeronave(String, TorreControl)
+    + matricula() : String
+    + enTierra() : boolean
+    + pedirAterrizaje() : boolean
+    + despegar() : void
+  }
+  class TorreControlPistaUnica {
+    + registrar(Aeronave) : void
+    + solicitarAterrizaje(Aeronave) : boolean
+    + liberarPista(Aeronave) : void
+    + historial() : List<String>
+  }
+}
+TorreControl <|.. TorreControlPistaUnica
+Aeronave ..> TorreControl
+TorreControl ..> Aeronave
+TorreControlPistaUnica ..> Aeronave
+```
+
 ## Especificación
 
 1. `TorreControl` (interfaz):

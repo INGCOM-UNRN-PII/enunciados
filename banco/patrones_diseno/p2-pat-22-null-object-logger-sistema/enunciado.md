@@ -2,6 +2,39 @@
 
 Implementá el patrón **Null Object** en `ar.unrn` para evitar comprobaciones `if (logger != null)` en un procesador de tareas.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface LoggerSistema {
+    + info(String) : void
+    + error(String) : void
+  }
+  class LoggerMemoria {
+    + info(String) : void
+    + error(String) : void
+    + registros() : List<String>
+  }
+  class LoggerNulo {
+    + info(String) : void
+    + error(String) : void
+  }
+  class ProcesadorTareas {
+    + <<create>> ProcesadorTareas(LoggerSistema)
+    + ejecutarLote(List<String>) : int
+  }
+}
+LoggerSistema <|.. LoggerMemoria
+LoggerSistema <|.. LoggerNulo
+ProcesadorTareas ..> LoggerSistema
+```
+
 ## Especificación
 
 1. `LoggerSistema` (interfaz): `void info(String mensaje)` y `void error(String mensaje)`.

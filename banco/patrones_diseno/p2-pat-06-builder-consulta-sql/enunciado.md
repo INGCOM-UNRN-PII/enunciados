@@ -2,6 +2,32 @@
 
 Implementá el patrón **Builder** en `ar.unrn` para construir una clase inmutable `ConsultaSql` de forma fluida y segura.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class Builder {
+    + seleccionar(String...) : Builder
+    + donde(String) : Builder
+    + ordenarPor(String) : Builder
+    + limite(int) : Builder
+    + construir() : ConsultaSql
+  }
+  class ConsultaSql {
+    + {static} desde(String) : Builder
+    + toSql() : String
+  }
+}
+Builder ..> ConsultaSql
+ConsultaSql ..> Builder
+```
+
 ## Especificación
 
 1. `ConsultaSql` (clase inmutable):

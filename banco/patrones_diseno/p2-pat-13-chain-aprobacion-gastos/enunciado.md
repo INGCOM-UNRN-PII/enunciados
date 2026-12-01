@@ -2,6 +2,31 @@
 
 Implementá el patrón **Chain of Responsibility** en `ar.unrn` para aprobar solicitudes de gastos según el nivel jerárquico autorizado.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  abstract class AprobadorGasto {
+    + establecerSiguiente(AprobadorGasto) : AprobadorGasto
+    + procesar(SolicitudGasto) : String
+  }
+  class Director
+  class Gerente
+  class SolicitudGasto <<record>>
+  class Supervisor
+}
+AprobadorGasto <|-- Director
+AprobadorGasto <|-- Gerente
+AprobadorGasto <|-- Supervisor
+AprobadorGasto ..> SolicitudGasto
+```
+
 ## Especificación
 
 1. `SolicitudGasto` (record): `(String concepto, double monto)`.

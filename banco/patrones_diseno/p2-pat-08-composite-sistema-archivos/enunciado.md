@@ -2,6 +2,40 @@
 
 Implementá el patrón **Composite** en `ar.unrn` para representar un árbol jerárquico de archivos y carpetas.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface ElementoSistema {
+    + nombre() : String
+    + tamanioBytes() : long
+    + cantidadArchivos() : int
+  }
+  class Archivo {
+    + <<create>> Archivo(String, long)
+    + nombre() : String
+    + tamanioBytes() : long
+    + cantidadArchivos() : int
+  }
+  class Carpeta {
+    + <<create>> Carpeta(String)
+    + agregar(ElementoSistema) : void
+    + hijos() : List<ElementoSistema>
+    + nombre() : String
+    + tamanioBytes() : long
+    + cantidadArchivos() : int
+  }
+}
+ElementoSistema <|.. Archivo
+ElementoSistema <|.. Carpeta
+```
+
 ## Especificación
 
 1. `ElementoSistema` (interfaz):

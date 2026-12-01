@@ -2,6 +2,36 @@
 
 Implementá el patrón **Prototype** en `ar.unrn` para clonar plantillas de contrato con copia profunda de sus cláusulas, evitando efectos colaterales sobre la plantilla original.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface Clonable<T> {
+    + clonar() : T
+  }
+  class PlantillaContrato {
+    + <<create>> PlantillaContrato(String, List<String>)
+    + titulo() : String
+    + cambiarTitulo(String) : void
+    + clausulas() : List<String>
+    + agregarClausula(String) : void
+    + clonar() : PlantillaContrato
+  }
+  class RegistroPlantillas {
+    + registrar(String, PlantillaContrato) : void
+    + crearDesde(String) : PlantillaContrato
+  }
+}
+Clonable <|.. PlantillaContrato
+RegistroPlantillas ..> PlantillaContrato
+```
+
 ## Especificación
 
 1. `Clonable<T>` (interfaz): `T clonar()`.
