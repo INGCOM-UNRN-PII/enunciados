@@ -1,0 +1,13 @@
+id: p2-av-19-grafo-dijkstra
+titulo: "Caminos mínimos en grafo ponderado con Dijkstra"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 50
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - grafo
+  - dijkstra
+  - caminos-minimos
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-av-20-grafo-kruskal-mst
+titulo: "Árbol de expansión mínima (MST) con Kruskal"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 50
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - grafo
+  - kruskal
+  - mst
+publicar: true

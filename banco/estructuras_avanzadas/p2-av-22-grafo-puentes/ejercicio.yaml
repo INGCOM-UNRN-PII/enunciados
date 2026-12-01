@@ -1,0 +1,14 @@
+id: p2-av-22-grafo-puentes
+titulo: "Detección de puentes (aristas críticas) en grafos"
+tema: estructuras_avanzadas
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - grafo
+  - dfs
+  - tarjan
+  - puentes
+publicar: true

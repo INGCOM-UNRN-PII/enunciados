@@ -1,0 +1,13 @@
+id: p2-av-18-bst-lca
+titulo: "Ancestro común más bajo (LCA) y distancia en BST"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - bst
+  - lca
+  - arboles
+publicar: true

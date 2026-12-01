@@ -1,0 +1,13 @@
+id: p2-av-17-max-heap-actualizable
+titulo: "Max-Heap indexado con actualización de prioridad"
+tema: estructuras_avanzadas
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - heap
+  - cola-prioridad
+  - indexado
+publicar: true

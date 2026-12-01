@@ -1,0 +1,13 @@
+id: p2-av-13-trie-autocompletado
+titulo: "Trie (árbol de prefijos) con autocompletado"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - trie
+  - prefijos
+  - autocompletado
+publicar: true

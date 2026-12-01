@@ -1,0 +1,13 @@
+id: p2-av-15-fenwick-tree
+titulo: "Fenwick Tree (Binary Indexed Tree) para sumas de rango"
+tema: estructuras_avanzadas
+bloom: 4
+minutos_estimados: 45
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - fenwick-tree
+  - bit
+  - rangos
+publicar: true

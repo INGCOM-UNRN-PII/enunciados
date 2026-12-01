@@ -1,0 +1,13 @@
+id: p2-av-16-segment-tree-rmq
+titulo: "Árbol de segmentos para mínimo en rango (RMQ)"
+tema: estructuras_avanzadas
+bloom: 5
+minutos_estimados: 55
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - segment-tree
+  - rmq
+  - divide-y-venceras
+publicar: true

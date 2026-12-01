@@ -1,0 +1,13 @@
+id: p2-av-21-grafo-bipartito
+titulo: "Verificador de grafo bipartito mediante 2-coloreo"
+tema: estructuras_avanzadas
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - grafo
+  - bfs
+  - bipartito
+publicar: true

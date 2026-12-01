@@ -1,0 +1,13 @@
+id: p2-av-14-union-find
+titulo: "Union-Find (Disjoint Set) con compresión de caminos y rango"
+tema: estructuras_avanzadas
+bloom: 3
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - union-find
+  - disjoint-set
+  - grafos
+publicar: true
