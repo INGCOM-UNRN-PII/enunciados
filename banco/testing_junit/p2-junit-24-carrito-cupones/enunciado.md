@@ -12,3 +12,35 @@ Implementá en el paquete `ar.unrn`:
      - Si `reloj.hoy().isAfter(cupon.vencimiento())`, lanza `IllegalStateException` ("Cupón vencido").
      - Si `subtotal() < cupon.montoMinimo()`, lanza `IllegalStateException` ("Monto mínimo no alcanzado").
    - `public double subtotal()` y `public double total()`.
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface RelojFecha {
+    + hoy() : LocalDate
+  }
+  class CarritoCompras {
+    + <<create>> CarritoCompras(RelojFecha)
+    + agregarItem(String, double, int) : void
+    + aplicarCupon(Cupon) : void
+    + subtotal() : double
+    + total() : double
+  }
+  class Cupon {
+    + <<create>> Cupon(String, int, double, LocalDate)
+    + codigo() : String
+    + porcentaje() : int
+    + montoMinimo() : double
+    + vencimiento() : LocalDate
+  }
+}
+CarritoCompras ..> Cupon
+CarritoCompras ..> RelojFecha
+```

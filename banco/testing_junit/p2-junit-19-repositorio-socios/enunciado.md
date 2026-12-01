@@ -17,3 +17,35 @@ Implementá en el paquete `ar.unrn`:
      - Si ya estaba inactivo (`!activo`), lanza `IllegalStateException`.
      - Guarda una nueva instancia con `activo = false`.
    - `public boolean estaActivo(String dni)`: devuelve `true` solo si existe y está activo.
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  interface RepositorioSocios {
+    + buscarPorDni(String) : Optional<Socio>
+    + guardar(Socio) : void
+  }
+  class GestorSocios {
+    + <<create>> GestorSocios(RepositorioSocios)
+    + registrar(String, String) : Socio
+    + darDeBaja(String) : void
+    + estaActivo(String) : boolean
+  }
+  class Socio {
+    + <<create>> Socio(String, String, boolean)
+    + dni() : String
+    + nombre() : String
+    + activo() : boolean
+  }
+}
+GestorSocios ..> RepositorioSocios
+GestorSocios ..> Socio
+RepositorioSocios ..> Socio
+```

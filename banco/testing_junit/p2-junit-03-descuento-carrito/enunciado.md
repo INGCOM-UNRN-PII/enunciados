@@ -2,6 +2,22 @@
 
 Implementá `MotorDescuentos` en `ar.unrn` y probalo usando fixtures `@BeforeEach`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class MotorDescuentos {
+    + calcularTotalConDescuento(double, String) : double
+  }
+}
+```
+
 ## Reglas
 - `calcularTotalConDescuento(double subtotal, String codigoCupon)`:
   - `subtotal` debe ser `>= 0` (si no, `IllegalArgumentException`).
