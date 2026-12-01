@@ -1,0 +1,13 @@
+id: p2-eg-19-formateador-reporte-cli
+titulo: "Formateador de Reporte CLI"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - cli
+  - reportes
+  - formato
+publicar: true

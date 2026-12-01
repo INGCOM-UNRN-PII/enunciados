@@ -1,0 +1,13 @@
+id: p2-eg-16-resolvedor-rutas
+titulo: "Resolvedor Seguro de Rutas de Recursos"
+tema: entorno_y_gradle
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - nio
+  - rutas
+  - recursos
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-eg-18-lector-propiedades
+titulo: "Lector Tipado de Propiedades"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - properties
+  - archivos
+  - configuracion
+publicar: true

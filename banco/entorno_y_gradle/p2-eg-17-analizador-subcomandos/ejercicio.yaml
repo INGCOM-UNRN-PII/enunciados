@@ -1,0 +1,13 @@
+id: p2-eg-17-analizador-subcomandos
+titulo: "Analizador de Subcomandos CLI"
+tema: entorno_y_gradle
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cli
+  - argumentos
+  - parseo
+publicar: true

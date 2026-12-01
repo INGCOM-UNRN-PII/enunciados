@@ -1,0 +1,13 @@
+id: p2-eg-24-calculadora-classpath
+titulo: "Constructor de Classpath"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - classpath
+  - jvm
+  - rutas
+publicar: true

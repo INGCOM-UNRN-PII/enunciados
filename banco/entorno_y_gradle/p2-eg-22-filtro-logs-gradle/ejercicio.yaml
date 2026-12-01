@@ -1,0 +1,13 @@
+id: p2-eg-22-filtro-logs-gradle
+titulo: "Filtro de Logs de Consola"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - logs
+  - cli
+  - filtrado
+publicar: true

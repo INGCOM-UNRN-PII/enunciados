@@ -1,0 +1,13 @@
+id: p2-eg-23-verificador-dependencias
+titulo: "Verificador de Conflictos de Dependencias"
+tema: entorno_y_gradle
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - gradle
+  - dependencias
+  - conflictos
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-eg-21-generador-build-gradle
+titulo: "Generador de build.gradle Básico"
+tema: entorno_y_gradle
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - gradle
+  - build
+  - maven
+publicar: true

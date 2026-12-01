@@ -1,0 +1,13 @@
+id: p2-eg-20-diagnostico-entorno
+titulo: "Diagnóstico de Variables de Entorno"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - entorno
+  - diagnostico
+  - jvm
+publicar: true

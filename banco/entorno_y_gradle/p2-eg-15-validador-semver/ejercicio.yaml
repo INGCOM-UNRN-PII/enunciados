@@ -1,0 +1,13 @@
+id: p2-eg-15-validador-semver
+titulo: "Validador de Versiones SemVer"
+tema: entorno_y_gradle
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - gradle
+  - semver
+  - versionado
+publicar: true
