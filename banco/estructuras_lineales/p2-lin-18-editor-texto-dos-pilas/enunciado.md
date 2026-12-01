@@ -2,6 +2,27 @@
 
 Implementá en el paquete `ar.unrn` la clase `EditorTexto` usando dos pilas de caracteres (`Deque<Character>`): una para el texto a la izquierda del cursor y otra para el texto a la derecha del cursor.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class EditorTexto {
+    + escribir(char) : void
+    + borrar() : boolean
+    + moverIzquierda() : boolean
+    + moverDerecha() : boolean
+    + posicionCursor() : int
+    + contenido() : String
+  }
+}
+```
+
 ## Requisitos
 
 - `public void escribir(char c)`: inserta el carácter en la posición actual del cursor (a la izquierda).

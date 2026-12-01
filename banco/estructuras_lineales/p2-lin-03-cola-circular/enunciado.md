@@ -2,6 +2,29 @@
 
 Implementá en el paquete `ar.unrn` la clase `ColaCircular<T>` que modele una cola FIFO de capacidad fija utilizando un arreglo circular con índices `frente`, `fin` y un contador de elementos.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ColaCircular<T> {
+    + <<create>> ColaCircular(int)
+    + encolar(T) : void
+    + desencolar() : T
+    + frente() : T
+    + estaVacia() : boolean
+    + estaLlena() : boolean
+    + tamanio() : int
+    + capacidad() : int
+  }
+}
+```
+
 ## Requisitos
 
 - `public ColaCircular(int capacidad)`: si `capacidad <= 0`, lanza `IllegalArgumentException`.

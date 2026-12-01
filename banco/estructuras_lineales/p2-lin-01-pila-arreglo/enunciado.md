@@ -2,6 +2,29 @@
 
 Implementá en el paquete `ar.unrn` la clase genérica `PilaArreglo<T>` que modele una pila (LIFO) respaldada por un arreglo interno que crece dinámicamente cuando se queda sin espacio.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class PilaArreglo<T> {
+    + <<create>> PilaArreglo()
+    + <<create>> PilaArreglo(int)
+    + apilar(T) : void
+    + desapilar() : T
+    + cima() : T
+    + estaVacia() : boolean
+    + tamanio() : int
+    + capacidadActual() : int
+  }
+}
+```
+
 ## Requisitos de diseño
 
 - Paquete: `ar.unrn`

@@ -2,6 +2,31 @@
 
 Implementá un planificador de CPU Round-Robin en el paquete `ar.unrn` con las clases `Proceso` y `PlanificadorRoundRobin`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class PlanificadorRoundRobin {
+    + <<create>> PlanificadorRoundRobin(int)
+    + agregarProceso(Proceso) : void
+    + ejecutarTodo() : List<String>
+    + pendientes() : int
+  }
+  class Proceso {
+    + <<create>> Proceso(String, int)
+    + id() : String
+    + tiempoRestante() : int
+  }
+}
+PlanificadorRoundRobin ..> Proceso
+```
+
 ## Requisitos
 
 ### Clase `Proceso`

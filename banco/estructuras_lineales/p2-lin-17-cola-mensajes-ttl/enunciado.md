@@ -2,6 +2,25 @@
 
 Implementá en el paquete `ar.unrn` la clase `ColaMensajesTTL<T>` que almacene mensajes con un tiempo de vida (`ttlMillis`) y una capacidad máxima. Para facilitar las pruebas determinísticas, la clase recibe un `LongSupplier reloj` que devuelve el tiempo actual en milisegundos.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ColaMensajesTTL<T> {
+    + <<create>> ColaMensajesTTL(int, long, LongSupplier)
+    + publicar(T) : void
+    + consumir() : Optional<T>
+    + vigentes() : int
+  }
+}
+```
+
 ## Requisitos
 
 - `public ColaMensajesTTL(int capacidadMaxima, long ttlMillis, LongSupplier reloj)`: valida que `capacidadMaxima > 0`, `ttlMillis > 0` y `reloj != null`; caso contrario lanza `IllegalArgumentException`.

@@ -9,3 +9,25 @@ Implementá en el paquete `ar.unrn` un sistema de turnos médicos con prioridad:
   - `public Turno verSiguiente()`: devuelve el siguiente sin removerlo. Lanza `IllegalStateException` si no hay turnos.
   - `public int tamanio()`
   - `public boolean estaVacia()`
+
+### 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ColaPrioridadTurnos {
+    + encolar(Turno) : void
+    + atenderSiguiente() : Turno
+    + verSiguiente() : Turno
+    + tamanio() : int
+    + estaVacia() : boolean
+  }
+  class Turno <<record>>
+}
+ColaPrioridadTurnos ..> Turno
+```

@@ -2,6 +2,28 @@
 
 Implementá en el paquete `ar.unrn` la clase `HistorialNavegador` utilizando dos pilas para modelar la navegación web (`atras` y `adelante`).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class HistorialNavegador {
+    + <<create>> HistorialNavegador(String)
+    + visitar(String) : void
+    + atras() : String
+    + adelante() : String
+    + urlActual() : String
+    + puedeIrAtras() : boolean
+    + puedeIrAdelante() : boolean
+  }
+}
+```
+
 ## Requisitos
 
 - `public HistorialNavegador(String urlInicial)`: inicia en `urlInicial`. Lanza `IllegalArgumentException` si es nula o en blanco.

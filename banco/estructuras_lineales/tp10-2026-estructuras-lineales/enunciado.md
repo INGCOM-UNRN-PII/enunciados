@@ -9,6 +9,45 @@ La idea central del TP es que todas compartan, **tanto como sea posible**, una m
 deberán aplicar patrones de diseño para extender comportamiento, cambiar políticas internas o encapsular decisiones de
 construcción.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn.excepciones {
+  abstract class UNRNException
+  abstract class UNRNRuntimeException
+}
+package ar.unrn.lineales.excepciones {
+  class CapacidadExcedidaException <<exception>>
+  class ConfiguracionInvalidaException <<exception>>
+  class ElementoInvalidoException <<exception>>
+  class ElementoNuloException <<exception>>
+  class EstructuraLinealException <<exception>>
+  class EstructuraNoModificableException <<exception>>
+  class EstructuraVaciaException <<exception>>
+  class IndiceFueraDeRangoException <<exception>>
+  class OperacionNoSoportadaException <<exception>>
+}
+class Exception #f4f4f4
+class RuntimeException #f4f4f4
+ElementoInvalidoException <|-- ElementoNuloException
+EstructuraLinealException <|-- CapacidadExcedidaException
+EstructuraLinealException <|-- ConfiguracionInvalidaException
+EstructuraLinealException <|-- ElementoInvalidoException
+EstructuraLinealException <|-- EstructuraNoModificableException
+EstructuraLinealException <|-- EstructuraVaciaException
+EstructuraLinealException <|-- IndiceFueraDeRangoException
+EstructuraLinealException <|-- OperacionNoSoportadaException
+Exception <|-- UNRNException
+RuntimeException <|-- UNRNRuntimeException
+UNRNRuntimeException <|-- EstructuraLinealException
+```
+
 ## Entrega
 
 Para que el trabajo práctico sea considerado aprobado, deben implementarse obligatoriamente:

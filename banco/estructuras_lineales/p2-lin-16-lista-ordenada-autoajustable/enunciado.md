@@ -2,6 +2,26 @@
 
 Implementá en el paquete `ar.unrn` la clase `ListaAutoajustable<T>` mediante una lista enlazada simple propia que aplique la heurística **Move-to-Front (MTF)**: cada vez que un elemento es encontrado mediante `buscar`, se mueve al inicio de la lista para acelerar futuros accesos.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ListaAutoajustable<T> {
+    + agregar(T) : void
+    + buscar(T) : boolean
+    + eliminar(T) : boolean
+    + aLista() : List<T>
+    + tamanio() : int
+  }
+}
+```
+
 ## Requisitos
 
 - `public void agregar(T elemento)`: inserta el elemento al final de la lista si no está presente (sin duplicados). Si `elemento == null`, lanza `IllegalArgumentException`. Devuelve `void`.

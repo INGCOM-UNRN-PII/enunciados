@@ -2,6 +2,28 @@
 
 Implementá en el paquete `ar.unrn` la clase `PilaEnlazada<T>` utilizando nodos simplemente enlazados (sin usar colecciones de `java.util`).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class PilaEnlazada<T> {
+    + <<create>> PilaEnlazada()
+    + apilar(T) : void
+    + desapilar() : T
+    + cima() : T
+    + estaVacia() : boolean
+    + tamanio() : int
+    + limpiar() : void
+  }
+}
+```
+
 ## Requisitos
 
 - `public PilaEnlazada()`

@@ -2,6 +2,26 @@
 
 Implementá en el paquete `ar.unrn` la clase genérica `ColaConDosPilas<T>` que modele una cola FIFO utilizando internamente únicamente dos pilas (`ArrayDeque<T>` usadas exclusivamente con operaciones de pila `push`, `pop`, `peek`, `isEmpty`).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ColaConDosPilas<T> {
+    + encolar(T) : void
+    + desencolar() : T
+    + frente() : T
+    + estaVacia() : boolean
+    + tamanio() : int
+  }
+}
+```
+
 ## Requisitos
 
 - `public void encolar(T elemento)`: agrega un elemento al final de la cola. Si `elemento == null`, lanza `IllegalArgumentException`.
