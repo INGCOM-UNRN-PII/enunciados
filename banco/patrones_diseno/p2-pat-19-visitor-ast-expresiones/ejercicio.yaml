@@ -1,0 +1,12 @@
+id: p2-pat-19-visitor-ast-expresiones
+titulo: "Visitor — Árbol de expresiones aritméticas"
+tema: patrones_diseno
+bloom: 5
+minutos_estimados: 50
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - visitor
+publicar: true

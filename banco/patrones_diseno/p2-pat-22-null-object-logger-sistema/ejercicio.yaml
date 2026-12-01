@@ -1,0 +1,12 @@
+id: p2-pat-22-null-object-logger-sistema
+titulo: "Null Object — Logger silencioso sin chequeos null"
+tema: patrones_diseno
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - null-object
+publicar: true

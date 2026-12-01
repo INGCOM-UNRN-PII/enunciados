@@ -1,0 +1,12 @@
+id: p2-pat-14-mediator-torre-control
+titulo: "Mediator — Torre de control aéreo"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - mediator
+publicar: true

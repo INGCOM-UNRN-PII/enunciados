@@ -1,0 +1,12 @@
+id: p2-pat-17-bridge-notificador-plataformas
+titulo: "Bridge — Alertas desacopladas de canales de envío"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - bridge
+publicar: true

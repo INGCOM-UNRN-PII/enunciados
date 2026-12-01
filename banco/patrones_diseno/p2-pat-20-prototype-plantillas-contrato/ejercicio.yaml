@@ -1,0 +1,12 @@
+id: p2-pat-20-prototype-plantillas-contrato
+titulo: "Prototype — Clonación profunda de plantillas de contrato"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - prototype
+publicar: true

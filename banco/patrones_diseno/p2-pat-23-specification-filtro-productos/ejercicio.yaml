@@ -1,0 +1,12 @@
+id: p2-pat-23-specification-filtro-productos
+titulo: "Specification — Filtros combinables de productos"
+tema: patrones_diseno
+bloom: 5
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - specification
+publicar: true

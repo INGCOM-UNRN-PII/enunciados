@@ -1,0 +1,12 @@
+id: p2-pat-21-singleton-registro-config
+titulo: "Singleton — Registro de configuración thread-safe y testeable"
+tema: patrones_diseno
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - singleton
+publicar: true

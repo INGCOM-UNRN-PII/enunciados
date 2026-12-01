@@ -1,0 +1,12 @@
+id: p2-pat-18-facade-cine-en-casa
+titulo: "Facade — Sistema de cine en casa"
+tema: patrones_diseno
+bloom: 3
+minutos_estimados: 30
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - facade
+publicar: true

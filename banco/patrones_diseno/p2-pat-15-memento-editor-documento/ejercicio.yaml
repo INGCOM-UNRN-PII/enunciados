@@ -1,0 +1,12 @@
+id: p2-pat-15-memento-editor-documento
+titulo: "Memento — Editor de documento con snapshots de estado"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - memento
+publicar: true

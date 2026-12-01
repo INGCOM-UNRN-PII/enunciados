@@ -1,0 +1,12 @@
+id: p2-pat-16-flyweight-bosque-render
+titulo: "Flyweight — Bosque con especies compartidas"
+tema: patrones_diseno
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - patrones-gof
+  - flyweight
+publicar: true
