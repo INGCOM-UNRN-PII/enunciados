@@ -2,6 +2,29 @@
 
 Implementá en el paquete `ar.unrn` la clase `GrafoNoDirigido<T>` utilizando un mapa de listas/conjuntos de adyacencia, sin lazos (`u == v`) ni aristas duplicadas.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class GrafoNoDirigido<T> {
+    + agregarVertice(T) : boolean
+    + agregarArista(T, T) : boolean
+    + eliminarArista(T, T) : boolean
+    + sonAdyacentes(T, T) : boolean
+    + vecinos(T) : Set<T>
+    + grado(T) : int
+    + cantidadVertices() : int
+    + cantidadAristas() : int
+  }
+}
+```
+
 ## Requisitos
 
 - `public boolean agregarVertice(T v)`: agrega `v` si no existía. Lanza `IllegalArgumentException` si `v == null`.

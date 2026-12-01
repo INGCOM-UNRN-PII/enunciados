@@ -2,6 +2,25 @@
 
 Implementá en el paquete `ar.unrn` la clase `GrafoDijkstra` para un grafo dirigido con pesos no negativos sobre `n` vértices (`0` a `n - 1`) y el algoritmo de Dijkstra usando `PriorityQueue`.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class GrafoDijkstra {
+    + <<create>> GrafoDijkstra(int)
+    + agregarArista(int, int, int) : void
+    + distanciasDesde(int) : int[]
+    + caminoMinimo(int, int) : List<Integer>
+  }
+}
+```
+
 ## Requisitos
 
 - `public GrafoDijkstra(int vertices)`: si `vertices <= 0`, lanza `IllegalArgumentException`.

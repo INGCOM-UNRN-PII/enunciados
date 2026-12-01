@@ -1,5 +1,45 @@
 # TP-arboles-1
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package programacion.practica.arboles {
+  interface Arbol<T> {
+    + laRaiz() : NodoBinario<T>
+    + cantidadHojas() : int
+    + cantidadNodos() : int
+    + altura() : int
+    + existe(T) : boolean
+    + borrar(T) : void
+    + insertarIzquierdaDe(T, T) : void
+    + insertarDerechaDe(T, T) : void
+    + espejo() : void
+    + esVacio() : void
+    .. y 3 métodos más ..
+  }
+  interface ArbolOrdenado {
+    + insercionOrdenada(T) : void
+  }
+  interface NodoBinario<T> {
+    + izquierda() : NodoBinario<T>
+    + derecha() : NodoBinario<T>
+    + setIzquierda(NodoBinario<T>) : void
+    + setDerecha(NodoBinario<T>) : void
+    + obtenerContenido() : T
+    + reemplazarContenido(T) : void
+    + esHoja() : boolean
+  }
+}
+Arbol <|-- ArbolOrdenado
+Arbol ..> NodoBinario
+```
+
 ## Arboles Binarios
 
 No olviden crear los tests y documentar los métodos implementados.

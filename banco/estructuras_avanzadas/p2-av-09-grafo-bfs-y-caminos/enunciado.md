@@ -2,6 +2,26 @@
 
 Implementá en el paquete `ar.unrn` la clase `BuscadorBFS<T>` que modele un grafo no dirigido y permita recorrer en amplitud y hallar caminos mínimos (en cantidad de aristas).
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class BuscadorBFS<T> {
+    + agregarVertice(T) : void
+    + agregarArista(T, T) : void
+    + recorrerBFS(T) : List<T>
+    + caminoMasCorto(T, T) : List<T>
+    + distanciaMinima(T, T) : int
+  }
+}
+```
+
 ## Requisitos
 
 - `public void agregarArista(T u, T v)`: agrega vértices y arista no dirigida. Lanza `IllegalArgumentException` si algún vértice es `null`.

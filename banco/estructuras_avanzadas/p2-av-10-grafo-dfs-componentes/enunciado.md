@@ -2,6 +2,27 @@
 
 Implementá en el paquete `ar.unrn` la clase `AnalizadorComponentes<T>` sobre un grafo no dirigido.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class AnalizadorComponentes<T> {
+    + agregarVertice(T) : void
+    + agregarArista(T, T) : void
+    + recorrerDFS(T) : List<T>
+    + componentesConexas() : List<Set<T>>
+    + contarComponentes() : int
+    + esConexo() : boolean
+  }
+}
+```
+
 ## Requisitos
 
 - `public void agregarVertice(T v)`

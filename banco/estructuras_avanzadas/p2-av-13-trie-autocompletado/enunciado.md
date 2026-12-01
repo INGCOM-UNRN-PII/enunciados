@@ -2,6 +2,27 @@
 
 Implementá en el paquete `ar.unrn` la clase `Trie` que almacene palabras (cadenas no nulas y no vacías) y permita búsquedas exactas, eliminación y autocompletado ordenado lexicográficamente.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class Trie {
+    + insertar(String) : void
+    + contiene(String) : boolean
+    + empiezaCon(String) : boolean
+    + autocompletar(String) : List<String>
+    + eliminar(String) : boolean
+    + tamanio() : int
+  }
+}
+```
+
 ## Requisitos
 
 - `public void insertar(String palabra)`: si `palabra == null || palabra.isEmpty()`, lanza `IllegalArgumentException`.

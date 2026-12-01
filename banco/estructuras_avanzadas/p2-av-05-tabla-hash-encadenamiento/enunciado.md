@@ -2,6 +2,28 @@
 
 Implementá en el paquete `ar.unrn` la clase `TablaHashEncadenada<K, V>` usando un arreglo de listas enlazadas propias (buckets) para resolver colisiones por encadenamiento separado.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class TablaHashEncadenada<K,  V> {
+    + <<create>> TablaHashEncadenada()
+    + poner(K, V) : void
+    + obtener(K) : Optional<V>
+    + eliminar(K) : boolean
+    + contiene(K) : boolean
+    + tamanio() : int
+    + capacidadActual() : int
+  }
+}
+```
+
 ## Requisitos
 
 - `public TablaHashEncadenada()`: capacidad inicial `8` cubetas.
