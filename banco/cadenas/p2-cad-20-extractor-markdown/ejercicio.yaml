@@ -1,0 +1,13 @@
+id: p2-cad-20-extractor-markdown
+titulo: "Extractor de Títulos y Enlaces Markdown"
+tema: cadenas
+bloom: 3
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cadenas
+  - markdown
+  - parseo
+publicar: true

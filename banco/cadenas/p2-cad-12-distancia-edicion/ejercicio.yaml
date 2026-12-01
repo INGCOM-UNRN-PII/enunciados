@@ -1,0 +1,13 @@
+id: p2-cad-12-distancia-edicion
+titulo: "Distancia de Hamming y Levenshtein"
+tema: cadenas
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cadenas
+  - levenshtein
+  - hamming
+publicar: true

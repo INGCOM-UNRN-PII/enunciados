@@ -1,0 +1,13 @@
+id: p2-cad-17-expansion-rangos
+titulo: "Expansor y Compactador de Rangos"
+tema: cadenas
+bloom: 3
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cadenas
+  - rangos
+  - parseo
+publicar: true

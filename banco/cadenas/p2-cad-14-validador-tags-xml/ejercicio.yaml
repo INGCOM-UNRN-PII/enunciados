@@ -1,0 +1,13 @@
+id: p2-cad-14-validador-tags-xml
+titulo: "Validador de Etiquetas XML Simples"
+tema: cadenas
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cadenas
+  - pila
+  - xml
+publicar: true

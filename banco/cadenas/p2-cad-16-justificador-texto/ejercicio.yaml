@@ -1,0 +1,13 @@
+id: p2-cad-16-justificador-texto
+titulo: "Justificador de Texto"
+tema: cadenas
+bloom: 5
+minutos_estimados: 45
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - cadenas
+  - formato
+  - algoritmos
+publicar: true

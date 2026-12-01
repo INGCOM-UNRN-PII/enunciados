@@ -1,0 +1,13 @@
+id: p2-cad-15-tokenizador-expresiones
+titulo: "Tokenizador de Expresiones Aritméticas"
+tema: cadenas
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cadenas
+  - lexer
+  - tokens
+publicar: true

@@ -1,0 +1,13 @@
+id: p2-cad-18-validador-cuit
+titulo: "Validador y Formateador de CUIT"
+tema: cadenas
+bloom: 3
+minutos_estimados: 25
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - cadenas
+  - cuit
+  - validacion
+publicar: true

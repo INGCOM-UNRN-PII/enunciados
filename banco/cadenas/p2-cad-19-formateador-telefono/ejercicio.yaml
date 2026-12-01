@@ -1,0 +1,13 @@
+id: p2-cad-19-formateador-telefono
+titulo: "Normalizador de Teléfonos"
+tema: cadenas
+bloom: 3
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cadenas
+  - telefono
+  - normalizacion
+publicar: true

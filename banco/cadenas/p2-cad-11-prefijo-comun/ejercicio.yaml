@@ -1,0 +1,13 @@
+id: p2-cad-11-prefijo-comun
+titulo: "Prefijo Común y Subcadena Común"
+tema: cadenas
+bloom: 3
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cadenas
+  - prefijos
+  - algoritmos
+publicar: true
