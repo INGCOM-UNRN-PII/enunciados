@@ -1,0 +1,12 @@
+id: p2-exc-16-transaccion-rollback
+titulo: "Ejecutor de pasos transaccionales con rollback"
+tema: excepciones
+bloom: 5
+minutos_estimados: 35
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - excepciones
+  - rollback
+publicar: true

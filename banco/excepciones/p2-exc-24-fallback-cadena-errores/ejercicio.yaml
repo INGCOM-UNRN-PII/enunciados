@@ -1,0 +1,12 @@
+id: p2-exc-24-fallback-cadena-errores
+titulo: "Ejecutor con fallback y preservación de errores previos"
+tema: excepciones
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - excepciones
+  - fallback
+publicar: true

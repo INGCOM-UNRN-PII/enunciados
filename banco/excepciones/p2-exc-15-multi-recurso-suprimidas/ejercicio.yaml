@@ -1,0 +1,12 @@
+id: p2-exc-15-multi-recurso-suprimidas
+titulo: "Try-with-resources con múltiples recursos y excepciones suprimidas"
+tema: excepciones
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - excepciones
+  - try-with-resources
+publicar: true

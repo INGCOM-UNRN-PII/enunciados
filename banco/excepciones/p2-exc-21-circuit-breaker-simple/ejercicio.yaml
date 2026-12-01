@@ -1,0 +1,12 @@
+id: p2-exc-21-circuit-breaker-simple
+titulo: "Circuit Breaker simple para llamadas falibles"
+tema: excepciones
+bloom: 5
+minutos_estimados: 35
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - excepciones
+  - resiliencia
+publicar: true

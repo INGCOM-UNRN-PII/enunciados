@@ -1,0 +1,12 @@
+id: p2-exc-23-parser-mapa-sintaxis
+titulo: "Parser estricto de diccionario con reporte de posición de error"
+tema: excepciones
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - excepciones
+  - parseo
+publicar: true

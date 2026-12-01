@@ -1,0 +1,12 @@
+id: p2-exc-18-invariantes-producto
+titulo: "Validación de invariantes en entidad facturable"
+tema: excepciones
+bloom: 3
+minutos_estimados: 20
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - excepciones
+  - invariantes
+publicar: true

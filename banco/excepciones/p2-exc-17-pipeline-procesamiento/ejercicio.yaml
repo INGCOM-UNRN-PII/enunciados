@@ -1,0 +1,12 @@
+id: p2-exc-17-pipeline-procesamiento
+titulo: "Pipeline de etapas con errores contextualizados"
+tema: excepciones
+bloom: 4
+minutos_estimados: 30
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - excepciones
+  - pipeline
+publicar: true

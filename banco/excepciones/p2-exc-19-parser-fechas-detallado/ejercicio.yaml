@@ -1,0 +1,12 @@
+id: p2-exc-19-parser-fechas-detallado
+titulo: "Parser robusto de eventos con errores detallados por línea"
+tema: excepciones
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - excepciones
+  - parseo
+publicar: true

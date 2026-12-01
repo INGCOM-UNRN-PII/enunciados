@@ -1,0 +1,12 @@
+id: p2-exc-22-recurso-bloqueo-auto
+titulo: "Bloqueo automático con AutoCloseable y control de ciclo de vida"
+tema: excepciones
+bloom: 3
+minutos_estimados: 25
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - excepciones
+  - autoclosable
+publicar: true
