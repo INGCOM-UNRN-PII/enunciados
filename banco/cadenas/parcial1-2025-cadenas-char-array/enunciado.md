@@ -7,6 +7,45 @@ utilizando `\0` como terminador de cadena al estilo C.
 
 Cada carácter en la cadena se almacena directamente en el arreglo sin codificación adicional.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class Cadena {
+    + {static} largo(char[]) : int
+    + {static} ampliar(char[], int) : char[]
+    + {static} concatena(char[], char[]) : void
+    + {static} contarCaracter(char[], char) : int
+    + {static} removerCaracter(char[], char) : void
+  }
+  class CadenaApp {
+    + {static} muestraArreglo(char[]) : String
+    + {static} arregloComoCadena(char[]) : String
+    + {static} cadenaComoArreglo(String) : char[]
+  }
+  class CadenaSolucion {
+    + {static} largo(char[]) : int
+    + {static} ampliar(char[], int) : char[]
+    + {static} concatena(char[], char[]) : void
+    + {static} contarCaracter(char[], char) : int
+    + {static} removerCaracter(char[], char) : void
+    + {static} verificarNulo(char[]) : void
+    + {static} verificarNulo(char[], String) : void
+  }
+  class CharArrayException <<exception>>
+  class NullCharArrayException <<exception>>
+}
+class RuntimeException #f4f4f4
+CharArrayException <|-- NullCharArrayException
+RuntimeException <|-- CharArrayException
+```
+
 ## Restricciones
 
 No está permitido el uso de la funcionalidad de librería para resolver los ejercicios, pero sí en los tests.
