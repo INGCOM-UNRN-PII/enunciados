@@ -1,0 +1,13 @@
+id: p2-tpi-07-planificador-correlativas
+titulo: "Planificador de materias con correlativas (DAG)"
+tema: proyectos_integradores
+bloom: 5
+minutos_estimados: 65
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - dag
+  - orden-topologico
+  - correlativas
+publicar: true

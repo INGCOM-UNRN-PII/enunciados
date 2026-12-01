@@ -1,0 +1,14 @@
+id: p2-tpi-01-biblioteca-universitaria
+titulo: "Gestor de biblioteca universitaria con multas y exportación CSV"
+tema: proyectos_integradores
+bloom: 5
+minutos_estimados: 75
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - biblioteca
+  - excepciones
+  - csv
+  - fechas
+publicar: true

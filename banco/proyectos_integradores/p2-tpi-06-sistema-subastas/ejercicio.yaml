@@ -1,0 +1,13 @@
+id: p2-tpi-06-sistema-subastas
+titulo: "Sistema de subastas con historial de ofertas"
+tema: proyectos_integradores
+bloom: 4
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - subastas
+  - estado
+  - inmutabilidad
+publicar: true

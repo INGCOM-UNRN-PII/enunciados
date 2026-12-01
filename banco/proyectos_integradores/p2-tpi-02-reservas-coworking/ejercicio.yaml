@@ -1,0 +1,13 @@
+id: p2-tpi-02-reservas-coworking
+titulo: "Sistema de reservas de salas de co-working"
+tema: proyectos_integradores
+bloom: 4
+minutos_estimados: 60
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - reservas
+  - fechas
+  - validaciones
+publicar: true

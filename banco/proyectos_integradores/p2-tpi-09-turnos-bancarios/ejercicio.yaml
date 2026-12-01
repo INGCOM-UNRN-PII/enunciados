@@ -1,0 +1,13 @@
+id: p2-tpi-09-turnos-bancarios
+titulo: "Sistema de turnos bancarios con prioridades"
+tema: proyectos_integradores
+bloom: 3
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - cola-prioridad
+  - turnos
+  - enum
+publicar: true

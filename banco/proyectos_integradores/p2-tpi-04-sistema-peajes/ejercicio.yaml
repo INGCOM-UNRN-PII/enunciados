@@ -1,0 +1,13 @@
+id: p2-tpi-04-sistema-peajes
+titulo: "Sistema de peajes y telepeaje con tarifa por hora pico"
+tema: proyectos_integradores
+bloom: 3
+minutos_estimados: 50
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - peajes
+  - enum
+  - excepciones
+publicar: true

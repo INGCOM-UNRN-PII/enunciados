@@ -1,0 +1,13 @@
+id: p2-tpi-10-inventario-multideposito
+titulo: "Gestor de inventario multi-depósito con transferencias y reporte"
+tema: proyectos_integradores
+bloom: 5
+minutos_estimados: 65
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - inventario
+  - transacciones
+  - archivos
+publicar: true

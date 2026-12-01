@@ -1,0 +1,13 @@
+id: p2-tpi-03-motor-torneos
+titulo: "Motor de torneos deportivos y tabla de posiciones"
+tema: proyectos_integradores
+bloom: 4
+minutos_estimados: 55
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - comparator
+  - torneo
+  - oop
+publicar: true

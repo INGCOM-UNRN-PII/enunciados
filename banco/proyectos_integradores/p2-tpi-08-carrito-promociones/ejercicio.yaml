@@ -1,0 +1,13 @@
+id: p2-tpi-08-carrito-promociones
+titulo: "Carrito de compras con promociones combinables (Strategy)"
+tema: proyectos_integradores
+bloom: 4
+minutos_estimados: 55
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - strategy
+  - carrito
+  - promociones
+publicar: true
