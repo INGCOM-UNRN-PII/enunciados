@@ -1,0 +1,12 @@
+id: p2-solid-23-srp-auditoria-acciones
+titulo: "SRP — Módulo de auditoría de acciones de usuario"
+tema: solid_arquitectura
+bloom: 3
+minutos_estimados: 35
+dificultad: inicial
+tags:
+  - java
+  - oop
+  - solid
+  - srp
+publicar: true

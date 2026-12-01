@@ -1,0 +1,12 @@
+id: p2-solid-18-lsp-suscripciones-streaming
+titulo: "LSP — Jerarquía de suscripciones de streaming"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - lsp
+publicar: true

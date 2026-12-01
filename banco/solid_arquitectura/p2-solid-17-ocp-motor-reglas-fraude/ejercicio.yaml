@@ -1,0 +1,12 @@
+id: p2-solid-17-ocp-motor-reglas-fraude
+titulo: "OCP — Motor extensible de detección de fraude"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - ocp
+publicar: true

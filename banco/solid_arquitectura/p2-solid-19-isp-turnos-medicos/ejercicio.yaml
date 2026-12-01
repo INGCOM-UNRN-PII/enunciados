@@ -1,0 +1,12 @@
+id: p2-solid-19-isp-turnos-medicos
+titulo: "ISP — Gestión de turnos médicos con interfaces segregadas"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 40
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - isp
+publicar: true

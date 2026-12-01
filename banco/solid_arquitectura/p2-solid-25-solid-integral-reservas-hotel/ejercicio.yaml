@@ -1,0 +1,11 @@
+id: p2-solid-25-solid-integral-reservas-hotel
+titulo: "SOLID Integral — Sistema de reservas hoteleras"
+tema: solid_arquitectura
+bloom: 5
+minutos_estimados: 60
+dificultad: avanzada
+tags:
+  - java
+  - oop
+  - solid
+publicar: true

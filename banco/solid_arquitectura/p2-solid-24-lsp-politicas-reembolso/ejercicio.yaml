@@ -1,0 +1,12 @@
+id: p2-solid-24-lsp-politicas-reembolso
+titulo: "LSP — Políticas de reembolso con postcondición garantizada"
+tema: solid_arquitectura
+bloom: 4
+minutos_estimados: 35
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - lsp
+publicar: true

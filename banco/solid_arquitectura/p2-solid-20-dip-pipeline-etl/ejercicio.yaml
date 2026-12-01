@@ -1,0 +1,12 @@
+id: p2-solid-20-dip-pipeline-etl
+titulo: "DIP — Pipeline ETL desacoplado de origen y destino"
+tema: solid_arquitectura
+bloom: 5
+minutos_estimados: 45
+dificultad: intermedia
+tags:
+  - java
+  - oop
+  - solid
+  - dip
+publicar: true
