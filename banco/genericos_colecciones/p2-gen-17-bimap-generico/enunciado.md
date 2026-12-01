@@ -2,6 +2,30 @@
 
 Implementá `BiMap<K, V>` en `ar.unrn` que mantenga una relación biyectiva 1-a-1 entre claves y valores no nulos.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class BiMap<K,  V> {
+    + put(K, V) : void
+    + getByKey(K) : V
+    + getByValue(V) : K
+    + removeByKey(K) : V
+    + removeByValue(V) : K
+    + containsKey(K) : boolean
+    + containsValue(V) : boolean
+    + size() : int
+    + inverse() : BiMap<V, K>
+  }
+}
+```
+
 ## Requisitos
 - `void put(K clave, V valor)`:
   - `clave != null` y `valor != null` (`IllegalArgumentException`).

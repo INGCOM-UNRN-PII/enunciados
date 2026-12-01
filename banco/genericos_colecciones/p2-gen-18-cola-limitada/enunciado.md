@@ -2,6 +2,33 @@
 
 Implementá `ColaLimitada<T>` en `ar.unrn` que implemente `Iterable<T>` en orden FIFO.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn {
+  class ColaLimitada<T> {
+    + <<create>> ColaLimitada(int)
+    + offer(T) : boolean
+    + add(T) : void
+    + poll() : T
+    + peek() : T
+    + isEmpty() : boolean
+    + isFull() : boolean
+    + size() : int
+    + capacidad() : int
+    + iterator() : Iterator<T>
+  }
+}
+interface Iterable #f4f4f4
+Iterable <|.. ColaLimitada
+```
+
 ## Requisitos
 - Constructor `ColaLimitada(int capacidad)`: `capacidad > 0` (`IllegalArgumentException`).
 - `boolean offer(T elemento)`: `elemento != null` (`IllegalArgumentException`). Si está llena, retorna `false`; si no, encola y retorna `true`.

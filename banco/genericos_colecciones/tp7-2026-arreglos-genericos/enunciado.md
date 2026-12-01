@@ -4,6 +4,22 @@ En esta práctica profundizaremos en el uso de arreglos genéricos y dinámicos,
 interfaces (`Comparable`, `Comparator`) e introduciendo patrones de filtrado. El objetivo es construir una estructura
 de datos flexible y utilizarla para gestionar colecciones de objetos complejos.
 
+## 🧩 Diagrama de clases
+
+```plantuml
+:caption: Tipos del ejercicio y su API pública: los del código inicial y los que pide la consigna. Las flechas llenas son herencia (o implementación, punteadas) y las punteadas finas, dependencias.
+:name: diagrama-clases
+hide empty members
+set separator none
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+package ar.unrn.arreglos {
+  interface Filtrator<T> {
+    + cumple(T) : boolean
+  }
+}
+```
+
 ## Entrega
 
 Para que el trabajo práctico sea considerado completo, deben implementarse:
