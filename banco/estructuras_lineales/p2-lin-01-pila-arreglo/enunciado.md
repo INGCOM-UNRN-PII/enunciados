@@ -2,6 +2,26 @@
 
 Implementá en el paquete `ar.unrn` la clase genérica `PilaArreglo<T>` que modele una pila (LIFO) respaldada por un arreglo interno que crece dinámicamente cuando se queda sin espacio.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Una pila llena de capacidad 4: al apilar E se duplica la capacidad (se copia a un arreglo de 8) y recién después se inserta en la cima.
+- type: stack
+  title: "Llena: A, B, C, D (capacidad 4)"
+  values: ["A", "B", "C", "D"]
+  capacity: 4
+  topLabel: cima
+  showAddresses: false
+- type: stack
+  title: "Después de apilar(\"E\"): capacidad 8"
+  values: ["A", "B", "C", "D", "E"]
+  capacity: 8
+  topLabel: cima
+  showAddresses: false
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

@@ -2,6 +2,24 @@
 
 Implementá en el paquete `ar.unrn` la clase `EditorTexto` usando dos pilas de caracteres (`Deque<Character>`): una para el texto a la izquierda del cursor y otra para el texto a la derecha del cursor.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: El cursor está entre las dos pilas: escribir y borrar tocan el tope de `izquierda`; moverse pasa un carácter de una pila a la otra.
+type: trace_table
+title: "EditorTexto"
+operationHeader: Operación
+operations: ["escribir h, o, l, a", "moverIzquierda()", "moverIzquierda()", "borrar()"]
+columns: ["izquierda (base → tope)", "derecha (tope → base)", "contenido()", "posicionCursor()"]
+rows:
+  - ["h o l a", "—", "hola", 4]
+  - ["h o l", "a", "hola", 3]
+  - ["h o", "l a", "hola", 2]
+  - ["h", "l a", "hla", 1]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

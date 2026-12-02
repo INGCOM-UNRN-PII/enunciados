@@ -2,6 +2,20 @@
 
 Implementá en el paquete `ar.unrn` la clase `BufferMetricas` que almacene como máximo las últimas `N` muestras numéricas (`double`), sobrescribiendo la más antigua cuando el buffer está lleno.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Con capacidad 4 y las muestras 10, 20, 30, 40 y 50: la quinta pisa la más antigua (10). En orden cronológico quedan 20, 30, 40 y 50.
+type: queue
+variant: ring
+title: "Buffer de 4 después de registrar 10, 20, 30, 40 y 50"
+capacity: 4
+frontIndex: 1
+values: [20, 30, 40, 50]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

@@ -2,6 +2,50 @@
 
 Implementá en el paquete `ar.unrn` la clase `ListaConCentinela<T>` utilizando un único nodo centinela circular (`head`/`tail` unificados en un nodo `centinela` donde `centinela.siguiente` es el primero y `centinela.anterior` es el último).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Un único nodo centinela (sin dato) cierra el círculo: su siguiente es el primero y su anterior, el último. Agregar o quitar en los extremos no necesita casos especiales para la lista vacía.
+type: object_heap
+title: "ListaConCentinela con A, B y C"
+frames:
+  - function: main
+    vars:
+      - {name: lista, type: "ListaConCentinela<String>", ref: L}
+objects:
+  - id: L
+    type: "ListaConCentinela<String>"
+    fields:
+      - {name: centinela, type: "Nodo", ref: N1}
+      - {name: tamanio, type: int, value: 3}
+  - id: N1
+    type: "Nodo"
+    fields:
+      - {name: dato, type: T, value: "(centinela)"}
+      - {name: siguiente, type: "Nodo", ref: N2}
+      - {name: anterior, type: "Nodo", ref: N4}
+  - id: N2
+    type: "Nodo"
+    fields:
+      - {name: dato, type: T, value: "A"}
+      - {name: siguiente, type: "Nodo", ref: N3}
+      - {name: anterior, type: "Nodo", ref: N1}
+  - id: N3
+    type: "Nodo"
+    fields:
+      - {name: dato, type: T, value: "B"}
+      - {name: siguiente, type: "Nodo", ref: N4}
+      - {name: anterior, type: "Nodo", ref: N2}
+  - id: N4
+    type: "Nodo"
+    fields:
+      - {name: dato, type: T, value: "C"}
+      - {name: siguiente, type: "Nodo", ref: N1}
+      - {name: anterior, type: "Nodo", ref: N3}
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

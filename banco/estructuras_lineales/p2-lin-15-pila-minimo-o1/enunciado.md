@@ -2,6 +2,27 @@
 
 Implementá en el paquete `ar.unrn` la clase `PilaConMinimo<T extends Comparable<T>>` que soporte las operaciones clásicas de pila y además permita obtener el elemento mínimo actual en tiempo **O(1)**.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Lo que tiene que devolver `minimo()` después de cada operación, incluido el caso del mínimo duplicado: al desapilar uno de los 3, el mínimo sigue siendo 3.
+type: trace_table
+title: "PilaConMinimo"
+operationHeader: Operación
+operations: ["apilar(5)", "apilar(3)", "apilar(7)", "apilar(3)", "desapilar()", "desapilar()", "desapilar()"]
+columns: ["pila (base → tope)", "minimo()"]
+rows:
+  - ["5", 5]
+  - ["5 3", 3]
+  - ["5 3 7", 3]
+  - ["5 3 7 3", 3]
+  - ["5 3 7", 3]
+  - ["5 3", 3]
+  - ["5", 5]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

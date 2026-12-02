@@ -2,6 +2,84 @@
 
 Implementá en el paquete `ar.unrn` la clase `ListaSimple<T>` usando nodos propios simplemente enlazados (sin delegar en `ArrayList` ni `LinkedList` para el almacenamiento interno).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: `insertarEn(2, "X")`: se recorre hasta el nodo anterior a la posición (índice 1) y el nuevo nodo se engancha entre ese y su siguiente.
+- type: object_heap
+  title: "Antes: el nodo anterior a la posición 2 es el de B"
+  frames:
+    - function: main
+      vars:
+        - {name: lista, type: "ListaSimple<String>", ref: L}
+        - {name: anterior, type: "Nodo", ref: N2}
+  objects:
+    - id: L
+      type: "ListaSimple<String>"
+      fields:
+        - {name: cabeza, type: "Nodo", ref: N1}
+        - {name: tamanio, type: int, value: 4}
+    - id: N1
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "A"}
+        - {name: siguiente, type: "Nodo", ref: N2}
+    - id: N2
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "B"}
+        - {name: siguiente, type: "Nodo", ref: N3}
+    - id: N3
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "C"}
+        - {name: siguiente, type: "Nodo", ref: N4}
+    - id: N4
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "D"}
+        - {name: siguiente, type: "Nodo", ref: null}
+- type: object_heap
+  title: "Después de insertarEn(2, X)"
+  frames:
+    - function: main
+      vars:
+        - {name: lista, type: "ListaSimple<String>", ref: L}
+  objects:
+    - id: L
+      type: "ListaSimple<String>"
+      fields:
+        - {name: cabeza, type: "Nodo", ref: N1}
+        - {name: tamanio, type: int, value: 5}
+    - id: N1
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "A"}
+        - {name: siguiente, type: "Nodo", ref: N2}
+    - id: N2
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "B"}
+        - {name: siguiente, type: "Nodo", ref: N3}
+    - id: N3
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "X"}
+        - {name: siguiente, type: "Nodo", ref: N4}
+    - id: N4
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "C"}
+        - {name: siguiente, type: "Nodo", ref: N5}
+    - id: N5
+      type: "Nodo"
+      fields:
+        - {name: dato, type: T, value: "D"}
+        - {name: siguiente, type: "Nodo", ref: null}
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

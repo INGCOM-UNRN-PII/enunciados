@@ -2,6 +2,24 @@
 
 Implementá en el paquete `ar.unrn` la clase `CacheLRU<K, V>` con política de reemplazo **Least Recently Used (LRU)** en tiempo O(1) promedio combinando un `HashMap` y una lista doblemente enlazada propia (no uses `LinkedHashMap`).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Caché LRU de capacidad 2: `obtener(a)` vuelve a `a` la más reciente, así que al poner `c` se desaloja `b`, la menos usada.
+- type: trace_table
+  title: "Operaciones sobre una caché de capacidad 2"
+  operationHeader: Operación
+  operations: ["poner(a, 1)", "poner(b, 2)", "obtener(a)", "poner(c, 3)"]
+  columns: ["más reciente → menos reciente", "desalojada"]
+  rows:
+    - ["a", "—"]
+    - ["b a", "—"]
+    - ["a b", "—"]
+    - ["c a", "b"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

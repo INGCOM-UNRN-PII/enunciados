@@ -2,6 +2,20 @@
 
 Implementá en el paquete `ar.unrn` la clase `DequeCircular<T>` que permita insertar y quitar elementos por ambos extremos en O(1) amortizado, redimensionando el arreglo circular al duplicar su capacidad cuando se llena.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Con capacidad 4, `agregarFrente("X")` sobre una deque cuyo frente estaba en 0 mueve el frente a `(0 − 1 + 4) % 4 = 3`: X queda en la celda 3 y A y B siguen en 0 y 1.
+type: queue
+variant: deque
+title: "Deque después de agregarFrente(\"X\")"
+capacity: 4
+frontIndex: 3
+values: ["X", "A", "B"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

@@ -2,6 +2,20 @@
 
 Implementá en el paquete `ar.unrn` la clase `ColaCircular<T>` que modele una cola FIFO de capacidad fija utilizando un arreglo circular con índices `frente`, `fin` y un contador de elementos.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Una cola de capacidad 5 con frente en el índice 3: los elementos A, B y C ocupan las celdas 3, 4 y 0 (el índice da la vuelta con `% capacidad`).
+type: queue
+variant: ring
+title: "Cola circular: capacidad 5, frente 3, 3 elementos"
+capacity: 5
+frontIndex: 3
+values: ["A", "B", "C"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

@@ -2,6 +2,27 @@
 
 Implementá en el paquete `ar.unrn` la clase `HistorialNavegador` utilizando dos pilas para modelar la navegación web (`atras` y `adelante`).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Dos pilas alrededor de la página actual: ir atrás pasa la actual a `adelante`; visitar una página nueva vacía `adelante`.
+type: trace_table
+title: "Navegación desde \"a\""
+operationHeader: Operación
+operations: ["inicio", "visitar(b)", "visitar(c)", "atras()", "atras()", "adelante()", "visitar(d)"]
+columns: ["atrás (base → tope)", "actual", "adelante (base → tope)"]
+rows:
+  - ["—", "a", "—"]
+  - ["a", "b", "—"]
+  - ["a b", "c", "—"]
+  - ["a", "b", "c"]
+  - ["—", "a", "c b"]
+  - ["a", "b", "c"]
+  - ["a b", "d", "— (se limpió)"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

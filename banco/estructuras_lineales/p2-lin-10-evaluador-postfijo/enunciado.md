@@ -6,6 +6,25 @@ Implementá en el paquete `ar.unrn` la clase `EvaluadorPostfijo` con el método:
 
 La expresión contiene enteros y operadores binarios (`+`, `-`, `*`, `/`) separados por uno o más espacios.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: `"3 4 + 2 *"`: los números se apilan; cada operador desapila dos (primero el derecho), opera y apila el resultado. Al final queda un único valor: 14.
+type: trace_table
+title: "evaluar(\"3 4 + 2 *\")"
+operationHeader: Token
+operations: ["3", "4", "+", "2", "*"]
+columns: ["acción", "pila (base → tope)"]
+rows:
+  - ["apilar 3", "3"]
+  - ["apilar 4", "3 4"]
+  - ["3 + 4 = 7", "7"]
+  - ["apilar 2", "7 2"]
+  - ["7 * 2 = 14", "14"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

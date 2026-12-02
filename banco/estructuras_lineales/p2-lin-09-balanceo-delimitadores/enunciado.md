@@ -6,6 +6,23 @@ Implementá en el paquete `ar.unrn` la clase `ValidadorDelimitadores` con el mé
 
 El método debe verificar si todos los delimitadores `()`, `[]` y `{}` presentes en `expresion` abren y cierran en el orden correcto usando una pila.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: `"([)]"` no está balanceado: al leer `)` el tope de la pila es `[`, que no es su apertura.
+type: trace_table
+title: "estaBalanceado(\"([)]\")"
+operationHeader: Carácter
+operations: ["(", "[", ")"]
+columns: ["acción", "pila (base → tope)"]
+rows:
+  - ["apilar", "("]
+  - ["apilar", "( ["]
+  - ["el tope es [ y no coincide", "→ false"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

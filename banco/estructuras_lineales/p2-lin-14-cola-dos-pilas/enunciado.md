@@ -2,6 +2,24 @@
 
 Implementá en el paquete `ar.unrn` la clase genérica `ColaConDosPilas<T>` que modele una cola FIFO utilizando internamente únicamente dos pilas (`ArrayDeque<T>` usadas exclusivamente con operaciones de pila `push`, `pop`, `peek`, `isEmpty`).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Se encola en `entrada`; al desencolar con `salida` vacía se pasan todos de `entrada` a `salida`, que queda invertida y con el más antiguo en el tope. Cada elemento se mueve una sola vez: O(1) amortizado.
+type: trace_table
+title: "ColaConDosPilas"
+operationHeader: Operación
+operations: ["encolar 1, 2, 3", "desencolar()", "encolar 4", "desencolar()"]
+columns: ["entrada (base → tope)", "salida (base → tope)", "devuelve"]
+rows:
+  - ["1 2 3", "—", "—"]
+  - ["—", "3 2", "1 (se transfirió 3 2 1)"]
+  - ["4", "3 2", "—"]
+  - ["4", "3", "2"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

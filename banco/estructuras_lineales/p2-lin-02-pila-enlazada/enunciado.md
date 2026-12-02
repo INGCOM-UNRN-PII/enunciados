@@ -2,6 +2,41 @@
 
 Implementá en el paquete `ar.unrn` la clase `PilaEnlazada<T>` utilizando nodos simplemente enlazados (sin usar colecciones de `java.util`).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: La cima es el primer nodo: apilar crea un nodo que refiere a la cima anterior y desapilar avanza la cima al siguiente, las dos en O(1). Acá se apilaron A, B y C.
+type: object_heap
+title: "Después de apilar A, B y C"
+frames:
+  - function: main
+    vars:
+      - {name: pila, type: "PilaEnlazada<String>", ref: L}
+objects:
+  - id: L
+    type: "PilaEnlazada<String>"
+    fields:
+      - {name: cima, type: "Nodo", ref: N1}
+      - {name: tamanio, type: int, value: 3}
+  - id: N1
+    type: "Nodo"
+    fields:
+      - {name: dato, type: T, value: "C"}
+      - {name: siguiente, type: "Nodo", ref: N2}
+  - id: N2
+    type: "Nodo"
+    fields:
+      - {name: dato, type: T, value: "B"}
+      - {name: siguiente, type: "Nodo", ref: N3}
+  - id: N3
+    type: "Nodo"
+    fields:
+      - {name: dato, type: T, value: "A"}
+      - {name: siguiente, type: "Nodo", ref: null}
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

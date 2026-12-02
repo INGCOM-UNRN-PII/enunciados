@@ -2,6 +2,24 @@
 
 Implementá en el paquete `ar.unrn` la clase `ListaAutoajustable<T>` mediante una lista enlazada simple propia que aplique la heurística **Move-to-Front (MTF)**: cada vez que un elemento es encontrado mediante `buscar`, se mueve al inicio de la lista para acelerar futuros accesos.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Move-to-Front: cada búsqueda exitosa lleva el elemento al frente, así los que se buscan seguido quedan más cerca.
+type: trace_table
+title: "ListaAutoajustable"
+operationHeader: Operación
+operations: ["agregar a, b, c, d", "buscar(c)", "buscar(d)", "buscar(c)"]
+columns: ["lista (frente → final)", "devuelve"]
+rows:
+  - ["a b c d", "—"]
+  - ["c a b d", "true"]
+  - ["d c a b", "true"]
+  - ["c d a b", "true"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

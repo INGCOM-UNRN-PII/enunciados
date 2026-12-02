@@ -10,6 +10,24 @@ Implementá en el paquete `ar.unrn` un sistema de turnos médicos con prioridad:
   - `public int tamanio()`
   - `public boolean estaVacia()`
 
+### 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Cada turno se inserta en su lugar según la prioridad (menor es más urgente); ante igual prioridad va después de los que ya estaban (FIFO).
+type: trace_table
+title: "Turnos encolados en orden de llegada"
+operationHeader: encolar
+operations: ["Ana (3)", "Beto (1)", "Caro (3)", "Dani (2)"]
+columns: ["cola (siguiente → último)"]
+rows:
+  - ["Ana(3)"]
+  - ["Beto(1), Ana(3)"]
+  - ["Beto(1), Ana(3), Caro(3)"]
+  - ["Beto(1), Dani(2), Ana(3), Caro(3)"]
+```
+
 ### 🧩 Diagrama de clases
 
 ```plantuml
