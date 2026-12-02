@@ -11,6 +11,20 @@ public static String cifrar(String cadena, int desplazamiento)
 public static String decifrar(String cadena, int desplazamiento)
 ```
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: César con desplazamiento 3: cada letra avanza 3 lugares en el alfabeto y al pasar la Z vuelve a la A (`(letra − 'A' + 3) % 26`).
+type: trace_table
+title: "cifrar(\"HOLA\", 3)"
+operationHeader: Letra
+operations: ["H", "O", "L", "A"]
+columns: ["posición", "+ 3", "cifrada"]
+rows: [[7, 10, "K"], [14, 17, "R"], [11, 14, "O"], [0, 3, "D"]]
+```
+
 ## Tests
 
 En la próxima clase veremos detalles, pero pueden tener una idea de como armarlos.
