@@ -2,6 +2,28 @@
 
 Implementar una función recursiva que determine si un arreglo dado se encuentra ordenado de forma ascendente.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: La verificación recursiva compara cada par vecino y delega el resto: si algún par está desordenado, la respuesta es `false` sin seguir.
+type: call_tree
+title: "estaOrdenado({1, 3, 3, 7})"
+showOrder: true
+root:
+  call: "desde 0: 1 <= 3"
+  returns: "true"
+  children:
+    - call: "desde 1: 3 <= 3"
+      returns: "true"
+      children:
+        - call: "desde 2: 3 <= 7"
+          returns: "true"
+          children:
+            - {call: "desde 3: fin", returns: "true (caso base)"}
+```
+
 ## Tips IA
 
 ¿Qué podemos hacer en este TP con la ayuda de los modelos LLM para aprender más?
