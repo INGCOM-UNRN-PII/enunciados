@@ -4,6 +4,23 @@ Implementá en el paquete `ar.unrn` la clase `Kaprekar` con:
 - `public static int pasosKaprekar(int n)`
 - `public static boolean esNumeroKaprekar(int n)`
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Rutina de Kaprekar desde 3524: ordenar los dígitos de mayor a menor y de menor a mayor y restar; llega a 6174 en 3 pasos.
+type: trace_table
+title: "pasosKaprekar(3524)"
+operationHeader: Paso
+operations: ["1", "2", "3"]
+columns: ["n", "descendente", "ascendente", "diferencia"]
+rows:
+  - [3524, 5432, 2345, 3087]
+  - [3087, 8730, "0378", 8352]
+  - [8352, 8532, 2358, 6174]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

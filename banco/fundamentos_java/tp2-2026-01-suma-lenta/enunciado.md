@@ -7,6 +7,24 @@ esto sería hacer sumas o restas de a uno.
 La implementación debe pasar todos los tests (`gradlew check`). Como ya existen tests, no cambien el
 nombre de la clase o función para que siga funcionando.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: `suma(4, 3)` sumando de a uno: en cada vuelta el resultado sube 1 y lo que falta sumar baja 1, hasta llegar a 0. Con un sumando negativo se resta de a uno.
+type: trace_table
+title: "suma(4, 3) de a uno"
+operationHeader: Vuelta
+operations: ["inicio", "1", "2", "3"]
+columns: ["resultado", "falta sumar"]
+rows:
+  - [4, 3]
+  - [5, 2]
+  - [6, 1]
+  - [7, 0]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml
