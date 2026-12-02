@@ -5,6 +5,20 @@ Implementá `BufferFijo<T> implements Iterable<T>` en `ar.unrn` con capacidad m�
 - `int tamanio()`: cantidad actual de elementos (`<= capacidad`).
 - `Iterator<T> iterator()`: recorre los elementos desde el más antiguo al más reciente, lanzando `NoSuchElementException` si no hay más elementos.
 
+### 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Un `BufferFijo` de capacidad 3 después de agregar A, B, C y D: D pisó a A (el más antiguo) y el iterador recorre B, C, D, del más antiguo al más reciente.
+type: queue
+variant: ring
+title: "BufferFijo(3) después de agregar A, B, C y D"
+capacity: 3
+frontIndex: 1
+values: ["B", "C", "D"]
+```
+
 ### 🧩 Diagrama de clases
 
 ```plantuml

@@ -2,6 +2,20 @@
 
 Implementá `ColaLimitada<T>` en `ar.unrn` que implemente `Iterable<T>` en orden FIFO.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Una `ColaLimitada` de capacidad 3 llena: `offer("D")` devuelve false sin cambiar nada y `add("D")` lanza `IllegalStateException`. Después de `poll()` (que devuelve A) hay lugar otra vez.
+type: queue
+variant: ring
+title: "ColaLimitada(3) llena con A, B y C"
+capacity: 3
+frontIndex: 0
+values: ["A", "B", "C"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

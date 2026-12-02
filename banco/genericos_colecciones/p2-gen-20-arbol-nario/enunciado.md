@@ -2,6 +2,23 @@
 
 Implementá `NodoArbol<T>` y `ArbolNario<T>` en `ar.unrn`.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```plantuml
+:caption: Un árbol n-ario: cada nodo tiene una lista de hijos, de izquierda a derecha. `preorden()` es A, B, E, F, C, D, G (cada nodo antes que sus hijos).
+:name: algoritmo
+@startdot
+graph G {
+  node [shape=circle, fontname="Helvetica"];
+  A -- B; A -- C; A -- D;
+  B -- E; B -- F;
+  D -- G;
+}
+@enddot
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

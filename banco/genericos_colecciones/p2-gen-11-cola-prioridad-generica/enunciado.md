@@ -6,6 +6,26 @@ Implementá `ColaPrioridad<T>` en `ar.unrn` recibiendo un `Comparator<? super T>
 - `T siguiente()` (lanza `NoSuchElementException` si está vacía).
 - `boolean estaVacia()` y `int tamanio()`.
 
+### 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Con `Comparator.naturalOrder()`, `siguiente()` es siempre el menor según el comparador, sin importar el orden de llegada; con otro comparador (por ejemplo, `reverseOrder()`) cambia el orden de salida.
+type: trace_table
+title: "ColaPrioridad<Integer>(Comparator.naturalOrder())"
+operationHeader: Operación
+operations: ["encolar(5)", "encolar(1)", "encolar(4)", "desencolar()", "desencolar()", "desencolar()"]
+columns: ["elementos", "siguiente()", "devuelve"]
+rows:
+  - ["5", 5, "—"]
+  - ["5 1", 1, "—"]
+  - ["5 1 4", 1, "—"]
+  - ["5 4", 4, 1]
+  - ["5", 5, 4]
+  - ["—", "—", 5]
+```
+
 ### 🧩 Diagrama de clases
 
 ```plantuml
