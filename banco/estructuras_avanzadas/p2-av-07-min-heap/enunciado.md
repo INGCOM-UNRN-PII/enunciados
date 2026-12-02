@@ -2,6 +2,20 @@
 
 Implementá en el paquete `ar.unrn` la clase `MinHeap<T extends Comparable<T>>` respaldada por un `ArrayList<T>` (sin usar `PriorityQueue`).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Cada inserción entra al final del arreglo y flota mientras sea menor que su padre; `extraerMinimo` saca la raíz, sube el último y lo hunde. El arreglo es el árbol por niveles (hijos de `i` en `2i + 1` y `2i + 2`).
+type: heap
+title: "insertar 5, 3, 8, 1 y extraerMinimo()"
+kind: min
+values: [5, 3, 8, 1]
+ops: ["extract"]
+steps: true
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

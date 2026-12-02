@@ -2,6 +2,23 @@
 
 Implementá en el paquete `ar.unrn` la clase `ArbolRangoBST<T extends Comparable<T>>` soportando eliminación de nodos (hoja, un hijo, dos hijos usando sucesor inorden) y consulta eficiente por rango cerrado `[desde, hasta]`.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Eliminar un nodo con dos hijos (50): se lo reemplaza por su sucesor inorden (60, el mínimo del subárbol derecho), que se quita de donde estaba. En el árbol original, `enRango(25, 65)` es [30, 40, 50, 60].
+- type: tree
+  variant: bst
+  title: "Antes de eliminar(50)"
+  insert: [50, 30, 70, 20, 40, 60, 80]
+  highlight: [50, 60]
+- type: tree
+  title: "Después: 60 ocupa el lugar de 50"
+  values: [60, 30, 70, 20, 40, "", 80]
+  highlight: [60]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

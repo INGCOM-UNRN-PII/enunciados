@@ -2,6 +2,46 @@
 
 Implementá en el paquete `ar.unrn` la clase `GrafoMst` para un grafo no dirigido ponderado de `n` vértices (`0` a `n - 1`) utilizando el algoritmo de **Kruskal** con Union-Find.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```plantuml
+:caption: El grafo ponderado; en negrita, las aristas que elige Kruskal.
+:name: algoritmo
+@startdot
+graph G {
+  rankdir=LR;
+  node [shape=circle, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10];
+1 -- 2 [label="1", penwidth=3];
+  1 -- 3 [label="2", penwidth=3];
+  3 -- 4 [label="2", penwidth=3];
+  0 -- 2 [label="3", penwidth=3];
+  0 -- 1 [label="4", style=dashed];
+  2 -- 3 [label="4", style=dashed];
+  2 -- 4 [label="5", style=dashed];
+}
+@enddot
+```
+
+```{dibu}
+:caption: Kruskal: las aristas se recorren de menor a mayor peso y se toma cada una que une dos componentes distintas (Union-Find); las que cerrarían un ciclo se descartan. Con 4 aristas (`n − 1`) ya está: costo 8.
+type: trace_table
+title: "costoMst()"
+operationHeader: Arista
+operations: ["1–2 (1)", "1–3 (2)", "3–4 (2)", "0–2 (3)", "0–1 (4)", "2–3 (4)", "2–4 (5)"]
+columns: ["¿une componentes distintas?", "costo acumulado"]
+rows:
+  - ["sí", 1]
+  - ["sí", 3]
+  - ["sí", 5]
+  - ["sí → 4 aristas, completo", 8]
+  - ["no se mira", 8]
+  - ["no se mira", 8]
+  - ["no se mira", 8]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

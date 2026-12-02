@@ -2,6 +2,19 @@
 
 Implementá en el paquete `ar.unrn` la clase `ArbolBstLca<T extends Comparable<T>>` con inserción en un Árbol Binario de Búsqueda (sin duplicados) y cálculo del **Ancestro Común Más Bajo (LCA)** y la **distancia en aristas** entre dos claves existentes.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: En un BST, el ancestro común más bajo es el primer nodo, bajando desde la raíz, que deja a los dos valores en lados distintos (o es uno de ellos). `lca(12, 5)` es 10 y `distancia(12, 5)` es 3 (12 → 15 → 10 → 5).
+type: tree
+variant: bst
+title: "lca(12, 5) = 10"
+insert: [20, 10, 30, 5, 15, 25, 35, 12]
+highlight: [5, 12, 10]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

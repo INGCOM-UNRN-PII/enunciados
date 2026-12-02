@@ -2,6 +2,19 @@
 
 Implementá en el paquete `ar.unrn` la clase `TablaHashEncadenada<K, V>` usando un arreglo de listas enlazadas propias (buckets) para resolver colisiones por encadenamiento separado.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Encadenamiento separado en 8 cubetas, con claves enteras y cubeta `clave % 8` (en la clase, a partir de `hashCode()`): 12, 20 y 28 colisionan en la 4 y quedan en la misma lista. El factor de carga es 5/8 = 0,625, todavía por debajo de 0,75.
+type: hash_table
+title: "Encadenamiento: 8 cubetas"
+size: 8
+keys: [12, 20, 5, 28, 13]
+collision: chaining
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

@@ -2,6 +2,30 @@
 
 Implementá en el paquete `ar.unrn` la clase `Trie` que almacene palabras (cadenas no nulas y no vacías) y permita búsquedas exactas, eliminación y autocompletado ordenado lexicográficamente.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```plantuml
+:caption: El trie de casa, caso, cama y sol: cada arista es una letra y los nodos con doble círculo marcan el fin de una palabra. `autocompletar("cas")` baja por c → a → s y junta lo que cuelga: [casa, caso].
+:name: algoritmo
+@startdot
+graph G {
+  rankdir=LR;
+  node [shape=circle, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10];
+rankdir=TB;
+  node [shape=circle, label=""];
+  r [label="raíz", shape=box];
+  c1; a1; s1; a2 [shape=doublecircle]; o1 [shape=doublecircle]; m1; a3 [shape=doublecircle];
+  s2; o2; l1 [shape=doublecircle];
+  r -- c1 [label="c"]; c1 -- a1 [label="a"]; a1 -- s1 [label="s"]; s1 -- a2 [label="a"]; s1 -- o1 [label="o"];
+  a1 -- m1 [label="m"]; m1 -- a3 [label="a"];
+  r -- s2 [label="s"]; s2 -- o2 [label="o"]; o2 -- l1 [label="l"];
+}
+@enddot
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

@@ -2,6 +2,22 @@
 
 Implementá en el paquete `ar.unrn` la clase `MaxHeapActualizable<K>` que mantenga pares `(clave, prioridad)` en un **Max-Heap** respaldado por un arreglo/lista y un `HashMap<K, Integer>` de posiciones para poder actualizar la prioridad de cualquier clave en **O(log n)**.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: `actualizarPrioridad(d, 50)`: d estaba en el índice 3 con prioridad 10; sube cambiando de lugar con b y después con a hasta ser la raíz. El mapa de posiciones se actualiza en cada intercambio (d → 0, a → 1, b → 3).
+- type: tree
+  title: "Antes: a 40, b 30, c 20, d 10"
+  values: ["a 40", "b 30", "c 20", "d 10"]
+  highlight: ["d 10"]
+- type: tree
+  title: "Después de actualizarPrioridad(d, 50)"
+  values: ["d 50", "a 40", "c 20", "b 30"]
+  highlight: ["d 50"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

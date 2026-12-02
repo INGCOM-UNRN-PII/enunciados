@@ -2,6 +2,25 @@
 
 Implementá en el paquete `ar.unrn` la clase `DetectorPuentes` para un grafo simple no dirigido de `n` vértices (`0` a `n - 1`) utilizando el algoritmo de **Tarjan** en tiempo **O(V + E)**.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```plantuml
+:caption: Un puente es una arista cuya eliminación desconecta el grafo: las del triángulo 0–1–2 están en un ciclo y no lo son; 1–3 y 3–4 sí. `encontrarPuentes()` devuelve [[1, 3], [3, 4]].
+:name: algoritmo
+@startdot
+graph G {
+  rankdir=LR;
+  node [shape=circle, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10];
+0 -- 1; 1 -- 2; 2 -- 0;
+  1 -- 3 [color=red, penwidth=3, label="puente"];
+  3 -- 4 [color=red, penwidth=3, label="puente"];
+}
+@enddot
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

@@ -2,6 +2,26 @@
 
 Implementá en el paquete `ar.unrn` la clase `UnionFind` sobre `n` elementos numerados de `0` a `n - 1`, usando **path compression** en `encontrar` y **unión por rango** en `unir`.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Union-Find sobre 6 elementos: cada `unir` de dos conjuntos distintos los junta y baja en uno la cantidad de componentes; unir dos que ya estaban juntos devuelve false.
+type: trace_table
+title: "UnionFind(6)"
+operationHeader: Operación
+operations: ["inicio", "unir(0, 1)", "unir(2, 3)", "unir(1, 3)", "unir(0, 2)", "unir(4, 5)"]
+columns: ["conjuntos", "cantidadComponentes()", "devuelve"]
+rows:
+  - ["{0} {1} {2} {3} {4} {5}", 6, "—"]
+  - ["{0, 1} {2} {3} {4} {5}", 5, "true"]
+  - ["{0, 1} {2, 3} {4} {5}", 4, "true"]
+  - ["{0, 1, 2, 3} {4} {5}", 3, "true"]
+  - ["{0, 1, 2, 3} {4} {5}", 3, "false"]
+  - ["{0, 1, 2, 3} {4, 5}", 2, "true"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

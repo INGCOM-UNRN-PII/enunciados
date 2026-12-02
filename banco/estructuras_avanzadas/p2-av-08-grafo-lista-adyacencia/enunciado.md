@@ -2,6 +2,33 @@
 
 Implementá en el paquete `ar.unrn` la clase `GrafoNoDirigido<T>` utilizando un mapa de listas/conjuntos de adyacencia, sin lazos (`u == v`) ni aristas duplicadas.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```plantuml
+:caption: Un grafo no dirigido con sus listas de adyacencia: cada arista aparece en las dos (A–C está en la de A y en la de C) y el grado es el largo de la lista.
+:name: algoritmo
+@startdot
+graph G {
+  rankdir=LR;
+  node [shape=circle, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10];
+A -- B; A -- C; B -- C; C -- D;
+}
+@enddot
+```
+
+```{dibu}
+:caption: Las listas de adyacencia del grafo de arriba.
+type: trace_table
+title: "vecinos(v) y grado(v)"
+operationHeader: Vértice
+operations: ["A", "B", "C", "D"]
+columns: ["vecinos", "grado"]
+rows: [["B, C", 2], ["A, C", 2], ["A, B, D", 3], ["C", 1]]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

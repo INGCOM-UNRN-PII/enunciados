@@ -2,6 +2,18 @@
 
 Implementá en el paquete `ar.unrn` la clase `GrafoDijkstra` para un grafo dirigido con pesos no negativos sobre `n` vértices (`0` a `n - 1`) y el algoritmo de Dijkstra usando `PriorityQueue`.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Dijkstra desde 0 (grafo dirigido): en cada iteración se fija el vértice no visitado de menor distancia y se relajan sus aristas. `distanciasDesde(0)` es {0, 3, 1, 4, 7} y `caminoMinimo(0, 4)` es 0 → 2 → 1 → 3 → 4.
+type: dijkstra
+title: "Dijkstra desde 0"
+source: "0"
+edges: ["0->1:4", "0->2:1", "2->1:2", "1->3:1", "2->3:5", "3->4:3"]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

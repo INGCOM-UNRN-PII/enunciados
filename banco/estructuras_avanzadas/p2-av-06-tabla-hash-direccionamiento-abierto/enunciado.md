@@ -2,6 +2,19 @@
 
 Implementá en el paquete `ar.unrn` la clase `TablaHashLineal<K, V>` usando direccionamiento abierto con sondeo lineal (*linear probing*) y marcadores de borrado (*tombstones*).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Sondeo lineal en 8 posiciones (cubeta `clave % 8`): si la posición está ocupada se prueba la siguiente. 28 empieza en 4 y termina en 7. Con 4 de 8 ocupadas, la carga es 0,5 (el umbral de la consigna es 0,6).
+type: hash_table
+title: "Sondeo lineal: 8 posiciones"
+size: 8
+keys: [12, 20, 5, 28]
+collision: linear
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

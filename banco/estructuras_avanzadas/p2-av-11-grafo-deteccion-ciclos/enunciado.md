@@ -2,6 +2,26 @@
 
 Implementá en el paquete `ar.unrn` la clase `DetectorCiclosDirigido<T>` que modele un grafo dirigido y determine si posee al menos un ciclo mediante DFS con tres estados (no visitado, en proceso, visitado).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```plantuml
+:caption: En un grafo dirigido hay un ciclo si el DFS encuentra una arista hacia un vértice que todavía está en la pila de la recursión (en curso): acá C → A cierra A → B → C → A. La arista C → D no forma ciclo.
+:name: algoritmo
+@startdot
+digraph G {
+  rankdir=LR;
+  node [shape=circle, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10];
+A -> B [color=red, penwidth=2];
+  B -> C [color=red, penwidth=2];
+  C -> A [color=red, penwidth=2, label="cierra el ciclo"];
+  C -> D;
+}
+@enddot
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

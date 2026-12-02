@@ -2,6 +2,19 @@
 
 Implementá en el paquete `ar.unrn` la clase `ArbolMetricasBST<T extends Comparable<T>>` con inserción y cálculo de métricas estructurales.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Con 8, 3, 10, 1, 6, 14, 4, 7 y 13: 9 nodos, 4 hojas (1, 4, 7 y 13) y altura 3 (el camino más largo, 8 → 3 → 6 → 4, tiene 3 aristas). `nivelDe(6)` es 2.
+type: tree
+variant: bst
+title: "insertar 8, 3, 10, 1, 6, 14, 4, 7, 13"
+insert: [8, 3, 10, 1, 6, 14, 4, 7, 13]
+highlight: [1, 4, 7, 13]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

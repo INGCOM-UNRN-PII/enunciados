@@ -2,6 +2,28 @@
 
 Implementá en el paquete `ar.unrn` la clase `FenwickTree` para soportar actualizaciones puntuales y consultas de suma de prefijo y rango en tiempo **O(log n)** usando índices 0-based en la API pública.
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```{dibu}
+:caption: Para `{3, 2, -1, 6, 5, 4, -3, 3}`, cada casilla interna `t[i]` (índices desde 1) guarda la suma de las últimas `i & -i` posiciones. `sumaPrefijo(6)` (posición interna 7) suma t[7] + t[6] + t[4] = −3 + 9 + 10 = 16, sacando el bit más bajo en cada paso.
+type: trace_table
+title: "Árbol de Fenwick de {3, 2, -1, 6, 5, 4, -3, 3}"
+operationHeader: "i (interno)"
+operations: ["1", "2", "3", "4", "5", "6", "7", "8"]
+columns: ["i & -i", "cubre (1-based)", "t[i]"]
+rows:
+  - [1, "[1..1]", 3]
+  - [2, "[1..2]", 5]
+  - [1, "[3..3]", -1]
+  - [4, "[1..4]", 10]
+  - [1, "[5..5]", 5]
+  - [2, "[5..6]", 9]
+  - [1, "[7..7]", -3]
+  - [8, "[1..8]", 19]
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml

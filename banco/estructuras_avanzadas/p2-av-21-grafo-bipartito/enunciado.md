@@ -2,6 +2,27 @@
 
 Implementá en el paquete `ar.unrn` la clase `VerificadorBipartito` para un grafo no dirigido de `n` vértices (`0` a `n - 1`, posiblemente disconexo).
 
+## 🔍 Cómo funciona
+
+Un ejemplo paso a paso de lo que pide la consigna (no es la única forma de resolverlo).
+
+```plantuml
+:caption: Un ciclo par (0–1–2–3) se puede colorear con dos colores alternando: es bipartito. Si se agrega la arista 0–2, aparece un ciclo impar (0–1–2) y ya no hay 2-coloreo posible.
+:name: algoritmo
+@startdot
+graph G {
+  rankdir=LR;
+  node [shape=circle, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10];
+node [style=filled];
+  0 [fillcolor="#9ec5fe"]; 2 [fillcolor="#9ec5fe"];
+  1 [fillcolor="#ffd8a8"]; 3 [fillcolor="#ffd8a8"];
+  0 -- 1; 1 -- 2; 2 -- 3; 3 -- 0;
+  0 -- 2 [style=dashed, color=red, label="con esta arista, no"];
+}
+@enddot
+```
+
 ## 🧩 Diagrama de clases
 
 ```plantuml
